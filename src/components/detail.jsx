@@ -23,11 +23,11 @@ export function VerbTable({ v }) {
       {/* Cells wrap at word boundaries ("haben angefangen" onto two lines),
           and a single long form hyphenates (interes-sierten), so the table
           always fits the card instead of scrolling sideways. */}
-      <table lang="de" className="dm-fit" style={{ width: "100%", borderCollapse: "collapse", fontSize: 12.5 }}>
+      <table lang="de" className="dm-fit" style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }}>
         <thead>
           <tr>
             {["", "Präsens", "Präteritum", "Perfekt"].map((h) => (
-              <th key={h} style={{ padding: "4px 8px", textAlign: "left", color: MUTE, fontWeight: 600, borderBottom: "1px solid #333", whiteSpace: "nowrap" }}>{h}</th>
+              <th key={h} style={{ padding: "4px 8px", textAlign: "left", color: MUTE, fontWeight: 600, borderBottom: "1px solid #353e50", whiteSpace: "nowrap" }}>{h}</th>
             ))}
           </tr>
         </thead>
@@ -42,21 +42,21 @@ export function VerbTable({ v }) {
           ))}
         </tbody>
       </table>
-      <div style={{ marginTop: 10, fontSize: 12.5, color: MUTE, display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
+      <div style={{ marginTop: 10, fontSize: 14, color: MUTE, display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
         <span>Partizip II: <span lang="de" style={{ color: TXT, fontWeight: 600 }}>{v.refl ? "sich " : ""}{v.p2}</span></span>
         <span>{"·"}</span>
-        <span>Perfekt mit: <span lang="de" style={{ color: v.hs === "sein" ? COLORS.streak : COLORS.der, fontWeight: 700 }}>{v.hs}</span></span>
+        <span>Perfekt mit: <span lang="de" style={{ color: COLORS.txtStrong, fontWeight: 700 }}>{v.hs}</span></span>
         <span>{"·"}</span>
         <span style={{ color: FAINT }}>{({ irr: "irregular", mix: "mixed", reg: "regular" })[v.t]}</span>
-        {v.sep && <Tag color="#7dd3fc" bg="#1e293b" title="The prefix splits off and goes to the end of the clause">trennbar · separable</Tag>}
+        {v.sep && <Tag title="The prefix splits off and goes to the end of the clause">trennbar · separable</Tag>}
         {/* Reflexive verbs need their pronoun to be a verb at all; the data
             marks them and the conjugation above now carries mich/dich/sich. */}
-        {v.refl && <Tag color="#f0abfc" bg="#2a1533" title="Always used with a reflexive pronoun in the accusative">reflexiv · mich/dich/sich</Tag>}
+        {v.refl && <Tag title="Always used with a reflexive pronoun in the accusative">reflexiv · mich/dich/sich</Tag>}
       </div>
 
       {v.ex && v.ex.length > 0 && (
         <div style={{ marginTop: 12 }}>
-          <div style={{ fontSize: 11, color: FAINT, textTransform: "uppercase", letterSpacing: 0.5, marginBottom: 5 }}>Beispiele</div>
+          <div style={{ fontSize: 13, color: FAINT, marginBottom: 5 }}>Beispiele</div>
           <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
             {(Array.isArray(v.ex) ? v.ex : [v.ex]).map((ex, i) => {
               // Split on the FIRST " — " only: a translation may legitimately
@@ -130,9 +130,9 @@ function DeclTable({ it }) {
     : <span style={{ color: FAINT }}>—</span>;
   return (
     <div style={{ marginTop: 12 }}>
-      <div style={{ fontSize: 11, color: FAINT, textTransform: "uppercase", letterSpacing: 0.5, marginBottom: 5 }}>Deklination</div>
+      <div style={{ fontSize: 13, color: FAINT, marginBottom: 5 }}>Deklination</div>
       <div>
-        <table lang="de" className="dm-fit" style={{ width: "100%", borderCollapse: "collapse", fontSize: 12.5 }}>
+        <table lang="de" className="dm-fit" style={{ width: "100%", borderCollapse: "collapse", fontSize: 14 }}>
           <thead>
             <tr>
               <th style={{ textAlign: "left", padding: "3px 8px 3px 0", color: MUTE, fontWeight: 600 }}>Fall</th>
@@ -142,7 +142,7 @@ function DeclTable({ it }) {
           </thead>
           <tbody>
             {CASES.map((c, i) => (
-              <tr key={c} style={{ borderTop: "1px solid #222" }}>
+              <tr key={c} style={{ borderTop: "1px solid #2b3241" }}>
                 <td style={{ padding: "4px 8px 4px 0", color: CASE_COLORS[i], fontWeight: 600, whiteSpace: "nowrap" }}>{c}</td>
                 <td style={{ padding: "4px 8px", color: TXT }}>{cell(d.sg?.[i], sgColor)}</td>
                 <td style={{ padding: "4px 8px", color: TXT }}>{cell(d.pl?.[i], COLORS.plural)}</td>
@@ -151,7 +151,7 @@ function DeclTable({ it }) {
           </tbody>
         </table>
       </div>
-      <div style={{ fontSize: 11, color: FAINT, marginTop: 6, lineHeight: 1.5 }}>{declNote(it, d)}</div>
+      <div style={{ fontSize: 13, color: FAINT, marginTop: 6, lineHeight: 1.5 }}>{declNote(it, d)}</div>
     </div>
   );
 }
@@ -222,7 +222,7 @@ export function NounDetail({ it }) {
   const hasPlural = isPluralForm(it.p);
   const pluralNote = it.p && !hasPlural && /^[([]/.test(it.p.trim()) ? it.p.trim() : null;
   return (
-    <div style={{ marginTop: 12, fontSize: 13, color: MUTE }}>
+    <div style={{ marginTop: 12, fontSize: 14, color: MUTE }}>
       <div style={{ display: "flex", gap: 16, flexWrap: "wrap", alignItems: "center" }}>
         <span>
           Plural:{" "}
@@ -231,19 +231,20 @@ export function NounDetail({ it }) {
             : <span style={{ color: FAINT }}>{pluralNote || "kein Plural"}</span>}
         </span>
         {it.a && <span>Genus: <b style={{ color: gc }}>{gender}</b></span>}
+        {it.f && <span>Feminin: <b lang="de" style={{ color: COLORS.dieText }}>{it.f}</b></span>}
         {pattern && (
-          <Tag color="#c4b5fd" bg="#241e3a" title="Which of the five plural patterns this noun follows">
+          <Tag title="Which of the five plural patterns this noun follows">
             {pattern.id}{pattern.umlaut ? " + Umlaut" : ""}
           </Tag>
         )}
       </div>
       {hint && (
-        <div style={{ marginTop: 8, fontSize: 12, color: "#9aa6b6", background: "#13161c", border: "1px solid #1f2630", borderRadius: 8, padding: "6px 10px" }}>
-          💡 Nouns ending in <b lang="de" style={{ color: TXT }}>-{hint.suffix}</b> are almost always <b style={{ color: gc }}>{hint.art}</b>.
+        <div style={{ marginTop: 8, fontSize: 12, color: "#aab3c3", background: "#212734", border: "1px solid #353e50", borderRadius: 8, padding: "6px 10px" }}>
+          Nouns ending in <b lang="de" style={{ color: TXT }}>-{hint.suffix}</b> are almost always <b style={{ color: gc }}>{hint.art}</b>.
         </div>
       )}
       {it.a && <DeclTable it={it} />}
-      {it.n && <div style={{ color: MUTE, fontStyle: "italic", fontSize: 12.5, marginTop: 10, lineHeight: 1.5 }}>{it.n}</div>}
+      {it.n && <div style={{ color: MUTE, fontStyle: "italic", fontSize: 14, marginTop: 10, lineHeight: 1.5 }}>{it.n}</div>}
     </div>
   );
 }
@@ -257,15 +258,15 @@ export function AdjDetail({ it }) {
   // them why there is no comparative.
   const gradable = has(it.cmp);
   return (
-    <div style={{ marginTop: 12, fontSize: 13, color: MUTE, display: "flex", gap: 16, flexWrap: "wrap", alignItems: "center" }}>
-      {it.wc && <Tag color="#93c5fd" bg="#1e293b" title="Word class — this is not an adjective">{it.wc}</Tag>}
+    <div style={{ marginTop: 12, fontSize: 14, color: MUTE, display: "flex", gap: 16, flexWrap: "wrap", alignItems: "center" }}>
+      {it.wc && <Tag title="Word class — this is not an adjective">{it.wc}</Tag>}
       {gradable ? (
         <>
           <span>Komparativ: <b lang="de" style={{ color: TXT }}>{it.cmp}</b></span>
           {has(it.sup) && <span>Superlativ: <b lang="de" style={{ color: TXT }}>{it.sup}</b></span>}
         </>
       ) : (
-        !it.wc && <span style={{ color: FAINT }}>Keine Steigerung — this adjective does not grade.</span>
+        !it.wc && <span style={{ color: FAINT }}>No comparative: this adjective does not grade.</span>
       )}
       {has(it.opp) && <span style={{ width: "100%" }}>Gegenteil: <b lang="de" style={{ color: TXT }}>{it.opp}</b></span>}
     </div>
@@ -276,23 +277,20 @@ export function AdjDetail({ it }) {
 // know about it — whether it kicks the verb to the end, inverts, or governs a
 // case — so it is colour-coded rather than left as grey prose.
 const CASE_EFFECT = {
-  "Verb to end (subordinating)": { color: "#fca5a5", bg: "#2a0d0d" },
-  "Verb-Subject swap (inverter)": { color: "#fcd34d", bg: "#2a210d" },
   Accusative: { color: COLORS.akk, bg: COLORS.akkBg },
   Dative: { color: COLORS.dat, bg: COLORS.datBg },
-  "Accusative or Dative": { color: "#c4b5fd", bg: "#1f1a2e" },
   Genitive: { color: COLORS.gen, bg: COLORS.genBg },
 };
 
 export function GramDetail({ it }) {
   const effect = CASE_EFFECT[it.ce];
   return (
-    <div style={{ marginTop: 12, fontSize: 13, color: MUTE, display: "flex", flexDirection: "column", gap: 6 }}>
+    <div style={{ marginTop: 12, fontSize: 14, color: MUTE, display: "flex", flexDirection: "column", gap: 6 }}>
       <div style={{ display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
-        <Tag color="#86efac" bg="#0f2419">{it.wt}</Tag>
-        {it.st && <span style={{ fontStyle: "italic", fontSize: 12.5 }}>{it.st}</span>}
+        <Tag>{it.wt}</Tag>
+        {it.st && <span style={{ fontStyle: "italic", fontSize: 14 }}>{it.st}</span>}
       </div>
-      {effect && <div>Wirkung: <Tag color={effect.color} bg={effect.bg}>{it.ce}</Tag></div>}
+      {it.ce && <div>Effect: <Tag color={effect?.color} bg={effect?.bg}>{it.ce}</Tag></div>}
       <UsageNote text={it.mh} style={{ marginTop: 2 }} />
     </div>
   );
@@ -301,7 +299,7 @@ export function GramDetail({ it }) {
 export function PhraseDetail({ it }) {
   return (
     <div style={{ marginTop: 10 }}>
-      <Tag color="#eab308">{it.c}</Tag>
+      <Tag>{it.c}</Tag>
       {/* 89 phrases carry an English usage note — when the greeting stops
           being appropriate, what the standard reply is. It used to sit in the
           `ex` field and be rendered in German quotation marks. */}
@@ -310,21 +308,10 @@ export function PhraseDetail({ it }) {
   );
 }
 
-// Word-class colours for other.json. These now match the values the data
-// actually holds (see scripts/fix-other-wordclasses.mjs) — the previous map
-// was keyed on classes no entry was ever tagged with, so every word fell
-// through to the same default colour.
-const OTHER_COLORS = {
-  Pronoun: "#a855f7", Article: "#3b82f6", Preposition: "#f97316",
-  Conjunction: "#eab308", Adverb: "#22c55e", "Question Word": "#ec4899",
-  "Number & Time": "#38bdf8", Particle: "#fb7185", Expression: "#14b8a6",
-  Adjective: "#c084fc",
-};
-
 export function OtherDetail({ it }) {
   return (
     <div style={{ marginTop: 10, display: "flex", gap: 6, flexWrap: "wrap" }}>
-      <Tag color={OTHER_COLORS[it.c] || "#06b6d4"}>{it.c}</Tag>
+      <Tag>{it.c}</Tag>
       <UsageNote text={it.n} style={{ width: "100%" }} />
     </div>
   );

@@ -183,3 +183,24 @@ export function presentDistractors(v, n = 3) {
   const pr = v.pr || {};
   return pick([pr.ich, pr.du, pr.wir, pr.ihr], pr.er, n);
 }
+
+// ── Adjectives ────────────────────────────────────────────────
+// "lecker → leckerer / größer / dunkler" gives the answer away by its stem.
+// These offer the mistakes a learner makes with the word itself: English-style
+// "mehr", the umlaut missing or added, the superlative without "am" or -n.
+// Adjectives where both the plain and the umlauted form are standard are left
+// out of the umlaut swap.
+const BOTH_UMLAUT = /(gesund|rot|blass|nass|schmal|glatt|fromm|krumm|bang)$/;
+const noUmlaut = (w) => w.replace(/ä/g, "a").replace(/ö/g, "o").replace(/ü/g, "u");
+export function gradeDistractors(it, form, n = 3) {
+  const w = String(it.w).trim(), answer = String(it[form] || "").trim();
+  if (!answer || /[\s/]/.test(w)) return [];
+  const stem = w.replace(/e$/, "");
+  const swap = BOTH_UMLAUT.test(w) || /eu/.test(w) ? null : umlaut(noUmlaut(answer.replace(/^am\s+/, "")));
+  const plain = BOTH_UMLAUT.test(w) ? null : noUmlaut(answer.replace(/^am\s+/, ""));
+  const cands = form === "cmp"
+    ? ["mehr " + w, stem + "erer", swap, /[äöü]/.test(w) ? null : plain, stem + "ester", "am " + stem + "er"]
+    : ["am meisten " + w, answer.replace(/^am\s+/, "am ").replace(/n$/, ""), swap && "am " + swap,
+      /[äöü]/.test(w) ? null : plain && "am " + plain, "am " + String(it.cmp || stem + "er") + "sten"];
+  return pick(cands, answer, n);
+}

@@ -10,15 +10,15 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: "autoUpdate",
-      includeAssets: ["apple-touch-icon.png"],
+      includeAssets: ["apple-touch-icon.png", "favicon.png"],
       manifest: {
-        name: "Deutsch Meister",
-        short_name: "Deutsch",
-        description: "German vocabulary & grammar trainer — quizzes, spaced repetition, grammar reference.",
+        name: "Learn German",
+        short_name: "Learn German",
+        description: "German vocabulary and grammar trainer with spaced repetition, listening, typing and a grammar reference.",
         lang: "en",
         categories: ["education"],
-        theme_color: "#0a0a0a",
-        background_color: "#0a0a0a",
+        theme_color: "#12151c",
+        background_color: "#12151c",
         display: "standalone",
         orientation: "portrait",
         icons: [

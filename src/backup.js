@@ -23,7 +23,7 @@ export function sanitizeProgress(obj) {
 // passes { pretty: false } to roughly halve the payload — indentation alone can
 // push a full-progress blob well past the browser's 64 KiB keepalive-fetch cap.
 export function buildBackup(progress, { pretty = true } = {}) {
-  return JSON.stringify({ app: "DeutschMeister", version: 3, exportedAt: new Date().toISOString(), progress }, null, pretty ? 2 : undefined);
+  return JSON.stringify({ app: "LearnGerman", version: 3, exportedAt: new Date().toISOString(), progress }, null, pretty ? 2 : undefined);
 }
 export function parseBackup(raw) {
   const data = JSON.parse(raw);
@@ -32,7 +32,7 @@ export function parseBackup(raw) {
   return incoming;
 }
 function filename() {
-  return `deutschmeister-progress-${new Date().toISOString().slice(0, 10)}.json`;
+  return `learn-german-progress-${new Date().toISOString().slice(0, 10)}.json`;
 }
 // Uses the Web Share API on iOS ("Save to Files" / AirDrop) and falls back to a download.
 export async function shareOrDownloadBackup(progress) {
@@ -42,7 +42,7 @@ export async function shareOrDownloadBackup(progress) {
     if (navigator.canShare) {
       const file = new File([json], name, { type: "application/json" });
       if (navigator.canShare({ files: [file] })) {
-        await navigator.share({ files: [file], title: "Deutsch Meister backup" });
+        await navigator.share({ files: [file], title: "Learn German backup" });
         return "shared";
       }
     }

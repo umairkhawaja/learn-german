@@ -8,20 +8,21 @@
 // tap after comparing it to the original — the grade is written only when
 // you move on, so that choice is yours.
 import { useState, useEffect, useMemo, useCallback, useRef } from "react";
-import { COLORS, MUTE, FAINT } from "../config/theme";
-import { keyOf, applyAnswer, saveProgress, isMastered } from "../engine/progress";
+import { COLORS } from "../config/theme";
+import { loadJson } from "../data/db";
+import { keyOf, applyAnswer, isMastered, isResting } from "../engine/progress";
 import { shuffle } from "../engine/quiz";
-import { SpeakBtn, isTypingTarget } from "./ui";
-import { ChipRow, weakFirst, ROUND, DRILL_ACCENT } from "./drillKit";
+import { Button, Empty, Loading, Panel, RoundBar, SpeakBtn, Summary, useKeys } from "./ui";
+import { ChipRow, weakFirst, ROUND } from "./drillKit";
 
 const CAT_ID = "satzbau";
 
 const TYPES = [
-  { value: "hauptsatz", label: "Hauptsatz", tags: ["hauptsatz"] },
-  { value: "frage", label: "Frage", tags: ["w-frage", "ja-nein-frage"] },
-  { value: "nebensatz", label: "Nebensatz", tags: ["nebensatz"] },
-  { value: "relativsatz", label: "Relativsatz", tags: ["relativsatz"] },
-  { value: "satzklammer", label: "Satzklammer", tags: ["satzklammer"] },
+  { value: "hauptsatz", label: "Main clause", tags: ["hauptsatz"] },
+  { value: "frage", label: "Question", tags: ["w-frage", "ja-nein-frage"] },
+  { value: "nebensatz", label: "Subordinate clause", tags: ["nebensatz"] },
+  { value: "relativsatz", label: "Relative clause", tags: ["relativsatz"] },
+  { value: "satzklammer", label: "Verb bracket", tags: ["satzklammer"] },
 ];
 
 // The rule a sentence type follows — shown after each answer.
@@ -36,18 +37,17 @@ const RULES = {
 
 let saved = null;
 
-export function SatzbauDrill({ progress, setProgress, recordAnswer, levelFilter }) {
+export function SatzbauDrill({ progress, write, recordAnswer, levelFilter }) {
   const [data, setData] = useState(null);
   const [f, setF] = useState(saved || { src: ["app"], types: TYPES.map((t) => t.value) });
   const set = (patch) => setF((prev) => { const n = { ...prev, ...patch }; saved = n; return n; });
   const progressRef = useRef(progress);
   progressRef.current = progress;
 
-  useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}data/satzbau.json`)
-      .then((r) => r.json()).then(setData)
-      .catch(() => setData({ items: [] }));
-  }, []);
+  const [error, setError] = useState(null);
+  const [open, setOpen] = useState(false);
+  const load = useCallback(() => { setError(null); loadJson("satzbau").then(setData).catch((e) => setError(e.message)); }, []);
+  useEffect(() => { load(); }, [load]);
 
   const pool = useMemo(() => {
     const tags = new Set(TYPES.filter((t) => f.types.includes(t.value)).flatMap((t) => t.tags));
@@ -80,7 +80,10 @@ export function SatzbauDrill({ progress, setProgress, recordAnswer, levelFilter 
   }, []);
 
   const restart = useCallback(() => {
-    const q = weakFirst(pool, (s) => progressRef.current[keyOf(CAT_ID, { w: s.de })]).slice(0, ROUND);
+    // Sentences built correctly rest until their review is due, like words.
+    const progOf = (s) => progressRef.current[keyOf(CAT_ID, { w: s.de })];
+    const open = pool.filter((s) => !isMastered(progOf(s)) && !isResting(progOf(s)));
+    const q = weakFirst(open.length ? open : pool, progOf).slice(0, ROUND);
     setQueue(q); setIdx(0); setResults([]); setDone(false);
     deal(q[0]);
   }, [pool, deal]);
@@ -90,169 +93,119 @@ export function SatzbauDrill({ progress, setProgress, recordAnswer, levelFilter 
   const s = queue[idx];
   const answer = placed.map((id) => s?.tok[id]);
 
-  const check = useCallback(() => {
+  const check = () => {
     if (!s || checked || placed.length !== s.tok.length) return;
     setChecked({ ok: answer.join(" ") === s.tok.join(" ") });
-  }, [s, checked, placed.length, answer]);
-
-  const next = useCallback(() => {
+  };
+  // Graded on moving on, so "my order is also correct" can still change it.
+  const next = () => {
     if (!checked) return;
     const ok = checked.ok || override;
-    const k = keyOf(CAT_ID, { w: s.de });
-    const np = { ...progressRef.current, [k]: applyAnswer(progressRef.current[k], ok) };
-    setProgress(np);
-    saveProgress(np);
-    recordAnswer?.(1);
+    write(CAT_ID, { w: s.de }, (prev) => applyAnswer(prev, ok));
+    recordAnswer(1);
     setResults((r) => [...r, { s, ok }]);
     if (idx + 1 >= queue.length) { setDone(true); return; }
     setIdx(idx + 1);
     deal(queue[idx + 1]);
-  }, [checked, override, s, idx, queue, deal, setProgress, recordAnswer]);
+  };
+  useKeys((e) => {
+    if (done) { if (e.key === "Enter") { restart(); return true; } return false; }
+    if (e.key === "Enter") { checked ? next() : check(); return true; }
+    if (e.key === "Backspace" && !checked) { setPlaced((p) => p.slice(0, -1)); return true; }
+    return false;
+  });
 
-  useEffect(() => {
-    const onKey = (e) => {
-      if (isTypingTarget(e.target) || e.metaKey || e.ctrlKey || e.altKey) return;
-      if (done) { if (e.key === "Enter") { restart(); e.preventDefault(); } return; }
-      if (e.key === "Enter") { checked ? next() : check(); e.preventDefault(); }
-      else if (e.key === "Backspace" && !checked) { setPlaced((p) => p.slice(0, -1)); e.preventDefault(); }
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [done, checked, check, next, restart]);
-
-  if (!data) return <div style={{ color: FAINT, textAlign: "center", padding: 40 }}>Loading…</div>;
+  if (!data) return <Loading error={error} onRetry={load} />;
 
   const filters = (
-    <div style={{ background: COLORS.surface, border: `1px solid ${COLORS.border}`, borderRadius: 12, padding: "10px 12px 6px", marginBottom: 12 }}>
-      <ChipRow label="Quelle" value={f.src} onChange={(v) => set({ src: v })}
-        options={[{ value: "app", label: `App-Sätze${levelFilter === "All" ? "" : ` (${levelFilter})`}` }, { value: "pud", label: "Echte Sätze (B1+)" }]} />
-      <ChipRow label="Satzart" value={f.types} onChange={(v) => set({ types: v })} options={TYPES} />
-      <div style={{ fontSize: 11, color: FAINT, marginBottom: 4 }}>{pool.length} Sätze offen · gemeisterte fallen raus</div>
-    </div>
-  );
-
-  const credit = f.src.includes("pud") && (
-    <div style={{ fontSize: 10.5, color: "#3f4651", marginTop: 14, textAlign: "center", lineHeight: 1.5 }}>
-      „Echte Sätze“: Universal Dependencies German PUD treebank (CC BY-SA 3.0), mit menschlicher Übersetzung.
-    </div>
+    <>
+      <div className="row" style={{ justifyContent: "space-between" }}>
+        <span className="note">{pool.length.toLocaleString()} sentences</span>
+        <Button small aria-pressed={open} aria-expanded={open} onClick={() => setOpen(!open)}>Options</Button>
+      </div>
+      {open && (
+        <Panel className="dm-reveal" style={{ marginTop: 10, paddingBottom: 4 }}>
+          <ChipRow label="Sentences from" value={f.src} onChange={(v) => set({ src: v })}
+            options={[{ value: "app", label: "The word bank" }, { value: "pud", label: "News and Wikipedia (B1+)" }]} />
+          <ChipRow label="Sentence type" value={f.types} onChange={(v) => set({ types: v })} options={TYPES} />
+        </Panel>
+      )}
+    </>
   );
 
   if (done) {
-    const score = results.filter((r) => r.ok).length;
+    const missed = results.filter((r) => !r.ok);
     return (
-      <div>
-        {filters}
-        <div className="dm-reveal" style={{ textAlign: "center", padding: "10px 0" }}>
-          <div style={{ fontSize: 13, color: MUTE, letterSpacing: 1, textTransform: "uppercase" }}>Runde fertig</div>
-          <div style={{ fontSize: 52, fontWeight: 800, color: DRILL_ACCENT, margin: "4px 0 14px" }}>{score}/{results.length}</div>
-          <button onClick={restart}
-            style={{ width: "100%", background: DRILL_ACCENT, border: "none", borderRadius: 12, padding: "14px", color: "#fff", fontSize: 15, fontWeight: 700, cursor: "pointer" }}>
-            Neue Runde →
-          </button>
+      <div>{filters}
+        <div style={{ marginTop: 14 }}>
+          <Summary score={results.length - missed.length} total={results.length}
+            missed={missed.map(({ s: m }) => ({ key: m.de, main: m.de, sub: m.en, speak: m.de }))}>
+            <Button kind="primary" block onClick={restart}>Next round</Button>
+          </Summary>
         </div>
-        {credit}
       </div>
     );
   }
-
-  if (!s) return <div>{filters}<div style={{ color: FAINT, textAlign: "center", padding: 30 }}>Keine offenen Sätze für diese Auswahl.</div></div>;
+  if (!s) return <div>{filters}<div style={{ marginTop: 14 }}><Empty title="No sentences for this choice">Choose another level or sentence type.</Empty></div></div>;
 
   const placedSet = new Set(placed);
   const full = placed.length === s.tok.length;
-  const ruleTags = s.tags.filter((t) => RULES[t]);
+  const right = checked && (checked.ok || override);
 
   return (
     <div>
       {filters}
-      <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 10 }}>
-        <div style={{ flex: 1, height: 5, background: "#1f1f1f", borderRadius: 999 }}>
-          <div style={{ width: `${((idx + (checked ? 1 : 0)) / queue.length) * 100}%`, height: 5, background: DRILL_ACCENT, borderRadius: 999, transition: "width .3s" }} />
+      <RoundBar done={idx} total={queue.length} />
+      <div className="card">
+        <div className="note">Build this sentence in German</div>
+        <p style={{ fontSize: 19, fontWeight: 600, margin: "6px 0 0", lineHeight: 1.4, color: COLORS.txtStrong }}>{s.en}</p>
+        <div role="group" aria-label="Your sentence" style={{
+          marginTop: 16, minHeight: 62, padding: 8, borderRadius: 12, background: COLORS.surfaceDeep, display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center",
+          border: `1.5px solid ${checked ? (right ? COLORS.success : COLORS.danger) : COLORS.borderSoft}`,
+        }}>
+          {!placed.length && <span className="note" style={{ padding: "0 6px" }}>Tap the words in order</span>}
+          {placed.map((id, i) => (
+            <Tile key={id} disabled={!!checked} onClick={() => setPlaced((p) => p.filter((x) => x !== id))}
+              tone={!checked ? null : checked.ok || s.tok[id] === s.tok[i] ? "good" : "bad"}>{s.tok[id]}</Tile>
+          ))}
+          {full && <span style={{ fontSize: 18, fontWeight: 700 }}>{s.end}</span>}
         </div>
-        <span style={{ fontSize: 12, color: FAINT, fontVariantNumeric: "tabular-nums" }}>{idx + 1}/{queue.length}</span>
-      </div>
-
-      <div style={{ background: "#131313", border: `1px solid ${DRILL_ACCENT}33`, borderRadius: 16, padding: "16px 16px 18px", marginBottom: 12 }}>
-        <div style={{ fontSize: 12, color: FAINT, textTransform: "uppercase", letterSpacing: 0.5 }}>Bau den Satz</div>
-        <div style={{ fontSize: 16, color: COLORS.txt, marginTop: 6, lineHeight: 1.45 }}>{s.en}</div>
-
-        {/* Answer line */}
-        <div aria-label="Deine Reihenfolge" style={{ marginTop: 14, minHeight: 52, padding: "8px", borderRadius: 12, background: "#0f0f0f", border: `1.5px dashed ${checked ? (checked.ok || override ? COLORS.success : COLORS.danger) : COLORS.borderSoft}`, display: "flex", flexWrap: "wrap", gap: 6, alignItems: "center" }}>
-          {placed.length === 0 && <span style={{ fontSize: 12.5, color: "#3f4651", padding: "0 4px" }}>Tippe die Wörter unten in der richtigen Reihenfolge an</span>}
-          {placed.map((id, i) => {
-            const wrongHere = checked && !checked.ok && s.tok[id] !== s.tok[i];
-            return (
-              <Tile key={id} lang="de" onClick={() => !checked && setPlaced((p) => p.filter((x) => x !== id))}
-                tone={checked ? (wrongHere ? "bad" : "good") : "placed"} disabled={!!checked}>
-                {s.tok[id]}
-              </Tile>
-            );
-          })}
-          {full && <span style={{ color: MUTE, fontSize: 18, fontWeight: 700 }}>{s.end}</span>}
-        </div>
-
-        {/* Word bank */}
         {!checked && (
-          <div style={{ marginTop: 12, display: "flex", flexWrap: "wrap", gap: 6 }}>
-            {tiles.filter((t) => !placedSet.has(t.id)).map((t) => (
-              <Tile key={t.id} lang="de" onClick={() => setPlaced((p) => [...p, t.id])}>{t.text}</Tile>
-            ))}
+          <div style={{ marginTop: 12, display: "flex", flexWrap: "wrap", gap: 6, minHeight: 44 }}>
+            {tiles.filter((t) => !placedSet.has(t.id)).map((t) => <Tile key={t.id} onClick={() => setPlaced((p) => [...p, t.id])}>{t.text}</Tile>)}
           </div>
         )}
-
         {checked && (
-          <div className="dm-reveal" role="status" aria-live="polite" style={{ marginTop: 14, borderTop: "1px solid #222", paddingTop: 12 }}>
-            <div style={{ fontSize: 14, fontWeight: 700, color: checked.ok || override ? COLORS.successText : COLORS.dangerText }}>
-              {checked.ok ? "Richtig ✓" : override ? "Als richtig gezählt ✓" : "Andere Reihenfolge"}
+          <div className="dm-reveal card-back" role="status" aria-live="polite">
+            <div style={{ fontWeight: 700, color: right ? COLORS.successText : COLORS.dangerText }}>
+              {checked.ok ? "Right" : override ? "Counted as right" : "The original has another order"}
             </div>
-            <div style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 6 }}>
-              <span lang="de" style={{ fontSize: 16.5, color: COLORS.txtStrong, fontWeight: 600, lineHeight: 1.45 }}>{s.de}</span>
-              <SpeakBtn text={s.de} color={DRILL_ACCENT} size={28} />
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 8, marginTop: 6 }}>
+              <span lang="de" style={{ fontSize: 17, color: COLORS.txtStrong, fontWeight: 600, lineHeight: 1.45 }}>{s.de}</span>
+              <SpeakBtn text={s.de} />
             </div>
-            {ruleTags.map((t) => (
-              <div key={t} style={{ fontSize: 12.5, color: "#9aa6b6", marginTop: 8, lineHeight: 1.5 }}>💡 {RULES[t]}</div>
-            ))}
-            {!checked.ok && (
-              <button onClick={() => setOverride(!override)}
-                style={{ marginTop: 10, background: "transparent", border: `1px solid ${COLORS.borderSoft}`, borderRadius: 8, color: override ? COLORS.successText : FAINT, fontSize: 12, cursor: "pointer", padding: "6px 10px" }}>
-                {override ? "↺ Doch als falsch zählen" : "Meine Reihenfolge ist auch korrekt"}
-              </button>
-            )}
+            {s.tags.filter((t) => RULES[t]).map((t) => <div key={t} className="note" style={{ marginTop: 8 }}>{RULES[t]}</div>)}
+            {!checked.ok && <Button small style={{ marginTop: 12 }} onClick={() => setOverride(!override)}>{override ? "Count it as wrong after all" : "My order is also correct"}</Button>}
           </div>
         )}
       </div>
-
-      {!checked ? (
-        <div style={{ display: "flex", gap: 8 }}>
-          <button onClick={() => setPlaced([])} disabled={!placed.length}
-            style={{ flex: "0 0 auto", background: COLORS.surfaceAlt, border: `1px solid ${COLORS.borderSoft}`, borderRadius: 12, padding: "14px 16px", color: MUTE, fontSize: 14, cursor: placed.length ? "pointer" : "default" }}>
-            Zurücksetzen
-          </button>
-          <button onClick={check} disabled={!full}
-            style={{ flex: 1, background: full ? DRILL_ACCENT : "#2a1a1d", border: "none", borderRadius: 12, padding: "14px", color: full ? "#fff" : "#6b4a50", fontSize: 15, fontWeight: 700, cursor: full ? "pointer" : "default" }}>
-            Prüfen
-          </button>
-        </div>
-      ) : (
-        <button onClick={next}
-          style={{ width: "100%", background: DRILL_ACCENT, border: "none", borderRadius: 12, padding: "14px", color: "#fff", fontSize: 15, fontWeight: 700, cursor: "pointer" }}>
-          {idx + 1 >= queue.length ? "Runde beenden" : "Weiter →"}
-        </button>
-      )}
-      <div className="dm-kbd-tip" style={{ textAlign: "center", marginTop: 10, fontSize: 11, color: "#4a4f59" }}>Enter prüft · Rücktaste nimmt das letzte Wort zurück</div>
-      {credit}
+      <div className="grade">
+        {checked ? <Button kind="primary" onClick={next}>{idx + 1 >= queue.length ? "Finish round" : "Continue"}</Button> : <>
+          <Button onClick={() => setPlaced([])} disabled={!placed.length} style={{ flex: "0 0 auto" }}>Clear</Button>
+          <Button kind="primary" onClick={check} disabled={!full}>Check</Button>
+        </>}
+      </div>
+      {f.src.includes("pud") && <p className="note" style={{ marginTop: 14, fontSize: 12 }}>News and Wikipedia sentences: Universal Dependencies German PUD treebank, CC BY-SA 3.0.</p>}
     </div>
   );
 }
 
-function Tile({ children, onClick, tone, disabled, lang }) {
-  const look = {
-    placed: { bg: "#1f1a2e", border: "#6d5bd0", color: COLORS.txtStrong },
-    good: { bg: "#0a2a16", border: COLORS.success, color: "#bbf7d0" },
-    bad: { bg: "#2a0d0d", border: COLORS.danger, color: COLORS.dangerText },
-  }[tone] || { bg: "#1a1a1a", border: COLORS.borderSoft, color: COLORS.txt };
+function Tile({ children, onClick, tone, disabled }) {
+  const look = { good: [COLORS.successBg, COLORS.success, COLORS.successText], bad: [COLORS.dangerBg, COLORS.danger, COLORS.dangerText] }[tone]
+    || [COLORS.surfaceAlt, COLORS.borderSoft, COLORS.txtStrong];
   return (
-    <button onClick={onClick} disabled={disabled} lang={lang}
-      style={{ background: look.bg, border: `1.5px solid ${look.border}`, borderRadius: 9, padding: "8px 11px", minHeight: 38, color: look.color, fontSize: 15, fontWeight: 600, cursor: disabled ? "default" : "pointer" }}>
+    <button type="button" lang="de" onClick={onClick} disabled={disabled} className="de"
+      style={{ background: look[0], border: `1.5px solid ${look[1]}`, color: look[2], borderRadius: 9, padding: "6px 12px", minHeight: 44, fontSize: 18, cursor: disabled ? "default" : "pointer" }}>
       {children}
     </button>
   );

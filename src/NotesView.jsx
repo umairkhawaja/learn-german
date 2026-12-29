@@ -9,7 +9,7 @@ import {
 } from "./notesConfig";
 import { fetchNotionPage, fetchNotionChildPages } from "./notionClient";
 import { COLORS, TXT, MUTE, FAINT } from "./config/theme";
-import { levelMeta } from "./config/levels";
+import { Button, Icon, Segmented } from "./components/ui";
 
 // Match a leading level token in a subpage title, ignoring a leading emoji.
 // "🇩🇪 A1 Course Notes — Learn German" → "A1"; "05 · Die Fälle … [A1–A2]" → null.
@@ -106,10 +106,7 @@ function NotionPage({ pageId, proxyUrl }) {
   return (
     <div>
       {pageStack.length > 1 && (
-        <button onClick={popPage}
-          style={{ marginBottom: 14, background: "transparent", border: `1px solid ${COLORS.borderSoft}`, borderRadius: 10, padding: "7px 14px", color: MUTE, fontSize: 13, cursor: "pointer" }}>
-          ← Back
-        </button>
+        <Button small onClick={popPage} style={{ marginBottom: 14 }}>Back</Button>
       )}
       {!recordMap ? (
         <div style={{ color: FAINT, fontSize: 13, padding: "20px 0" }}>Loading…</div>
@@ -191,7 +188,7 @@ export function NotesView() {
   if (loadError) {
     return (
       <div style={{ color: COLORS.dangerText, fontSize: 13, padding: "20px 0" }}>
-        Failed to load notes: {loadError}
+        Your notes didn’t load ({loadError}). Notes need a connection; reopen this tab when you are online.
       </div>
     );
   }
@@ -218,25 +215,9 @@ export function NotesView() {
 
   const chapterList = (
     <nav aria-label="Chapters">
-      {/* Each level wears its colour from config/levels (A1 green, A2
-          orange, B1 blue …), the same as the level chips everywhere else. */}
       {levels.length > 1 && (
-        <div style={{ display: "flex", gap: 6, marginBottom: 12, flexWrap: "wrap" }}>
-          {levels.map((l) => {
-            const on = level === l;
-            const color = levelMeta(l).color;
-            return (
-              <button key={l} onClick={() => { setLevel(l); setPageIdx(0); window.scrollTo({ top: 0 }); }} aria-pressed={on}
-                style={{
-                  padding: "6px 12px", minHeight: 32, borderRadius: 10, border: `1.5px solid ${on ? color : COLORS.borderSoft}`,
-                  background: on ? color + "18" : "transparent",
-                  color: on ? color : MUTE, fontSize: 12.5, fontWeight: 700, cursor: "pointer",
-                }}>
-                {l}
-              </button>
-            );
-          })}
-        </div>
+        <Segmented soft label="Level" value={level} options={levels.map((l) => ({ value: l, label: l }))} style={{ marginBottom: 12 }}
+          onChange={(l) => { setLevel(l); setPageIdx(0); window.scrollTo({ top: 0 }); }} />
       )}
       <ul style={{ listStyle: "none", margin: 0, padding: 0, display: "flex", flexDirection: "column", gap: 2 }}>
         {pages.map((p, i) => {
@@ -246,10 +227,10 @@ export function NotesView() {
             <li key={p.pageId}>
               <button onClick={() => pickPage(i)} aria-current={on ? "page" : undefined}
                 style={{
-                  display: "block", width: "100%", textAlign: "left", padding: "7px 10px", borderRadius: 8,
+                  display: "block", width: "100%", textAlign: "left", padding: "7px 10px", borderRadius: "0 8px 8px 0",
                   border: "none", borderLeft: `2px solid ${on ? COLORS.accent : "transparent"}`,
                   background: on ? COLORS.accent + "1f" : "transparent",
-                  color: on ? COLORS.accentText : TXT, fontSize: 13, lineHeight: 1.35, cursor: "pointer",
+                  color: on ? COLORS.accentText : TXT, fontSize: 14, lineHeight: 1.35, minHeight: 40, cursor: "pointer",
                 }}>
                 <span style={{ fontWeight: on ? 700 : 500 }}>{main}</span>
                 {sub && <span style={{ display: "block", fontSize: 11.5, color: on ? COLORS.accentText : FAINT, opacity: on ? 0.8 : 1, marginTop: 1 }}>{sub}</span>}
@@ -273,7 +254,7 @@ export function NotesView() {
             so the chapter itself is all that's on the page. */}
         <button className="dm-notes-toggle" onClick={() => setDrawerOpen(true)}
           aria-haspopup="dialog" aria-expanded={drawerOpen}>
-          <span aria-hidden="true" style={{ fontSize: 16 }}>☰</span>
+          <Icon name="menu" size={18} />
           <span style={{ minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
             {current ? current.main : "Chapters"}
           </span>
@@ -295,10 +276,7 @@ export function NotesView() {
           <div className="dm-notes-drawer-panel" onClick={(e) => e.stopPropagation()}>
             <div style={{ display: "flex", alignItems: "center", marginBottom: 12 }}>
               <div style={{ fontSize: 15, fontWeight: 700, color: TXT }}>Chapters</div>
-              <button onClick={() => setDrawerOpen(false)} aria-label="Close"
-                style={{ marginLeft: "auto", background: "transparent", border: `1px solid ${COLORS.borderSoft}`, borderRadius: 8, color: MUTE, padding: "4px 10px", fontSize: 14, cursor: "pointer" }}>
-                ✕
-              </button>
+              <button type="button" className="icon-btn" style={{ marginLeft: "auto" }} onClick={() => setDrawerOpen(false)} aria-label="Close"><Icon name="cross" /></button>
             </div>
             {chapterList}
           </div>

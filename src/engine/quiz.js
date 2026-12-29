@@ -1,5 +1,5 @@
 // ── Quiz engine: question building + session selection ────────
-import { keyOf, isMastered } from "./progress";
+import { keyOf, isMastered, isStarted, isDue, isResting, needsRefresh } from "./progress";
 import { lvlOf } from "../config/levels";
 
 export const SESSION_LEN = 10;
@@ -43,10 +43,16 @@ export function distractors(pool, correct, accessor, n = 3, skip = null, given =
   return out;
 }
 
-// Two entries mean the same thing when their English glosses match once
-// case, spacing and a leading "to " are ignored.
-const gloss = (it) => String(it?.e || "").toLowerCase().replace(/^to\s+/, "").replace(/\s+/g, " ").trim();
-export const sameMeaning = (a) => (b) => b !== a && gloss(b) !== "" && gloss(b) === gloss(a);
+// Two entries mean the same thing when they share an English gloss, ignoring
+// case, notes in brackets and a leading "to ". Whole-string equality missed
+// "to decide" against "to decide / resolve", so a right answer could be
+// offered as a wrong one.
+const glosses = (it) => String(it?.e || "").toLowerCase().replace(/\([^)]*\)/g, " ")
+  .split(/[/,;]/).map((g) => g.replace(/^\s*to\s+/, "").replace(/\s+/g, " ").trim()).filter(Boolean);
+export const sameMeaning = (a) => {
+  const mine = new Set(glosses(a));
+  return (b) => b !== a && glosses(b).some((g) => mine.has(g));
+};
 
 // `promptLang` marks which language the prompt itself is in. The card sets
 // lang= from it, so a screen reader and the browser's own text handling do not
@@ -61,76 +67,88 @@ export function mcq(prompt, sub, answer, options, promptLang = "de") {
   };
 }
 
-// ── Chunked mastery: work a fixed-size batch of words until every
-// one is mastered before the next batch is introduced ─────────
-// `pool` is expected to already exclude mastered items (callers filter
-// via isMastered — see QuizView). The batch is the first `chunkSize`
-// unmastered words in data order; anything already started stays in it
-// however the batch shifts, so new words only appear as mastered ones
-// drop out of `pool`.
-//
-// The previous version returned *only* the started words as soon as there
-// were any, which collapsed the batch: answer one question and the next
-// session is that single word, drilled alone until mastered, then two —
-// while the view above it still said "New chunk: 10 words". ChunksView had
-// already had to write its own copy of this to avoid exactly that, and now
-// shares this one.
+// ── Typed answers ─────────────────────────────────────────────
+// ae/oe/ue/ss are accepted for ä/ö/ü/ß, and capitals are not graded.
+const fold = (t) => String(t).toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue")
+  .replace(/ß/g, "ss").replace(/[.!?…,]/g, "").replace(/\s+/g, " ").trim();
+function editDistance(a, b) {
+  let row = Array.from({ length: b.length + 1 }, (_, i) => i);
+  for (let i = 1; i <= a.length; i++) {
+    const next = [i];
+    for (let j = 1; j <= b.length; j++)
+      next[j] = Math.min(next[j - 1] + 1, row[j] + 1, row[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    row = next;
+  }
+  return row[b.length];
+}
+const ARTICLE = /^(der|die|das)\s+/;
+// → { ok, hint }. `accept` holds every German word with the same meaning.
+export function checkTyped(given, answer, accept = [answer]) {
+  const g = fold(given);
+  if (!g) return { ok: false, hint: null };
+  if (accept.some((a) => fold(a) === g)) return { ok: true, hint: null };
+  const target = fold(answer);
+  if (ARTICLE.test(target) && g.replace(ARTICLE, "") === target.replace(ARTICLE, ""))
+    return { ok: false, hint: `Right word, but the article is “${answer.split(" ")[0]}”.` };
+  if (target.length > 4 && editDistance(g, target) === 1)
+    return { ok: false, hint: "One letter off. Check the spelling." };
+  return { ok: false, hint: null };
+}
+
+// ── The working batch ─────────────────────────────────────────
+// `pool` already excludes mastered items. Words due for review come first,
+// then new ones fill the batch. Words answered correctly are resting until
+// their interval has passed and do not hold a place, so new words arrive at
+// the pace reviews leave room for. When everything started is resting and
+// nothing new is left, the batch is the resting words, soonest first.
 export const CHUNK_SIZE = 10;
 
-export function pickChunk(pool, progress, catId, chunkSize = CHUNK_SIZE) {
-  const started = [], fresh = [];
+// Words the course and the exam lists mark as essential come before the rest.
+const priority = (it) => (it.core ? 0 : it.dnl ? 1 : 2);
+const coreFirst = (items) => items.map((it, i) => [priority(it), i, it])
+  .sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]);
+
+export function splitPool(pool, progress, catId, now = Date.now()) {
+  const due = [], fresh = [], resting = [];
   for (const it of pool) {
     const p = progress[keyOf(catId, it)];
-    (p && p.total > 0 ? started : fresh).push(it);
+    (!isStarted(p) ? fresh : isResting(p, now) ? resting : due).push(it);
   }
-  // Never shrink below the words already in play: if more than `chunkSize`
-  // have been started (a wider batch from an earlier setting, or words met
-  // in the Mixed deck), they all stay until they are finished.
-  return [...started, ...fresh].slice(0, Math.max(chunkSize, started.length));
+  return { due, fresh: coreFirst(fresh), resting };
 }
 
-// ── Single-category session, scoped to the active chunk ────────
+export function pickChunk(pool, progress, catId, chunkSize = CHUNK_SIZE, now = Date.now()) {
+  const { due, fresh, resting } = splitPool(pool, progress, catId, now);
+  const batch = [...due, ...fresh].slice(0, chunkSize);
+  if (batch.length) return batch;
+  const dueAt = (it) => progress[keyOf(catId, it)]?.due || 0;
+  return resting.sort((a, b) => dueAt(a) - dueAt(b)).slice(0, chunkSize);
+}
+
+// A word you have met and keep getting wrong.
+export const isWeak = (p) => !!p && p.total >= 2 && p.correct / p.total < 0.7 && !isMastered(p);
+
+// ── Single-category session, scoped to the working batch ───────
 export function pickSession(pool, progress, catId, focusWeak) {
-  const chunk = pickChunk(pool, progress, catId);
-  let candidates = chunk;
-  if (focusWeak) {
-    const weak = chunk.filter((it) => {
-      const p = progress[keyOf(catId, it)];
-      return !p || p.mastery < 3;
-    });
-    if (weak.length >= 4) candidates = weak;
-  }
-  // weight: weaker / unseen words appear more often
-  const weighted = candidates.map((it) => {
+  const weak = focusWeak ? pool.filter((it) => isWeak(progress[keyOf(catId, it)])) : [];
+  const candidates = weak.length ? weak : pickChunk(pool, progress, catId);
+  return weightedSample(candidates.map((it) => {
     const p = progress[keyOf(catId, it)];
-    const m = p ? p.mastery : 0;
-    let w = 5 - m + 1; // 1..6
-    if (!p || !p.total) w += 3; // unseen boost
-    return { it, w };
-  });
-  return weightedSample(weighted, SESSION_LEN);
+    return { it, w: 6 - (p?.mastery || 0) + (p?.total ? 0 : 3) };
+  }), SESSION_LEN);
 }
 
-// The two numbers the header and the tab badges report, in one pass.
-//
-// `backlog` is the already-introduced-but-not-yet-mastered words across every
-// category, subject to the level filter — the count that gates new words
-// unlocking in any category that has one.
-//
-// `due` is the subset of that backlog whose SRS interval has elapsed. The
-// schedule in engine/progress has always been written on every answer, but
-// nothing in the app ever read it back: there was no way to see that eleven
-// words were ready for review today, which is the whole point of spacing
-// them. Both numbers come out of one pass.
+// Started-but-not-mastered words across every category at this level, and how
+// many of them are due today.
 export function reviewCounts(db, categories, progress, levelFilter, now = Date.now()) {
   let backlog = 0, due = 0;
   for (const cat of categories) {
     for (const it of db[cat.key] || []) {
       if (levelFilter !== "All" && lvlOf(it) !== levelFilter) continue;
       const p = progress[keyOf(cat.id, it)];
-      if (!p || !p.total || isMastered(p)) continue;
+      if (!isStarted(p) || isMastered(p)) continue;
       backlog++;
-      if (p.due == null || p.due <= now) due++;
+      if (isDue(p, now)) due++;
     }
   }
   return { backlog, due };
@@ -194,21 +212,24 @@ export const MIXED_CATEGORY_WEIGHTS = {
 
 export const mixedWeightOf = (catId) => MIXED_CATEGORY_WEIGHTS[catId] || 1;
 
-// 0 = due for review, 1 = started but not due yet, 2 = never seen.
-function srsTier(p, now) {
-  if (!p || !p.total) return 2;
-  return p.due == null || p.due <= now ? 0 : 1;
+// Draw order: due for review, then new words with the essential ones first,
+// then words that are still resting (answering those early earns nothing).
+function drawTier(p, item, now) {
+  if (isDue(p, now)) return 0;
+  if (isStarted(p)) return 4;
+  return 1 + priority(item);
 }
 
 // Everything practisable right now: unmastered, in the chosen level and
 // in one of the chosen categories. Returned as { item, cat } entries.
-export function mixedPool(db, categories, progress, levelFilter, catIds = MIXED_CATEGORY_IDS) {
+export function mixedPool(db, categories, progress, levelFilter, catIds = MIXED_CATEGORY_IDS, refresh = false) {
   const out = [];
   for (const cat of categories) {
     if (!catIds.includes(cat.id)) continue;
     for (const it of db[cat.key] || []) {
       if (levelFilter !== "All" && lvlOf(it) !== levelFilter) continue;
-      if (isMastered(progress[keyOf(cat.id, it)])) continue;
+      const p = progress[keyOf(cat.id, it)];
+      if (refresh ? !needsRefresh(p) : isMastered(p)) continue;
       out.push({ item: it, cat });
     }
   }
@@ -221,26 +242,26 @@ export function mixedPool(db, categories, progress, levelFilter, catIds = MIXED_
 // ones, so a review you owe can sit unseen behind forty fresh words.
 export function pickMixedDeck(
   db, categories, progress, levelFilter,
-  { size = MIXED_DECK_SIZE, catIds = MIXED_CATEGORY_IDS, dueOnly = false } = {}
+  { size = MIXED_DECK_SIZE, catIds = MIXED_CATEGORY_IDS, dueOnly = false, refresh = false } = {}
 ) {
   const now = Date.now();
 
-  // One priority queue per category: due words first, then words already
-  // started, then unseen ones — each tier shuffled so the draw spans the
-  // whole level rather than the head of the file.
+  // One priority queue per category (see drawTier), each tier shuffled so the
+  // draw spans the whole level rather than the head of the file. `refresh`
+  // deals mastered words whose long interval has passed instead.
   const queues = [];
   for (const cat of categories) {
     if (!catIds.includes(cat.id)) continue;
-    const tiers = [[], [], []];
+    const tiers = [[], [], [], [], []];
     for (const it of db[cat.key] || []) {
       if (levelFilter !== "All" && lvlOf(it) !== levelFilter) continue;
       const p = progress[keyOf(cat.id, it)];
-      if (isMastered(p)) continue;
-      const tier = srsTier(p, now);
+      if (refresh ? !needsRefresh(p, now) : isMastered(p)) continue;
+      const tier = drawTier(p, it, now);
       if (dueOnly && tier !== 0) continue;
       tiers[tier].push({ item: it, cat });
     }
-    const items = [...shuffle(tiers[0]), ...shuffle(tiers[1]), ...shuffle(tiers[2])];
+    const items = tiers.flatMap(shuffle);
     if (items.length) queues.push({ items, weight: mixedWeightOf(cat.id), cursor: 0 });
   }
   if (queues.length === 0) return [];

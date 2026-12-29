@@ -1,11 +1,12 @@
 {
-  "name": "deutsch-meister",
+  "name": "learn-german",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run data:check && vite build",
+    "test": "vitest run",
+    "build": "npm run data:check && npm test && vite build",
     "preview": "vite preview",
     "data:check": "node scripts/validate-data.mjs && node scripts/check-kasus.mjs",
     "data:verify": "node scripts/verify-german-dictionary.mjs",
@@ -14,6 +15,7 @@
     "nouns:fix": "node scripts/validate-nouns.mjs --apply"
   },
   "dependencies": {
+    "@fontsource/barlow-semi-condensed": "^6.0.1",
     "idb-keyval": "^6.2.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -22,6 +24,7 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
     "vite": "^5.4.11",
-    "vite-plugin-pwa": "^0.21.1"
+    "vite-plugin-pwa": "^0.21.1",
+    "vitest": "^2.1.9"
   }
 }

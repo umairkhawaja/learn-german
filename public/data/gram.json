@@ -7,17 +7,8 @@
   "ce": "None — keeps word order",
   "ex": "Ich esse, denn ich habe Hunger. — I am eating because I am hungry.",
   "mh": "ADUSO: D=denn. Unlike weil, denn does NOT kick verb to end.",
-  "lvl": "A1"
- },
- {
-  "w": "und",
-  "e": "and",
-  "wt": "Conjunction",
-  "st": "Coordinating (ADUSO)",
-  "ce": "None — keeps word order",
-  "ex": "Er liest und sie schreibt. — He reads and she writes.",
-  "mh": "ADUSO: U=und.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "sondern",
@@ -25,19 +16,11 @@
   "wt": "Conjunction",
   "st": "Coordinating (ADUSO)",
   "ce": "None — keeps word order",
-  "ex": "Ich trinke nicht Tee, sondern Kaffee.",
+  "ex": "Ich trinke nicht Tee, sondern Kaffee. — I don't drink tea, I drink coffee.",
   "mh": "ADUSO: S=sondern. Always follows a negation to correct it.",
-  "lvl": "A2"
- },
- {
-  "w": "oder",
-  "e": "or",
-  "wt": "Conjunction",
-  "st": "Coordinating (ADUSO)",
-  "ce": "None — keeps word order",
-  "ex": "Gehen wir ins Kino, oder bleiben wir zu Hause? — Shall we go to the cinema, or shall we stay at home?",
-  "mh": "ADUSO: O=oder.",
-  "lvl": "A1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "aber",
@@ -47,7 +30,8 @@
   "ce": "None — keeps word order",
   "ex": "Ich bin müde, aber ich lerne weiter. — I am tired, but I keep studying.",
   "mh": "ADUSO: A=aber. Zero position — no word order change.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "wenn",
@@ -67,7 +51,9 @@
   "ce": "Verb to end (subordinating)",
   "ex": "Ich esse, weil ich Hunger habe. — I am eating because I am hungry.",
   "mh": "Verb-Kicker! Verb RUNS to the END. weil vs denn: same meaning, different word order.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "falls",
@@ -75,7 +61,7 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Falls es regnet, bleibe ich zu Hause.",
+  "ex": "Falls es regnet, bleibe ich zu Hause. — If it rains, I'll stay at home.",
   "mh": "Verb-Kicker. falls = if something might happen (contingency).",
   "lvl": "B1"
  },
@@ -85,9 +71,10 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Lerne Deutsch, damit du in Berlin leben kannst.",
+  "ex": "Lerne Deutsch, damit du in Berlin leben kannst. — Learn German so that you can live in Berlin.",
   "mh": "Verb-Kicker as conjunction. Don't confuse with da-word 'damit' = with it.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "bevor",
@@ -95,9 +82,11 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Wasch die Hände, bevor du isst.",
+  "ex": "Wasch die Hände, bevor du isst. — Wash your hands before you eat.",
   "mh": "Verb-Kicker. be+vor = before. Sounds close to English.",
-  "lvl": "A2"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "dass",
@@ -105,9 +94,10 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Ich weiß, dass du klug bist.",
+  "ex": "Ich weiß, dass du klug bist. — I know that you are clever.",
   "mh": "Double-s. Verb kicks to end of clause.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "als",
@@ -115,9 +105,10 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Als ich ein Kind war, spielte ich oft.",
+  "ex": "Als ich ein Kind war, spielte ich oft. — When I was a child, I often played.",
   "mh": "Verb-Kicker. als=WHEN for one-time past only. Also: 'bigger THAN' in comparisons.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "ob",
@@ -125,9 +116,10 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Ich weiß nicht, ob er kommt.",
+  "ex": "Ich weiß nicht, ob er kommt. — I don't know whether he is coming.",
   "mh": "Verb-Kicker. Turns a yes/no question into an embedded clause.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "nachdem",
@@ -135,9 +127,11 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Nachdem er gegessen hatte, ging er schlafen.",
+  "ex": "Nachdem er gegessen hatte, ging er schlafen. — After he had eaten, he went to sleep.",
   "mh": "Verb-Kicker. nach+dem = after. Tense in the nachdem clause is one step back.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "während",
@@ -145,9 +139,11 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Ich lese, während er kocht.",
+  "ex": "Ich lese, während er kocht. — I read while he cooks.",
   "mh": "Verb-Kicker as conjunction. Also a genitive preposition meaning 'during'.",
-  "lvl": "A2"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "obwohl",
@@ -155,9 +151,11 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Wir gehen raus, obwohl es regnet.",
+  "ex": "Wir gehen raus, obwohl es regnet. — We're going out although it's raining.",
   "mh": "Verb-Kicker. ob+wohl = although. Signals contrast against expectation.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "trotzdem",
@@ -165,9 +163,10 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Es regnet. Trotzdem gehe ich joggen.",
+  "ex": "Es regnet. Trotzdem gehe ich joggen. — It's raining. I'm going jogging anyway.",
   "mh": "Inverter. trotz+dem = despite that. Signals defiance of expectation.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "sonst",
@@ -175,9 +174,11 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Beeil dich, sonst verpassen wir den Zug.",
+  "ex": "Beeil dich, sonst verpassen wir den Zug. — Hurry up, or we'll miss the train.",
   "mh": "Inverter. Implies a warning or consequence.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "deshalb",
@@ -185,9 +186,11 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Es regnet. Deshalb bleibe ich hier.",
+  "ex": "Es regnet. Deshalb bleibe ich hier. — It's raining. That's why I'm staying here.",
   "mh": "Inverter: Connector + VERB + Subject. deshalb=darum, both mean therefore.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "danach",
@@ -195,9 +198,10 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Wir essen. Danach schauen wir einen Film.",
+  "ex": "Wir essen. Danach schauen wir einen Film. — We'll eat. Afterwards we'll watch a film.",
   "mh": "Inverter. da+nach = after that. Signals time sequence.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "um",
@@ -207,7 +211,8 @@
   "ce": "Accusative",
   "ex": "Wir sitzen um den Tisch und essen um 9 Uhr. — We are sitting around the table and eating at 9 o'clock.",
   "mh": "DOGFU: U=um. Accusative. Two uses: physically around + exact clock time.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "für",
@@ -217,7 +222,8 @@
   "ce": "Accusative",
   "ex": "Das Geschenk ist für den Hund. — The present is for the dog.",
   "mh": "DOGFU: F=für. Always Accusative. Very common.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "darum",
@@ -225,9 +231,11 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Es ist spät. Darum gehe ich jetzt.",
+  "ex": "Es ist spät. Darum gehe ich jetzt. — It's late. That's why I'm leaving now.",
   "mh": "Inverter: same as deshalb. Both mean therefore/that's why.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "ohne",
@@ -235,9 +243,10 @@
   "wt": "Preposition",
   "st": "Accusative Only",
   "ce": "Accusative",
-  "ex": "Ich gehe nie ohne meinen Schirm aus.",
+  "ex": "Ich gehe nie ohne meinen Schirm aus. — I never go out without my umbrella.",
   "mh": "DOGFU: O=ohne. Always Accusative.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "durch",
@@ -245,9 +254,11 @@
   "wt": "Preposition",
   "st": "Accusative Only",
   "ce": "Accusative",
-  "ex": "Wir gehen durch den Wald.",
+  "ex": "Wir gehen durch den Wald. — We are walking through the forest.",
   "mh": "DOGFU: D=durch. Always Accusative.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "außerdem",
@@ -255,9 +266,11 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Es ist spät. Außerdem bin ich müde.",
+  "ex": "Es ist spät. Außerdem bin ich müde. — It's late. Besides, I'm tired.",
   "mh": "Inverter. außer+dem = besides that. Adds another reason.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "gegen",
@@ -267,7 +280,8 @@
   "ce": "Accusative",
   "ex": "Er fährt gegen den Baum. — He drives into the tree.",
   "mh": "DOGFU: G=gegen. Accusative. Two uses: physical opposition + approximate time.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "aus",
@@ -277,7 +291,8 @@
   "ce": "Dative",
   "ex": "Ich komme aus dem Haus. Ich bin aus Deutschland. — I am coming out of the house. I am from Germany.",
   "mh": "Blue Danube Dative. aus = out of / from (origin). Essential for introducing yourself.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "mit",
@@ -287,7 +302,8 @@
   "ce": "Dative",
   "ex": "Ich fahre mit dem Auto. Kommst du mit? — I am going by car. Are you coming along?",
   "mh": "Blue Danube Dative. mit = with. Also used for transport mode.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "nach",
@@ -297,7 +313,8 @@
   "ce": "Dative",
   "ex": "Nach dem Essen gehen wir. Ich fahre nach Berlin. — After the meal we are leaving. I am going to Berlin.",
   "mh": "Blue Danube Dative. nach = after (time) OR to (cities/countries without article).",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "bei",
@@ -305,9 +322,10 @@
   "wt": "Preposition",
   "st": "Dative Only",
   "ce": "Dative",
-  "ex": "Ich bin beim Arzt. Ich wohne bei meinen Eltern.",
+  "ex": "Ich bin beim Arzt. Ich wohne bei meinen Eltern. — I'm at the doctor's. I live with my parents.",
   "mh": "Blue Danube Dative. bei = at/near/with. bei+dem = beim (contraction).",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "seit",
@@ -315,9 +333,10 @@
   "wt": "Preposition",
   "st": "Dative Only",
   "ce": "Dative",
-  "ex": "Ich lerne seit einem Jahr Deutsch.",
+  "ex": "Ich lerne seit einem Jahr Deutsch. — I have been learning German for a year.",
   "mh": "Blue Danube Dative. seit = since/for. For something still going on, German uses the present tense: Ich wohne seit 2020 hier (= I have lived here since 2020).",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "außer",
@@ -325,9 +344,11 @@
   "wt": "Preposition",
   "st": "Dative Only",
   "ce": "Dative",
-  "ex": "Alle außer dem Lehrer lachen.",
+  "ex": "Alle außer dem Lehrer lachen. — Everyone except the teacher is laughing.",
   "mh": "Blue Danube Dative. außer = except for.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "zu",
@@ -337,7 +358,8 @@
   "ce": "Dative",
   "ex": "Ich gehe zum Bahnhof. Ich gehe zur Schule. — I am going to the station. I am going to school.",
   "mh": "Blue Danube Dative. zu+dem=zum, zu+der=zur. For places/people with article. nach for cities.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "von",
@@ -347,7 +369,8 @@
   "ce": "Dative",
   "ex": "Das Buch ist von Goethe. Ich komme von der Arbeit. — The book is by Goethe. I am coming from work.",
   "mh": "Blue Danube Dative. von = from/by. von+dem = vom (contraction).",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "auf",
@@ -357,7 +380,8 @@
   "ce": "Accusative or Dative",
   "ex": "Ich lege das Buch auf den Tisch. (Acc) / Das Buch liegt auf dem Tisch. (Dat) — I put the book on the table. / The book is lying on the table.",
   "mh": "Wohin?=Acc (movement), Wo?=Dat (location). auf = on top of horizontal surfaces.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "vor",
@@ -367,7 +391,8 @@
   "ce": "Accusative or Dative",
   "ex": "Stell das Auto vor die Tür. (Acc) / Das Auto steht vor der Tür. (Dat) — Put the car in front of the door. / The car is in front of the door.",
   "mh": "Wohin?=Acc, Wo?=Dat. Also: vor kurzem (a little while ago).",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "statt",
@@ -375,9 +400,10 @@
   "wt": "Preposition",
   "st": "Genitive",
   "ce": "Genitive",
-  "ex": "Statt des Tees trinke ich Kaffee.",
+  "ex": "Statt des Tees trinke ich Kaffee. — I'm drinking coffee instead of tea.",
   "mh": "Genitive in writing. statt/anstatt = instead of. Spoken: statt+Dative common.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "unter",
@@ -387,7 +413,8 @@
   "ce": "Accusative or Dative",
   "ex": "Der Hund kriecht unter den Stuhl. (Acc) / Der Hund schläft unter dem Stuhl. (Dat) — The dog crawls under the chair. / The dog sleeps under the chair.",
   "mh": "Wohin?=Acc (movement), Wo?=Dat (location).",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "hinter",
@@ -397,7 +424,9 @@
   "ce": "Accusative or Dative",
   "ex": "Geh hinter das Haus! (Acc) / Wir stehen hinter dem Haus. (Dat) — Go behind the house! / We are standing behind the house.",
   "mh": "Wohin?=Acc (movement), Wo?=Dat (location).",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "über",
@@ -407,7 +436,8 @@
   "ce": "Accusative or Dative",
   "ex": "Der Vogel fliegt über den Baum. (Acc) / Die Lampe hängt über dem Tisch. (Dat) — The bird flies over the tree. / The lamp hangs above the table.",
   "mh": "Wohin?=Acc, Wo?=Dat. Also: über = about (topic): Wir reden über das Wetter.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "zwischen",
@@ -417,7 +447,8 @@
   "ce": "Accusative or Dative",
   "ex": "Ich lege es zwischen die Bücher. (Acc) / Es liegt zwischen den Büchern. (Dat) — I put it between the books. / It lies between the books.",
   "mh": "Wohin?=Acc, Wo?=Dat. Plural dative adds -n to noun: Bücher → Büchern.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "in",
@@ -427,7 +458,8 @@
   "ce": "Accusative or Dative",
   "ex": "Ich gehe in den Park. (Acc) / Ich bin im Park. (Dat) — I am going into the park. / I am in the park.",
   "mh": "Wohin? (where to?) = Accusative. Wo? (where?) = Dative. in + dem = im, in + das = ins.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "an",
@@ -437,7 +469,8 @@
   "ce": "Accusative or Dative",
   "ex": "Ich hänge das Bild an die Wand. (Acc) / Das Bild hängt an der Wand. (Dat) — I hang the picture on the wall. / The picture hangs on the wall.",
   "mh": "Wohin?=Acc (movement), Wo?=Dat (location). an = on vertical surfaces + borders.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "neben",
@@ -445,9 +478,10 @@
   "wt": "Preposition",
   "st": "Two-Way (Wechsel)",
   "ce": "Accusative or Dative",
-  "ex": "Er setzt sich neben mich. (Acc) / Er sitzt neben mir. (Dat)",
+  "ex": "Er setzt sich neben mich. (wohin? Akkusativ) — He sits down next to me.",
   "mh": "Wohin?=Acc (movement), Wo?=Dat (location).",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "wegen",
@@ -455,9 +489,9 @@
   "wt": "Preposition",
   "st": "Genitive",
   "ce": "Genitive",
-  "ex": "Wegen des Regens bleibe ich zu Hause.",
+  "ex": "Wegen des Regens bleibe ich zu Hause. — Because of the rain I'm staying at home.",
   "mh": "Genitive in writing; Dative in speech (wegen dem Regen). Very common.",
-  "lvl": "B1"
+  "lvl": "A2"
  },
  {
   "w": "trotz",
@@ -465,9 +499,10 @@
   "wt": "Preposition",
   "st": "Genitive",
   "ce": "Genitive",
-  "ex": "Trotz des Wetters gehen wir raus.",
+  "ex": "Trotz des Wetters gehen wir raus. — We're going out despite the weather.",
   "mh": "Genitive in writing. trotz = despite. Spoken: trotz+Dative also accepted.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "nie",
@@ -477,7 +512,8 @@
   "ce": "None — keeps word order",
   "ex": "Ich trinke nie Kaffee. — I never drink coffee.",
   "mh": "Time adverb. nie = never. niemals = never ever (emphatic).",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "hier",
@@ -487,7 +523,8 @@
   "ce": "None — keeps word order",
   "ex": "Hier bleiben wir. — We are staying here.",
   "mh": "Place adverb. hier=here, dort=there. Triggers inversion at sentence start.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "überall",
@@ -495,9 +532,11 @@
   "wt": "Adverb",
   "st": "Place Adverb",
   "ce": "None — keeps word order",
-  "ex": "Überall gibt es WLAN.",
+  "ex": "Überall gibt es WLAN. — There is Wi-Fi everywhere.",
   "mh": "Place adverb. überall = everywhere. Triggers inversion at sentence start.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "dort",
@@ -507,7 +546,8 @@
   "ce": "None — keeps word order",
   "ex": "Dort steht mein Auto. — My car is standing there.",
   "mh": "Place adverb. dort=there (further away), da=there (nearby/informal).",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "schon",
@@ -515,9 +555,10 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Ich habe schon gegessen.",
+  "ex": "Ich habe schon gegessen. — I have already eaten.",
   "mh": "Time adverb. schon = already (completed). schon vs noch: schon=already, noch=still/yet.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "bald",
@@ -525,9 +566,10 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Bald kommt der Zug.",
+  "ex": "Bald kommt der Zug. — The train is coming soon.",
   "mh": "Time adverb. bald = soon.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "drinnen",
@@ -535,9 +577,11 @@
   "wt": "Adverb",
   "st": "Place Adverb",
   "ce": "None — keeps word order",
-  "ex": "Drinnen ist es warm.",
+  "ex": "Drinnen ist es warm. — It's warm inside.",
   "mh": "Place adverb. drinnen=inside. Opposite of draußen.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "immer",
@@ -547,7 +591,8 @@
   "ce": "None — keeps word order",
   "ex": "Sie ist immer pünktlich. — She is always on time.",
   "mh": "Time adverb. immer = always. immer+noch = still ongoing.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "später",
@@ -555,9 +600,11 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Später essen wir Pizza.",
+  "ex": "Später essen wir Pizza. — We'll eat pizza later.",
   "mh": "Time adverb. At sentence start triggers inversion.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "noch",
@@ -567,7 +614,8 @@
   "ce": "None — keeps word order",
   "ex": "Er schläft noch. / Noch nicht. — He is still sleeping. / Not yet.",
   "mh": "Time adverb. noch = still (ongoing). noch nicht = not yet. Also: noch ein = one more.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "heute",
@@ -577,7 +625,8 @@
   "ce": "None — keeps word order",
   "ex": "Heute arbeitet er nicht. — He is not working today.",
   "mh": "Time adverb. Triggers inversion when sentence-initial.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "nirgendwo",
@@ -585,9 +634,11 @@
   "wt": "Adverb",
   "st": "Place Adverb",
   "ce": "None — keeps word order",
-  "ex": "Nirgendwo kann ich es finden.",
+  "ex": "Nirgendwo kann ich es finden. — I can't find it anywhere.",
   "mh": "Place adverb. nirgendwo / nirgends = nowhere.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "jetzt",
@@ -597,7 +648,8 @@
   "ce": "None — keeps word order",
   "ex": "Jetzt lerne ich Deutsch. / Ich lerne jetzt Deutsch. — Now I am learning German.",
   "mh": "Time adverb. At start of sentence → Verb+Subject swap. In middle → normal.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "draußen",
@@ -605,9 +657,11 @@
   "wt": "Adverb",
   "st": "Place Adverb",
   "ce": "None — keeps word order",
-  "ex": "Die Kinder spielen draußen.",
+  "ex": "Die Kinder spielen draußen. — The children are playing outside.",
   "mh": "Place adverb. draußen=outside, drinnen=inside.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "damit (da-word)",
@@ -615,9 +669,10 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Ich repariere es damit.",
+  "ex": "Ich repariere es damit. — I'm repairing it with this.",
   "mh": "Da-Word: da+mit. Replaces mit+thing. Don't confuse with damit (conjunction = so that).",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "darauf",
@@ -625,9 +680,11 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Ich warte darauf.",
+  "ex": "Ich warte darauf. — I'm waiting for it.",
   "mh": "Da-Word: dar+auf ('r' added). warten auf = to wait for → darauf.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "jemand",
@@ -637,7 +694,8 @@
   "ce": "None — keeps word order",
   "ex": "Ich sehe jemanden an der Tür. — I see someone at the door.",
   "mh": "Indefinite pronoun. Changes case: jemand / jemanden (Acc) / jemandem (Dat).",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "alles",
@@ -647,7 +705,8 @@
   "ce": "None — keeps word order",
   "ex": "Alles ist in Ordnung. — Everything is fine.",
   "mh": "Indefinite pronoun. Singular concept → singular verb. alles = everything.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "daran",
@@ -655,9 +714,10 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Ich denke daran.",
+  "ex": "Ich denke daran. — I'm thinking of it.",
   "mh": "Da-Word: dar+an ('r' because an starts with vowel). Replaces an+thing.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "etwas",
@@ -667,7 +727,9 @@
   "ce": "None — keeps word order",
   "ex": "Ich möchte etwas essen. — I would like to eat something.",
   "mh": "Indefinite pronoun for things. Never changes its ending. etwas = something.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "dafür",
@@ -675,9 +737,11 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Ich interessiere mich dafür.",
+  "ex": "Ich interessiere mich dafür. — I'm interested in it.",
   "mh": "Da-Word: da+für. sich interessieren für = to be interested in → dafür.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "darüber",
@@ -685,9 +749,11 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Wir sprechen darüber.",
+  "ex": "Wir sprechen darüber. — We're talking about it.",
   "mh": "Da-Word: dar+über. 'r' added because über starts with vowel. Replaces über+thing.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "dazu",
@@ -695,9 +761,10 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Was sagst du dazu?",
+  "ex": "Was sagst du dazu? — What do you say to that?",
   "mh": "Da-Word: da+zu. sagen zu = to say about → dazu.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "nichts",
@@ -707,7 +774,8 @@
   "ce": "None — keeps word order",
   "ex": "Er hat nichts gesagt. — He said nothing.",
   "mh": "Indefinite pronoun for things. Never changes. nicht+s = not+thing = nothing.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "man",
@@ -717,7 +785,8 @@
   "ce": "None — keeps word order",
   "ex": "Hier darf man nicht rauchen. — You are not allowed to smoke here.",
   "mh": "Impersonal 'one'. Always 3rd person singular verb. Cannot be used as object.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "alle",
@@ -727,7 +796,8 @@
   "ce": "None — keeps word order",
   "ex": "Alle sind heute glücklich. — Everyone is happy today.",
   "mh": "Indefinite pronoun. Plural → plural verb. alle = all people/things.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "jeder",
@@ -735,7 +805,7 @@
   "wt": "Pronoun",
   "st": "Indefinite Pronoun",
   "ce": "None — keeps word order",
-  "ex": "Jeder muss ein Ticket kaufen.",
+  "ex": "Jeder muss ein Ticket kaufen. — Everyone has to buy a ticket.",
   "mh": "Declines like der/die/das: jeder, jede, jedes; jeden (Akk), jedem (Dat). Singular only — for 'all' in the plural use alle.",
   "lvl": "A2"
  },
@@ -745,9 +815,10 @@
   "wt": "Pronoun",
   "st": "Indefinite Pronoun",
   "ce": "None — keeps word order",
-  "ex": "Niemand hat das gesehen.",
+  "ex": "Niemand hat das gesehen. — Nobody saw that.",
   "mh": "Indefinite pronoun. niemand / niemanden (Acc) / niemandem (Dat).",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "zuerst",
@@ -755,9 +826,10 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Zuerst lerne ich Vokabeln. Dann mache ich Grammatik.",
+  "ex": "Zuerst lerne ich Vokabeln. Dann mache ich Grammatik. — First I learn vocabulary. Then I do grammar.",
   "mh": "Inverter. zuerst = first of all. Great for ordering steps.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "jedoch",
@@ -765,7 +837,7 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Ich mag Kaffee. Jedoch trinke ich ihn selten.",
+  "ex": "Ich mag Kaffee. Jedoch trinke ich ihn selten. — I like coffee. However, I rarely drink it.",
   "mh": "Inverter. jedoch = however, more formal than aber.",
   "lvl": "B1"
  },
@@ -775,9 +847,10 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Endlich bin ich fertig!",
+  "ex": "Endlich bin ich fertig! — I'm finally finished!",
   "mh": "Time adverb, not a connector. endlich = at last (relief); schließlich = in the end / after all. Like any adverb, it triggers inversion at the start of a sentence.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "also",
@@ -785,9 +858,10 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Ich bin müde. Also gehe ich schlafen.",
+  "ex": "Ich bin müde. Also gehe ich schlafen. — I'm tired. So I'm going to sleep.",
   "mh": "Inverter. also ≠ 'also' in English! German also = so/therefore.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "dann",
@@ -797,7 +871,8 @@
   "ce": "Verb-Subject swap (inverter)",
   "ex": "Wir essen. Dann gehen wir spazieren. — We eat. Then we go for a walk.",
   "mh": "Inverter. dann = then (sequence). Don't confuse with denn (because, coordinating).",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "leider",
@@ -805,9 +880,10 @@
   "wt": "Adverb",
   "st": "Modal Adverb",
   "ce": "None — keeps word order",
-  "ex": "Leider kann ich nicht kommen.",
+  "ex": "Leider kann ich nicht kommen. — Unfortunately I can't come.",
   "mh": "Modal adverb. leider = unfortunately. Triggers inversion at sentence start.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "nach Hause / zu Hause",
@@ -827,7 +903,8 @@
   "ce": "None — keeps word order",
   "ex": "Das ist sehr gut. Ich bin sehr müde. — That is very good. I am very tired.",
   "mh": "Intensifier. sehr = very (sehr gut) and, with verbs, very much (Ich freue mich sehr). viel is used with comparatives: viel besser.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "zusammen",
@@ -837,7 +914,8 @@
   "ce": "None — keeps word order",
   "ex": "Wir machen das zusammen. — We are doing this together.",
   "mh": "Place/manner adverb. zusammen = together. zusammen+kommen = to meet up.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "auch",
@@ -847,7 +925,8 @@
   "ce": "None — keeps word order",
   "ex": "Ich esse auch Gemüse. Kommst du auch? — I also eat vegetables. Are you coming too?",
   "mh": "Adverb, not an inverter. auch stays in the middle of the sentence.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "gern",
@@ -857,7 +936,8 @@
   "ce": "None — keeps word order",
   "ex": "Ich esse gern Pizza. Ich helfe gern. — I like eating pizza. I like helping.",
   "mh": "Adverb of attitude. gern/gerne = gladly/with pleasure. lieber = prefer. am liebsten = love most.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "nur",
@@ -867,7 +947,8 @@
   "ce": "None — keeps word order",
   "ex": "Ich habe nur fünf Euro. Nur du kannst mir helfen. — I only have five euros. Only you can help me.",
   "mh": "Adverb of restriction. nur = only/just. Very high frequency.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "vielleicht",
@@ -875,9 +956,10 @@
   "wt": "Adverb",
   "st": "Modal Adverb",
   "ce": "None — keeps word order",
-  "ex": "Vielleicht komme ich morgen.",
+  "ex": "Vielleicht komme ich morgen. — Maybe I'll come tomorrow.",
   "mh": "Modal adverb. vielleicht = maybe/perhaps. Triggers inversion at sentence start.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "dagegen",
@@ -885,9 +967,10 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Ich habe nichts dagegen.",
+  "ex": "Ich habe nichts dagegen. — I have nothing against it.",
   "mh": "Da-Word: da+gegen. nichts dagegen haben = to have no objection.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "daraus",
@@ -895,7 +978,7 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Ich nehme das Buch. Ich lerne daraus.",
+  "ex": "Ich nehme das Buch. Ich lerne daraus. — I take the book. I learn from it.",
   "mh": "Da-Word: dar+aus. Replaces aus+thing. 'r' added because aus starts with vowel.",
   "lvl": "B1"
  },
@@ -905,7 +988,7 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Die Schlüssel sind darin.",
+  "ex": "Die Schlüssel sind darin. — The keys are in it.",
   "mh": "Da-Word: dar+in. 'r' added because in starts with vowel. Replaces in+thing.",
   "lvl": "B1"
  },
@@ -915,9 +998,10 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Ich sitze daneben.",
+  "ex": "Ich sitze daneben. — I'm sitting next to it.",
   "mh": "Da-Word: da+neben. Replaces neben+thing.",
-  "lvl": "B1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "dahinter",
@@ -925,7 +1009,7 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Das Haus steht dahinter.",
+  "ex": "Das Haus steht dahinter. — The house is behind it.",
   "mh": "Da-Word: da+hinter. Replaces hinter+thing.",
   "lvl": "B1"
  },
@@ -935,9 +1019,11 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb (Da-Word)",
   "ce": "None — keeps word order",
-  "ex": "Das Auto steht davor.",
+  "ex": "Das Auto steht davor. — The car is in front of it.",
   "mh": "Da-Word: da+vor. Replaces vor+thing.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "sobald",
@@ -945,9 +1031,10 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Ruf mich an, sobald du ankommst.",
+  "ex": "Ruf mich an, sobald du ankommst. — Call me as soon as you arrive.",
   "mh": "Verb-Kicker. so+bald = as soon as. Triggers an immediate reaction.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "solange",
@@ -955,7 +1042,7 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Solange du hier bist, bin ich glücklich.",
+  "ex": "Solange du hier bist, bin ich glücklich. — As long as you are here, I'm happy.",
   "mh": "Verb-Kicker. so+lange = as long as. Expresses a condition based on duration.",
   "lvl": "B1"
  },
@@ -965,7 +1052,7 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Je mehr ich lerne, desto besser werde ich.",
+  "ex": "Je mehr ich lerne, desto besser werde ich. — The more I learn, the better I get.",
   "mh": "Fixed pair. je (verb to end) + desto (verb before subject). je mehr … desto besser.",
   "lvl": "B1"
  },
@@ -975,9 +1062,11 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Seitdem er in Berlin wohnt, spricht er besser Deutsch.",
+  "ex": "Seitdem er in Berlin wohnt, spricht er besser Deutsch. — Since he has been living in Berlin, he has spoken better German.",
   "mh": "Verb-Kicker. seit+dem = since then. For ongoing situations starting in the past.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "sodass",
@@ -985,7 +1074,7 @@
   "wt": "Conjunction",
   "st": "Subordinating (Verb-Kicker)",
   "ce": "Verb to end (subordinating)",
-  "ex": "Er schrie sehr laut, sodass alle ihn hörten.",
+  "ex": "Er schrie sehr laut, sodass alle ihn hörten. — He shouted very loudly, so that everyone heard him.",
   "mh": "Verb-Kicker. so+dass = so that (result). Different from 'damit' (purpose/intention).",
   "lvl": "B1"
  },
@@ -995,9 +1084,11 @@
   "wt": "Preposition",
   "st": "Genitive",
   "ce": "Genitive",
-  "ex": "Außerhalb der Stadt ist es ruhig.",
+  "ex": "Außerhalb der Stadt ist es ruhig. — It is quiet outside the city.",
   "mh": "Genitive. außer+halb = outside of. Opposite: innerhalb (inside of/within).",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "ab",
@@ -1005,9 +1096,11 @@
   "wt": "Preposition",
   "st": "Dative Only",
   "ce": "Dative",
-  "ex": "Ab dem ersten Januar gilt das neue Gesetz. Ab München fährt der Zug schnell.",
+  "ex": "Ab dem ersten Januar gilt das neue Gesetz. Ab München fährt der Zug schnell. — The new law applies from the first of January. From Munich the train goes fast.",
   "mh": "Dative. ab = from (a point onwards). Very common for dates and departure points.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "gegenüber",
@@ -1015,9 +1108,11 @@
   "wt": "Preposition",
   "st": "Dative Only",
   "ce": "Dative",
-  "ex": "Die Bäckerei ist dem Bahnhof gegenüber. Er ist mir gegenüber freundlich.",
+  "ex": "Die Bäckerei ist dem Bahnhof gegenüber. Er ist mir gegenüber freundlich. — The bakery is opposite the station. He is friendly towards me.",
   "mh": "Dative. Can come BEFORE or AFTER the noun. gegenüber dem Bahnhof OR dem Bahnhof gegenüber.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "innerhalb",
@@ -1025,9 +1120,11 @@
   "wt": "Preposition",
   "st": "Genitive",
   "ce": "Genitive",
-  "ex": "Innerhalb einer Stunde bin ich da.",
+  "ex": "Innerhalb einer Stunde bin ich da. — I'll be there within an hour.",
   "mh": "Genitive. inner+halb = inside of/within. Very useful for deadlines and boundaries.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "entlang",
@@ -1035,7 +1132,7 @@
   "wt": "Preposition",
   "st": "Accusative Only",
   "ce": "Accusative",
-  "ex": "Wir gehen die Straße entlang.",
+  "ex": "Wir gehen die Straße entlang. — We are walking along the street.",
   "mh": "Accusative. Usually follows the noun (postposition): die Straße entlang.",
   "lvl": "B1"
  },
@@ -1045,9 +1142,10 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Ich esse selten Fleisch.",
+  "ex": "Ich esse selten Fleisch. — I rarely eat meat.",
   "mh": "Time adverb. selten = seldom/rarely. Opposite of oft.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "manchmal",
@@ -1055,9 +1153,10 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Manchmal esse ich zu viel.",
+  "ex": "Manchmal esse ich zu viel. — Sometimes I eat too much.",
   "mh": "Time adverb. manch+mal = sometimes. Part of frequency scale.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "meistens",
@@ -1065,9 +1164,11 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Meistens stehe ich um 7 Uhr auf.",
+  "ex": "Meistens stehe ich um 7 Uhr auf. — I usually get up at 7 o'clock.",
   "mh": "Time adverb. meist+ens = mostly. Synonyms: normalerweise, gewöhnlich.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "gestern",
@@ -1077,7 +1178,8 @@
   "ce": "None — keeps word order",
   "ex": "Gestern war ich müde. — Yesterday I was tired.",
   "mh": "Time adverb. gestern-heute-morgen = yesterday-today-tomorrow.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "früher",
@@ -1085,9 +1187,11 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Früher war alles anders.",
+  "ex": "Früher war alles anders. — Everything was different in the past.",
   "mh": "Time adverb. früher = formerly/used to. Implies contrast with the present.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "gleich",
@@ -1095,9 +1199,10 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Ich bin gleich fertig. Der Bus kommt gleich.",
+  "ex": "Ich bin gleich fertig. Der Bus kommt gleich. — I'll be finished in a moment. The bus is coming any minute.",
   "mh": "Time adverb. gleich = in a moment / very soon. Also means 'equal/same' as adjective.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "oft",
@@ -1107,7 +1212,8 @@
   "ce": "None — keeps word order",
   "ex": "Ich gehe oft ins Kino. — I often go to the cinema.",
   "mh": "Time adverb. oft = often. Part of frequency scale.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "sofort",
@@ -1115,19 +1221,10 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Ich komme sofort!",
+  "ex": "Ich komme sofort! — I'm coming right away!",
   "mh": "Time adverb. sofort = immediately. so+fort = right away. Very high frequency.",
-  "lvl": "A2"
- },
- {
-  "w": "morgens / abends / nachts",
-  "e": "in the morning / in the evening / at night",
-  "wt": "Adverb",
-  "st": "Time Adverb",
-  "ce": "None — keeps word order",
-  "ex": "Morgens trinke ich Kaffee. Abends sehe ich fern. Nachts schlafe ich. — In the morning I drink coffee. In the evening I watch TV. At night I sleep.",
-  "mh": "Time adverbs with -s ending. morgens/abends/nachts/mittags = in the morning/evening/at night/at noon.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "morgen",
@@ -1137,7 +1234,8 @@
   "ce": "None — keeps word order",
   "ex": "Morgen fahre ich nach Berlin. — Tomorrow I am going to Berlin.",
   "mh": "Time adverb. gestern-heute-morgen = yesterday-today-tomorrow. Essential trio.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "zurück",
@@ -1147,7 +1245,8 @@
   "ce": "None — keeps word order",
   "ex": "Ich komme gleich zurück. Geh zurück! — I will be right back. Go back!",
   "mh": "Place adverb. zurück = back. Essential in separable verbs: zurückgehen, zurückgeben.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "weg",
@@ -1155,9 +1254,10 @@
   "wt": "Adverb",
   "st": "Place Adverb",
   "ce": "None — keeps word order",
-  "ex": "Er ist weg. Geh weg!",
+  "ex": "Er ist weg. Geh weg! — He is gone. Go away!",
   "mh": "Place adverb. weg = away/gone. Very common in separable verbs: weggehen, wegfahren.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "rechts",
@@ -1167,7 +1267,8 @@
   "ce": "None — keeps word order",
   "ex": "Nehmen Sie die erste Straße rechts. — Take the first street on the right.",
   "mh": "Place adverb. rechts=right. rechts+links = right and left.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "links",
@@ -1177,7 +1278,8 @@
   "ce": "None — keeps word order",
   "ex": "Biegen Sie links ab. Das Café ist links. — Turn left. The café is on the left.",
   "mh": "Place adverb. links=left, rechts=right, geradeaus=straight ahead. Essential for directions.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "geradeaus",
@@ -1187,7 +1289,8 @@
   "ce": "None — keeps word order",
   "ex": "Gehen Sie immer geradeaus. — Keep going straight ahead.",
   "mh": "Place adverb. gerade+aus = straight ahead. Essential for giving directions.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "oben",
@@ -1197,7 +1300,8 @@
   "ce": "None — keeps word order",
   "ex": "Die Wohnung ist oben. Schau mal oben nach. — The apartment is upstairs. Have a look upstairs.",
   "mh": "Place adverb. oben=up/above, unten=down/below. nach oben = upward (direction).",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "irgendwo",
@@ -1205,7 +1309,7 @@
   "wt": "Adverb",
   "st": "Place Adverb",
   "ce": "None — keeps word order",
-  "ex": "Ich habe das Handy irgendwo gelassen.",
+  "ex": "Ich habe das Handy irgendwo gelassen. — I left my phone somewhere.",
   "mh": "Place adverb. irgend+wo = somewhere. irgend- prefix = some- (vague). nirgendwo = nowhere.",
   "lvl": "B1"
  },
@@ -1217,7 +1321,8 @@
   "ce": "None — keeps word order",
   "ex": "Warte unten auf mich. — Wait for me downstairs.",
   "mh": "Place adverb. unten=below/downstairs. Opposite of oben.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "zu (adverb)",
@@ -1225,9 +1330,10 @@
   "wt": "Adverb",
   "st": "Degree Adverb",
   "ce": "None — keeps word order",
-  "ex": "Das ist zu teuer. Ich esse zu viel.",
+  "ex": "Das ist zu teuer. Ich esse zu viel. — That is too expensive. I eat too much.",
   "mh": "Adverb of degree. zu = too (excessive). Don't confuse with 'zu' (preposition = to).",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "viele / viel",
@@ -1245,7 +1351,7 @@
   "wt": "Pronoun",
   "st": "Indefinite Pronoun",
   "ce": "None — keeps word order",
-  "ex": "Ich mag beide. Beides ist möglich.",
+  "ex": "Ich mag beide. Beides ist möglich. — I like both. Both are possible.",
   "mh": "beide = both (people/things plural). beides = both things (singular concept).",
   "lvl": "A2"
  },
@@ -1265,9 +1371,11 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Irgendwann möchte ich nach Japan reisen.",
+  "ex": "Irgendwann möchte ich nach Japan reisen. — I'd like to travel to Japan someday.",
   "mh": "Time adverb. irgend+wann = sometime/at some point. Vague future or past.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "irgendwie",
@@ -1275,9 +1383,10 @@
   "wt": "Adverb",
   "st": "Modal Adverb",
   "ce": "None — keeps word order",
-  "ex": "Das müssen wir irgendwie lösen.",
+  "ex": "Das müssen wir irgendwie lösen. — We have to solve that somehow.",
   "mh": "irgend- family: irgendwie (somehow), irgendwo (somewhere), irgendwann (sometime).",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "einige",
@@ -1285,9 +1394,11 @@
   "wt": "Pronoun",
   "st": "Indefinite Pronoun",
   "ce": "None — keeps word order",
-  "ex": "Einige Leute wissen das nicht. Ich habe einige Fragen.",
+  "ex": "Einige Leute wissen das nicht. Ich habe einige Fragen. — Some people don't know that. I have a few questions.",
   "mh": "Indefinite pronoun/adjective. einige = some/several. Plural, declines like an adjective.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "so",
@@ -1297,7 +1408,8 @@
   "ce": "None — keeps word order",
   "ex": "So viel! Das kann ich nicht so machen. — So much! I cannot do it like that.",
   "mh": "Intensifier + manner adverb. so = so/such/like that. So ein = what a (So ein Glück! = What luck!).",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "allerdings",
@@ -1305,9 +1417,10 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Das Auto ist schön. Allerdings ist es zu teuer.",
+  "ex": "Das Auto ist schön. Allerdings ist es zu teuer. — The car is nice. However, it is too expensive.",
   "mh": "Inverter. Functions like a sophisticated 'aber' (but/however).",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "bereits",
@@ -1315,9 +1428,11 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Ich habe die E-Mail bereits gelesen.",
+  "ex": "Ich habe die E-Mail bereits gelesen. — I have already read the email.",
   "mh": "Formal synonym for 'schon'. Very common in written A2/B1 texts.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "bisher",
@@ -1325,9 +1440,10 @@
   "wt": "Adverb",
   "st": "Time Adverb",
   "ce": "None — keeps word order",
-  "ex": "Bisher gab es keine Probleme.",
+  "ex": "Bisher gab es keine Probleme. — There have been no problems so far.",
   "mh": "Time adverb. Often used with the Perfekt tense to recap the past up to the present.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "dabei",
@@ -1335,9 +1451,10 @@
   "wt": "Da-Word",
   "st": "Pronominal Adverb",
   "ce": "None — keeps word order",
-  "ex": "Ich koche und höre dabei Musik.",
+  "ex": "Ich koche und höre dabei Musik. — I cook and listen to music while I do it.",
   "mh": "Means doing two things at the same time. da+bei (at it).",
-  "lvl": "B1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "deswegen",
@@ -1345,9 +1462,11 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Ich war krank. Deswegen konnte ich nicht kommen.",
+  "ex": "Ich war krank. Deswegen konnte ich nicht kommen. — I was ill. That's why I couldn't come.",
   "mh": "Inverter. Exact synonym for 'deshalb' and 'darum'.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "einerseits ... andererseits",
@@ -1355,7 +1474,7 @@
   "wt": "Adverb",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Einerseits ist es teuer, andererseits ist die Qualität gut.",
+  "ex": "Einerseits ist es teuer, andererseits ist die Qualität gut. — On the one hand it's expensive, on the other hand the quality is good.",
   "mh": "A two-part connector that triggers inversion after each word.",
   "lvl": "B1"
  },
@@ -1365,7 +1484,7 @@
   "wt": "Conjunction",
   "st": "Coordinating (Multi-part)",
   "ce": "None — keeps word order",
-  "ex": "Entweder wir gehen ins Kino, oder wir bleiben zu Hause.",
+  "ex": "Entweder wir gehen ins Kino, oder wir bleiben zu Hause. — Either we go to the cinema or we stay at home.",
   "mh": "Two-part connector showing alternatives. 'oder' behaves like ADUSO (zero position).",
   "lvl": "B1"
  },
@@ -1375,7 +1494,7 @@
   "wt": "Conjunction",
   "st": "Coordinating (Multi-part)",
   "ce": "None — keeps word order",
-  "ex": "Ich spreche sowohl Englisch als auch Deutsch.",
+  "ex": "Ich spreche sowohl Englisch als auch Deutsch. — I speak both English and German.",
   "mh": "Two-part connector linking two positive facts. No verb kicking!",
   "lvl": "B1"
  },
@@ -1385,7 +1504,7 @@
   "wt": "Conjunction",
   "st": "Coordinating (Multi-part)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Er spricht weder Englisch noch Deutsch.",
+  "ex": "Er spricht weder Englisch noch Deutsch. — He speaks neither English nor German.",
   "mh": "Two-part connector for double negatives. 'Noch' causes inversion if a verb follows it.",
   "lvl": "B1"
  },
@@ -1395,9 +1514,11 @@
   "wt": "Adverb",
   "st": "Explanatory Adverb",
   "ce": "None (sits in position 3)",
-  "ex": "Ich gehe ins Bett. Ich bin nämlich sehr müde.",
+  "ex": "Ich gehe ins Bett. Ich bin nämlich sehr müde. — I'm going to bed. I'm very tired, you see.",
   "mh": "Translates to 'because' but acts as an adverb, usually placed AFTER the verb in the second clause.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "schließlich",
@@ -1405,9 +1526,11 @@
   "wt": "Adverb",
   "st": "Time / Conjunctive Adverb",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Schließlich haben wir eine Lösung gefunden.",
+  "ex": "Schließlich haben wir eine Lösung gefunden. — In the end we found a solution.",
   "mh": "Signals the conclusion of a story or an ultimate realization.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "stattdessen",
@@ -1415,7 +1538,7 @@
   "wt": "Conjunction",
   "st": "Conjunctive Adverb (Inverter)",
   "ce": "Verb-Subject swap (inverter)",
-  "ex": "Wir gehen nicht ins Kino. Stattdessen bleiben wir hier.",
+  "ex": "Wir gehen nicht ins Kino. Stattdessen bleiben wir hier. — We're not going to the cinema. We're staying here instead.",
   "mh": "Inverter. Adverb form of the preposition 'statt'.",
   "lvl": "B1"
  },
@@ -1425,7 +1548,7 @@
   "wt": "Adverb",
   "st": "Modal Adverb",
   "ce": "None — keeps word order",
-  "ex": "Das ist tatsächlich wahr.",
+  "ex": "Das ist tatsächlich wahr. — That is actually true.",
   "mh": "Used to confirm something surprising but true. From 'die Tatsache' (fact).",
   "lvl": "B1"
  },
@@ -1435,9 +1558,11 @@
   "wt": "Adverb",
   "st": "Modal Adverb",
   "ce": "None — keeps word order",
-  "ex": "Ich habe überhaupt keine Zeit.",
+  "ex": "Ich habe überhaupt keine Zeit. — I have no time at all.",
   "mh": "Used to strengthen a negative ('überhaupt nicht' = not at all) or as a broad generalization.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "übrigens",
@@ -1447,6 +1572,8 @@
   "ce": "Verb-Subject swap (inverter)",
   "ex": "Übrigens habe ich deine E-Mail bekommen. — By the way, I got your e-mail.",
   "mh": "Very common conversation filler used to introduce an afterthought.",
-  "lvl": "B1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  }
 ]

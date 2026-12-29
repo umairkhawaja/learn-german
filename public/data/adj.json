@@ -7,7 +7,8 @@
   "sup": "am leckersten",
   "opp": "ekelhaft / ungenießbar",
   "ex": "Das Essen war sehr lecker. — The food was very tasty.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "leer",
@@ -17,7 +18,8 @@
   "sup": "am leersten",
   "opp": "voll",
   "ex": "Der Kühlschrank ist leer. — The fridge is empty.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "lang",
@@ -27,7 +29,8 @@
   "sup": "am längsten",
   "opp": "kurz",
   "ex": "Das Gespräch war sehr lang. — The conversation was very long.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "kalt",
@@ -37,7 +40,9 @@
   "sup": "am kältesten",
   "opp": "warm / heiß",
   "ex": "Das Wasser ist kalt. — The water is cold.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "langweilig",
@@ -47,7 +52,8 @@
   "sup": "am langweiligsten",
   "opp": "interessant / spannend",
   "ex": "Der Film war total langweilig. — The film was totally boring.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "traurig",
@@ -56,8 +62,9 @@
   "cmp": "trauriger",
   "sup": "am traurigsten",
   "opp": "glücklich / fröhlich",
-  "ex": "Er ist heute sehr traurig.",
-  "lvl": "A2"
+  "ex": "Er ist heute sehr traurig. — He is very sad today.",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "kühl",
@@ -66,8 +73,10 @@
   "cmp": "kühler",
   "sup": "am kühlsten",
   "opp": "warm / heiß",
-  "ex": "Es ist heute kühl draußen.",
-  "lvl": "A2"
+  "ex": "Es ist heute kühl draußen. — It is cool outside today.",
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "glücklich",
@@ -77,7 +86,9 @@
   "sup": "am glücklichsten",
   "opp": "unglücklich / traurig",
   "ex": "Sie ist sehr glücklich. — She is very happy.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "groß",
@@ -87,7 +98,8 @@
   "sup": "am größten",
   "opp": "klein",
   "ex": "Er ist sehr groß. — He is very tall.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "hässlich",
@@ -96,8 +108,9 @@
   "cmp": "hässlicher",
   "sup": "am hässlichsten",
   "opp": "schön",
-  "ex": "Das Gebäude ist wirklich hässlich.",
-  "lvl": "A2"
+  "ex": "Das Gebäude ist wirklich hässlich. — The building is really ugly.",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "lustig",
@@ -107,7 +120,8 @@
   "sup": "am lustigsten",
   "opp": "langweilig / ernst",
   "ex": "Er ist ein lustiger Mensch. — He is a funny person.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "alt",
@@ -117,7 +131,8 @@
   "sup": "am ältesten",
   "opp": "neu / jung",
   "ex": "Das ist ein altes Haus. — That is an old house.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "ruhig",
@@ -127,7 +142,8 @@
   "sup": "am ruhigsten",
   "opp": "laut / unruhig",
   "ex": "Bleib ruhig, es ist alles gut. — Stay calm, everything is fine.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "schmutzig",
@@ -136,8 +152,10 @@
   "cmp": "schmutziger",
   "sup": "am schmutzigsten",
   "opp": "sauber",
-  "ex": "Die Schuhe sind schmutzig.",
-  "lvl": "A2"
+  "ex": "Die Schuhe sind schmutzig. — The shoes are dirty.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "schwer",
@@ -147,7 +165,8 @@
   "sup": "am schwersten",
   "opp": "leicht",
   "ex": "Der Koffer ist sehr schwer. — The suitcase is very heavy.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "gut",
@@ -157,7 +176,8 @@
   "sup": "am besten",
   "opp": "schlecht",
   "ex": "Das ist eine gute Idee. — That is a good idea.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "heiß",
@@ -167,7 +187,8 @@
   "sup": "am heißesten",
   "opp": "kalt / kühl",
   "ex": "Der Kaffee ist sehr heiß. — The coffee is very hot.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "klein",
@@ -177,7 +198,8 @@
   "sup": "am kleinsten",
   "opp": "groß",
   "ex": "Die Wohnung ist klein aber gemütlich. — The apartment is small but cosy.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "wichtig",
@@ -187,7 +209,8 @@
   "sup": "am wichtigsten",
   "opp": "unwichtig",
   "ex": "Das ist sehr wichtig für mich. — That is very important to me.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "langsam",
@@ -197,7 +220,8 @@
   "sup": "am langsamsten",
   "opp": "schnell",
   "ex": "Bitte fahren Sie langsamer. — Please drive more slowly.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "schwierig",
@@ -207,7 +231,9 @@
   "sup": "am schwierigsten",
   "opp": "einfach / leicht",
   "ex": "Deutsch ist manchmal schwierig. — German is sometimes difficult.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "neu",
@@ -217,7 +243,8 @@
   "sup": "am neuesten",
   "opp": "alt",
   "ex": "Ich habe ein neues Handy. — I have a new phone.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "jung",
@@ -227,7 +254,9 @@
   "sup": "am jüngsten",
   "opp": "alt",
   "ex": "Sie ist noch sehr jung. — She is still very young.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "schön",
@@ -237,7 +266,8 @@
   "sup": "am schönsten",
   "opp": "hässlich",
   "ex": "München ist eine schöne Stadt. — Munich is a beautiful city.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "offen",
@@ -246,8 +276,10 @@
   "cmp": "offener",
   "sup": "am offensten",
   "opp": "geschlossen",
-  "ex": "Das Fenster ist offen.",
-  "lvl": "A2"
+  "ex": "Das Fenster ist offen. — The window is open.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "müde",
@@ -257,7 +289,9 @@
   "sup": "am müdesten",
   "opp": "ausgeruht / munter",
   "ex": "Ich bin so müde heute. — I am so tired today.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "gesund",
@@ -267,7 +301,8 @@
   "sup": "am gesündesten",
   "opp": "krank",
   "ex": "Obst und Gemüse sind gesund. — Fruit and vegetables are healthy.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "billig",
@@ -277,7 +312,9 @@
   "sup": "am billigsten",
   "opp": "teuer",
   "ex": "Dieser Markt ist sehr billig. — This market is very cheap.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "hell",
@@ -287,7 +324,8 @@
   "sup": "am hellsten",
   "opp": "dunkel",
   "ex": "Das Zimmer ist hell und freundlich. — The room is bright and friendly.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "krank",
@@ -297,7 +335,9 @@
   "sup": "am kränksten",
   "opp": "gesund",
   "ex": "Sie ist krank und bleibt zu Hause. — She is ill and is staying home.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "einfach",
@@ -307,7 +347,8 @@
   "sup": "am einfachsten",
   "opp": "schwierig / kompliziert",
   "ex": "Die Aufgabe ist einfach. — The task is easy.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "schlecht",
@@ -316,8 +357,9 @@
   "cmp": "schlechter",
   "sup": "am schlechtesten",
   "opp": "gut",
-  "ex": "Das Wetter ist heute schlecht.",
-  "lvl": "A2"
+  "ex": "Das Wetter ist heute schlecht. — The weather is bad today.",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "leicht",
@@ -327,7 +369,8 @@
   "sup": "am leichtesten",
   "opp": "schwer",
   "ex": "Diese Tasche ist leicht. — This bag is light.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "interessant",
@@ -337,7 +380,8 @@
   "sup": "am interessantesten",
   "opp": "langweilig",
   "ex": "Das Buch ist sehr interessant. — The book is very interesting.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "voll",
@@ -347,7 +391,8 @@
   "sup": "am vollsten",
   "opp": "leer",
   "ex": "Das Glas ist voll. — The glass is full.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "nett",
@@ -357,7 +402,8 @@
   "sup": "am nettesten",
   "opp": "unfreundlich",
   "ex": "Sie ist sehr nett zu mir. — She is very nice to me.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "teuer",
@@ -377,7 +423,8 @@
   "sup": "am schnellsten",
   "opp": "langsam",
   "ex": "Der Zug ist schnell. — The train is fast.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "spät",
@@ -387,7 +434,9 @@
   "sup": "am spätesten",
   "opp": "früh",
   "ex": "Es ist schon sehr spät. — It is already very late.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "geschlossen",
@@ -396,8 +445,8 @@
   "cmp": "–",
   "sup": "–",
   "opp": "offen",
-  "ex": "Der Laden ist heute geschlossen.",
-  "lvl": "A2"
+  "ex": "Der Laden ist heute geschlossen. — The shop is closed today.",
+  "lvl": "A1"
  },
  {
   "w": "dunkel",
@@ -407,7 +456,8 @@
   "sup": "am dunkelsten",
   "opp": "hell",
   "ex": "Im Winter ist es früh dunkel. — In winter it gets dark early.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "kurz",
@@ -417,7 +467,8 @@
   "sup": "am kürzesten",
   "opp": "lang",
   "ex": "Das war eine kurze Pause. — That was a short break.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "früh",
@@ -427,7 +478,9 @@
   "sup": "am frühesten",
   "opp": "spät",
   "ex": "Ich stehe früh auf. — I get up early.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "richtig",
@@ -437,7 +490,8 @@
   "sup": "am richtigsten",
   "opp": "falsch",
   "ex": "Das ist die richtige Antwort. — That is the correct answer.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "sauber",
@@ -446,8 +500,10 @@
   "cmp": "sauberer",
   "sup": "am saubersten",
   "opp": "schmutzig",
-  "ex": "Die Küche ist sehr sauber.",
-  "lvl": "A2"
+  "ex": "Die Küche ist sehr sauber. — The kitchen is very clean.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "freundlich",
@@ -456,8 +512,9 @@
   "cmp": "freundlicher",
   "sup": "am freundlichsten",
   "opp": "unfreundlich / feindlich",
-  "ex": "Der Kellner war sehr freundlich.",
-  "lvl": "A2"
+  "ex": "Der Kellner war sehr freundlich. — The waiter was very friendly.",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "warm",
@@ -467,7 +524,8 @@
   "sup": "am wärmsten",
   "opp": "kalt / kühl",
   "ex": "Heute ist es warm. — It is warm today.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "laut",
@@ -476,8 +534,9 @@
   "cmp": "lauter",
   "sup": "am lautesten",
   "opp": "leise",
-  "ex": "Die Musik ist zu laut.",
-  "lvl": "A2"
+  "ex": "Die Musik ist zu laut. — The music is too loud.",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "leise",
@@ -487,7 +546,8 @@
   "sup": "am leisesten",
   "opp": "laut",
   "ex": "Bitte sei leise! — Please be quiet!",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "falsch",
@@ -497,7 +557,8 @@
   "sup": "am falschesten",
   "opp": "richtig",
   "ex": "Das ist leider falsch. — Unfortunately that is wrong.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "stolz",
@@ -506,8 +567,10 @@
   "cmp": "stolzer",
   "sup": "am stolzesten",
   "opp": "beschämt / bescheiden",
-  "ex": "Ich bin stolz auf dich.",
-  "lvl": "B1"
+  "ex": "Ich bin stolz auf dich. — I am proud of you.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "sicher",
@@ -517,7 +580,9 @@
   "sup": "am sichersten",
   "opp": "unsicher / gefährlich",
   "ex": "Hier ist es sicher. — It is safe here.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "kostenlos",
@@ -526,8 +591,9 @@
   "cmp": "–",
   "sup": "–",
   "opp": "kostenpflichtig / teuer",
-  "ex": "Das ist kostenlos.",
-  "lvl": "A2"
+  "ex": "Das ist kostenlos. — That is free.",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "bereit",
@@ -536,8 +602,9 @@
   "cmp": "–",
   "sup": "–",
   "opp": "nicht bereit",
-  "ex": "Bist du bereit?",
-  "lvl": "B1"
+  "ex": "Bist du bereit? — Are you ready?",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "schriftlich",
@@ -546,8 +613,10 @@
   "cmp": "–",
   "sup": "–",
   "opp": "mündlich",
-  "ex": "Ich brauche das schriftlich.",
-  "lvl": "A2"
+  "ex": "Ich brauche das schriftlich. — I need that in writing.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "direkt",
@@ -557,7 +626,8 @@
   "sup": "am direktesten",
   "opp": "indirekt / umständlich",
   "ex": "Nehmen Sie den direkten Weg. — Take the direct route.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "besonders",
@@ -566,9 +636,11 @@
   "cmp": "–",
   "sup": "–",
   "opp": "–",
-  "ex": "Das war besonders lecker.",
-  "lvl": "A2",
-  "wc": "Adverb"
+  "ex": "Das war besonders lecker. — That was especially tasty.",
+  "lvl": "A1",
+  "wc": "Adverb",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "möglich",
@@ -578,7 +650,9 @@
   "sup": "–",
   "opp": "unmöglich",
   "ex": "Ist das möglich? — Is that possible?",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "klug",
@@ -587,8 +661,10 @@
   "cmp": "klüger",
   "sup": "am klügsten",
   "opp": "dumm",
-  "ex": "Sie ist eine kluge Frau.",
-  "lvl": "A2"
+  "ex": "Sie ist eine kluge Frau. — She is a clever woman.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "häufig",
@@ -597,8 +673,9 @@
   "cmp": "häufiger",
   "sup": "am häufigsten",
   "opp": "selten",
-  "ex": "Das ist ein häufiger Fehler.",
-  "lvl": "B1"
+  "ex": "Das ist ein häufiger Fehler. — That is a common mistake.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "höflich",
@@ -608,7 +685,9 @@
   "sup": "am höflichsten",
   "opp": "unhöflich / grob",
   "ex": "Sei bitte höflich. — Please be polite.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "typisch",
@@ -618,7 +697,8 @@
   "sup": "am typischsten",
   "opp": "untypisch",
   "ex": "Das ist typisch deutsch. — That is typically German.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "praktisch",
@@ -628,7 +708,9 @@
   "sup": "am praktischsten",
   "opp": "unpraktisch",
   "ex": "Das ist sehr praktisch. — That is very practical.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "egal",
@@ -638,7 +720,8 @@
   "sup": "–",
   "opp": "wichtig / bedeutsam",
   "ex": "Das ist mir egal. — I do not care.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "flüssig",
@@ -647,8 +730,9 @@
   "cmp": "flüssiger",
   "sup": "am flüssigsten",
   "opp": "fest / stockend",
-  "ex": "Er spricht flüssig Englisch.",
-  "lvl": "B1"
+  "ex": "Er spricht flüssig Englisch. — He speaks fluent English.",
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "anders",
@@ -658,7 +742,8 @@
   "sup": "–",
   "opp": "gleich / ähnlich",
   "ex": "Das ist ganz anders als ich dachte. — That is quite different from what I thought.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "natürlich",
@@ -668,7 +753,9 @@
   "sup": "am natürlichsten",
   "opp": "künstlich / unnatürlich",
   "ex": "Natürlich komme ich! — Of course I am coming!",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "pünktlich",
@@ -678,7 +765,9 @@
   "sup": "am pünktlichsten",
   "opp": "unpünktlich / zu spät",
   "ex": "Der Zug ist pünktlich. — The train is on time.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "mündlich",
@@ -687,8 +776,10 @@
   "cmp": "–",
   "sup": "–",
   "opp": "schriftlich",
-  "ex": "Die Prüfung ist mündlich.",
-  "lvl": "B1"
+  "ex": "Die Prüfung ist mündlich. — The exam is oral.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "ehrlich",
@@ -697,8 +788,9 @@
   "cmp": "ehrlicher",
   "sup": "am ehrlichsten",
   "opp": "unehrlich / verlogen",
-  "ex": "Sei ehrlich mit mir.",
-  "lvl": "A2"
+  "ex": "Sei ehrlich mit mir. — Be honest with me.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "bequem",
@@ -708,7 +800,9 @@
   "sup": "am bequemsten",
   "opp": "unbequem",
   "ex": "Das Sofa ist sehr bequem. — The sofa is very comfortable.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "beliebt",
@@ -718,7 +812,8 @@
   "sup": "am beliebtesten",
   "opp": "unbeliebt",
   "ex": "Das ist ein beliebtes Restaurant. — That is a popular restaurant.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "gemütlich",
@@ -727,8 +822,10 @@
   "cmp": "gemütlicher",
   "sup": "am gemütlichsten",
   "opp": "unbehaglich / ungemütlich",
-  "ex": "Das Café ist sehr gemütlich.",
-  "lvl": "A2"
+  "ex": "Das Café ist sehr gemütlich. — The café is very cosy.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "dankbar",
@@ -737,8 +834,9 @@
   "cmp": "dankbarer",
   "sup": "am dankbarsten",
   "opp": "undankbar",
-  "ex": "Ich bin sehr dankbar.",
-  "lvl": "B1"
+  "ex": "Ich bin sehr dankbar. — I am very grateful.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "zufrieden",
@@ -747,8 +845,10 @@
   "cmp": "zufriedener",
   "sup": "am zufriedensten",
   "opp": "unzufrieden",
-  "ex": "Ich bin zufrieden mit dem Ergebnis.",
-  "lvl": "B1"
+  "ex": "Ich bin zufrieden mit dem Ergebnis. — I am satisfied with the result.",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "neugierig",
@@ -757,8 +857,9 @@
   "cmp": "neugieriger",
   "sup": "am neugierigsten",
   "opp": "gleichgültig / desinteressiert",
-  "ex": "Kinder sind sehr neugierig.",
-  "lvl": "B1"
+  "ex": "Kinder sind sehr neugierig. — Children are very curious.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "nötig",
@@ -767,8 +868,10 @@
   "cmp": "–",
   "sup": "–",
   "opp": "unnötig / überflüssig",
-  "ex": "Das ist nicht nötig.",
-  "lvl": "B1"
+  "ex": "Das ist nicht nötig. — That isn't necessary.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "ledig",
@@ -778,7 +881,8 @@
   "sup": "–",
   "opp": "verheiratet",
   "ex": "Ich bin noch ledig. — I am still single.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "komisch",
@@ -788,7 +892,8 @@
   "sup": "am komischsten",
   "opp": "normal / gewöhnlich",
   "ex": "Das ist aber komisch. — That is strange.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "verheiratet",
@@ -798,7 +903,8 @@
   "sup": "–",
   "opp": "ledig / geschieden",
   "ex": "Sie ist seit zwei Jahren verheiratet. — She has been married for two years.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "peinlich",
@@ -807,8 +913,9 @@
   "cmp": "peinlicher",
   "sup": "am peinlichsten",
   "opp": "–",
-  "ex": "Das ist mir peinlich.",
-  "lvl": "B1"
+  "ex": "Das ist mir peinlich. — I'm embarrassed about that.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "zuständig",
@@ -817,8 +924,10 @@
   "cmp": "–",
   "sup": "–",
   "opp": "nicht zuständig",
-  "ex": "Wer ist dafür zuständig?",
-  "lvl": "B1"
+  "ex": "Wer ist dafür zuständig? — Who is responsible for that?",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "persönlich",
@@ -827,8 +936,9 @@
   "cmp": "persönlicher",
   "sup": "am persönlichsten",
   "opp": "unpersönlich",
-  "ex": "Das ist eine persönliche Frage.",
-  "lvl": "B1"
+  "ex": "Das ist eine persönliche Frage. — That is a personal question.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "faul",
@@ -837,8 +947,10 @@
   "cmp": "fauler",
   "sup": "am faulsten",
   "opp": "fleißig",
-  "ex": "Sei nicht so faul!",
-  "lvl": "A2"
+  "ex": "Sei nicht so faul! — Don't be so lazy!",
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "allein",
@@ -847,8 +959,9 @@
   "cmp": "–",
   "sup": "–",
   "opp": "zusammen / gemeinsam",
-  "ex": "Ich bin gerne allein.",
-  "lvl": "A2"
+  "ex": "Ich bin gerne allein. — I like being alone.",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "dumm",
@@ -857,18 +970,10 @@
   "cmp": "dümmer",
   "sup": "am dümmsten",
   "opp": "klug / schlau",
-  "ex": "Das war eine dumme Idee.",
-  "lvl": "A2"
- },
- {
-  "w": "gratis",
-  "e": "free / gratis",
-  "c": "Quality & Value",
-  "cmp": "–",
-  "sup": "–",
-  "opp": "kostenpflichtig",
-  "ex": "Das bekommst du gratis. — You get that for free.",
-  "lvl": "A1"
+  "ex": "Das war eine dumme Idee. — That was a stupid idea.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "aufgeregt",
@@ -877,7 +982,7 @@
   "cmp": "aufgeregter",
   "sup": "am aufgeregtesten",
   "opp": "ruhig / gelassen",
-  "ex": "Ich bin ganz aufgeregt.",
+  "ex": "Ich bin ganz aufgeregt. — I'm really excited.",
   "lvl": "A2"
  },
  {
@@ -887,17 +992,7 @@
   "cmp": "witziger",
   "sup": "am witzigsten",
   "opp": "langweilig / humorlos",
-  "ex": "Er macht immer witzige Bemerkungen.",
-  "lvl": "A2"
- },
- {
-  "w": "modern",
-  "e": "modern",
-  "c": "Quality & Value",
-  "cmp": "moderner",
-  "sup": "am modernsten",
-  "opp": "altmodisch",
-  "ex": "Das Design ist sehr modern.",
+  "ex": "Er macht immer witzige Bemerkungen. — He always makes witty remarks.",
   "lvl": "A2"
  },
  {
@@ -907,8 +1002,10 @@
   "cmp": "mutiger",
   "sup": "am mutigsten",
   "opp": "feige",
-  "ex": "Das war sehr mutig von dir.",
-  "lvl": "B1"
+  "ex": "Das war sehr mutig von dir. — That was very brave of you.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "fröhlich",
@@ -917,8 +1014,10 @@
   "cmp": "fröhlicher",
   "sup": "am fröhlichsten",
   "opp": "traurig / ernst",
-  "ex": "Sie ist immer fröhlich.",
-  "lvl": "A2"
+  "ex": "Sie ist immer fröhlich. — She is always cheerful.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "fertig",
@@ -928,7 +1027,8 @@
   "sup": "–",
   "opp": "unfertig / noch nicht fertig",
   "ex": "Ich bin fertig. — I am finished.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "fleißig",
@@ -937,18 +1037,10 @@
   "cmp": "fleißiger",
   "sup": "am fleißigsten",
   "opp": "faul",
-  "ex": "Sie ist sehr fleißig.",
-  "lvl": "A2"
- },
- {
-  "w": "normal",
-  "e": "normal",
-  "c": "Other",
-  "cmp": "normaler",
-  "sup": "am normalsten",
-  "opp": "abnormal / seltsam",
-  "ex": "Das ist ganz normal. — That is completely normal.",
-  "lvl": "A1"
+  "ex": "Sie ist sehr fleißig. — She is very hardworking.",
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "hungrig",
@@ -958,7 +1050,9 @@
   "sup": "am hungrigsten",
   "opp": "satt",
   "ex": "Nach der Arbeit bin ich immer hungrig. — After work I am always hungry.",
-  "lvl": "A1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "durstig",
@@ -968,7 +1062,7 @@
   "sup": "am durstigsten",
   "opp": "–",
   "ex": "Nach dem Sport bin ich sehr durstig. — After sport I am very thirsty.",
-  "lvl": "A1"
+  "lvl": "B1"
  },
  {
   "w": "frei",
@@ -978,7 +1072,8 @@
   "sup": "–",
   "opp": "besetzt",
   "ex": "Ist dieser Platz noch frei? — Is this seat still free?",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "besetzt",
@@ -987,8 +1082,10 @@
   "cmp": "–",
   "sup": "–",
   "opp": "frei",
-  "ex": "Die Toilette ist besetzt.",
-  "lvl": "A2"
+  "ex": "Die Toilette ist besetzt. — The toilet is occupied.",
+  "lvl": "A1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "nah",
@@ -997,8 +1094,10 @@
   "cmp": "näher",
   "sup": "am nächsten",
   "opp": "fern",
-  "ex": "Der Supermarkt ist ganz nah.",
-  "lvl": "A2"
+  "ex": "Der Supermarkt ist ganz nah. — The supermarket is very close.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "fern",
@@ -1007,8 +1106,9 @@
   "cmp": "ferner",
   "sup": "am fernsten",
   "opp": "nah",
-  "ex": "Das liegt in ferner Zukunft.",
-  "lvl": "B1"
+  "ex": "Das liegt in ferner Zukunft. — That is in the distant future.",
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "böse",
@@ -1017,8 +1117,10 @@
   "cmp": "böser",
   "sup": "am bösesten",
   "opp": "lieb",
-  "ex": "Bist du böse auf mich?",
-  "lvl": "A2"
+  "ex": "Bist du böse auf mich? — Are you angry with me?",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "abhängig",
@@ -1027,8 +1129,10 @@
   "cmp": "abhängiger",
   "sup": "am abhängigsten",
   "opp": "unabhängig",
-  "ex": "Ich bin von meinem Gehalt abhängig.",
-  "lvl": "B1"
+  "ex": "Ich bin von meinem Gehalt abhängig. — I am dependent on my salary.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "allgemein",
@@ -1037,8 +1141,9 @@
   "cmp": "allgemeiner",
   "sup": "am allgemeinsten",
   "opp": "speziell",
-  "ex": "Im Allgemeinen ist das Wetter hier gut.",
-  "lvl": "B1"
+  "ex": "Im Allgemeinen ist das Wetter hier gut. — In general, the weather here is good.",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "anstrengend",
@@ -1048,7 +1153,8 @@
   "sup": "am anstrengendsten",
   "opp": "entspannend",
   "ex": "Der Arbeitstag war sehr anstrengend. — The working day was very exhausting.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "bekannt",
@@ -1058,7 +1164,9 @@
   "sup": "am bekanntesten",
   "opp": "unbekannt",
   "ex": "Er ist ein sehr bekannter Autor. — He is a very well-known author.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "deutlich",
@@ -1067,8 +1175,10 @@
   "cmp": "deutlicher",
   "sup": "am deutlichsten",
   "opp": "undeutlich",
-  "ex": "Bitte sprechen Sie langsam und deutlich.",
-  "lvl": "A2"
+  "ex": "Bitte sprechen Sie langsam und deutlich. — Please speak slowly and clearly.",
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "eigen",
@@ -1077,7 +1187,7 @@
   "cmp": "–",
   "sup": "–",
   "opp": "fremd",
-  "ex": "Ich habe ein eigenes Auto.",
+  "ex": "Ich habe ein eigenes Auto. — I have my own car.",
   "lvl": "A2"
  },
  {
@@ -1087,8 +1197,10 @@
   "cmp": "erfolgreicher",
   "sup": "am erfolgreichsten",
   "opp": "erfolglos",
-  "ex": "Das Projekt war sehr erfolgreich.",
-  "lvl": "B1"
+  "ex": "Das Projekt war sehr erfolgreich. — The project was very successful.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "ernst",
@@ -1097,8 +1209,10 @@
   "cmp": "ernster",
   "sup": "am ernstesten",
   "opp": "lustig",
-  "ex": "Das ist ein ernstes Problem.",
-  "lvl": "A2"
+  "ex": "Das ist ein ernstes Problem. — That is a serious problem.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "fremd",
@@ -1107,8 +1221,10 @@
   "cmp": "fremder",
   "sup": "am fremdesten",
   "opp": "bekannt",
-  "ex": "Ich bin fremd hier.",
-  "lvl": "A2"
+  "ex": "Ich bin fremd hier. — I'm a stranger here.",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "gefährlich",
@@ -1117,8 +1233,10 @@
   "cmp": "gefährlicher",
   "sup": "am gefährlichsten",
   "opp": "sicher",
-  "ex": "Diese Straße ist nachts gefährlich.",
-  "lvl": "A2"
+  "ex": "Diese Straße ist nachts gefährlich. — This street is dangerous at night.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "geheim",
@@ -1127,7 +1245,7 @@
   "cmp": "geheimer",
   "sup": "am geheimsten",
   "opp": "öffentlich",
-  "ex": "Das Passwort ist streng geheim.",
+  "ex": "Das Passwort ist streng geheim. — The password is top secret.",
   "lvl": "B1"
  },
  {
@@ -1137,8 +1255,9 @@
   "cmp": "genauer",
   "sup": "am genauesten",
   "opp": "ungenau",
-  "ex": "Das ist genau das, was ich suche!",
-  "lvl": "A2"
+  "ex": "Das ist genau das, was ich suche! — That's exactly what I'm looking for!",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "hoch",
@@ -1148,7 +1267,8 @@
   "sup": "am höchsten",
   "opp": "niedrig",
   "ex": "Das Gebäude ist sehr hoch. — The building is very high.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "kaputt",
@@ -1158,7 +1278,8 @@
   "sup": "–",
   "opp": "heil / ganz",
   "ex": "Mein Handy ist leider kaputt. — Unfortunately my phone is broken.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "knapp",
@@ -1167,8 +1288,10 @@
   "cmp": "knapper",
   "sup": "am knappsten",
   "opp": "reichlich",
-  "ex": "Die Zeit ist sehr knapp.",
-  "lvl": "B1"
+  "ex": "Die Zeit ist sehr knapp. — Time is very tight.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "nass",
@@ -1177,9 +1300,10 @@
   "cmp": "nasser",
   "sup": "am nassesten",
   "opp": "trocken",
-  "ex": "Meine Schuhe sind ganz nass.",
+  "ex": "Meine Schuhe sind ganz nass. — My shoes are completely wet.",
   "lvl": "A2",
-  "n": "'nässer / am nässesten' are also correct."
+  "n": "'nässer / am nässesten' are also correct.",
+  "dnl": "A2"
  },
  {
   "w": "notwendig",
@@ -1188,8 +1312,10 @@
   "cmp": "–",
   "sup": "–",
   "opp": "unnötig",
-  "ex": "Diese Maßnahme ist absolut notwendig.",
-  "lvl": "A2"
+  "ex": "Diese Maßnahme ist absolut notwendig. — This measure is absolutely necessary.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "öffentlich",
@@ -1198,8 +1324,10 @@
   "cmp": "–",
   "sup": "–",
   "opp": "privat",
-  "ex": "Wir nutzen öffentliche Verkehrsmittel.",
-  "lvl": "B1"
+  "ex": "Wir nutzen öffentliche Verkehrsmittel. — We use public transport.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "riesig",
@@ -1208,8 +1336,10 @@
   "cmp": "riesiger",
   "sup": "am riesigsten",
   "opp": "winzig",
-  "ex": "Der Elefant ist riesig.",
-  "lvl": "A2"
+  "ex": "Der Elefant ist riesig. — The elephant is huge.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "streng",
@@ -1218,8 +1348,9 @@
   "cmp": "strenger",
   "sup": "am strengsten",
   "opp": "locker",
-  "ex": "Der Lehrer war sehr streng.",
-  "lvl": "A2"
+  "ex": "Der Lehrer war sehr streng. — The teacher was very strict.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "tief",
@@ -1228,7 +1359,7 @@
   "cmp": "tiefer",
   "sup": "am tiefsten",
   "opp": "flach",
-  "ex": "Der See ist sehr tief.",
+  "ex": "Der See ist sehr tief. — The lake is very deep.",
   "lvl": "A2"
  },
  {
@@ -1238,8 +1369,9 @@
   "cmp": "trockener",
   "sup": "am trockensten",
   "opp": "nass",
-  "ex": "Die Wäsche ist schon trocken.",
-  "lvl": "A2"
+  "ex": "Die Wäsche ist schon trocken. — The laundry is already dry.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "unbedingt",
@@ -1248,9 +1380,11 @@
   "cmp": "–",
   "sup": "–",
   "opp": "–",
-  "ex": "Ich muss dir unbedingt etwas erzählen!",
-  "lvl": "B1",
-  "wc": "Adverb"
+  "ex": "Ich muss dir unbedingt etwas erzählen! — I absolutely have to tell you something!",
+  "lvl": "A2",
+  "wc": "Adverb",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "verschieden",
@@ -1259,8 +1393,9 @@
   "cmp": "verschiedener",
   "sup": "am verschiedensten",
   "opp": "gleich",
-  "ex": "Wir haben verschiedene Meinungen.",
-  "lvl": "A2"
+  "ex": "Wir haben verschiedene Meinungen. — We have different opinions.",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "wertvoll",
@@ -1269,15 +1404,9 @@
   "cmp": "wertvoller",
   "sup": "am wertvollsten",
   "opp": "wertlos",
-  "ex": "Dieser Ring ist sehr wertvoll.",
-  "lvl": "B1"
- },
- {
-  "w": "super",
-  "e": "super",
-  "c": "Other",
-  "ex": "Super, danke. — Super, thanks.",
-  "lvl": "A1"
+  "ex": "Dieser Ring ist sehr wertvoll. — This ring is very valuable.",
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "toll",
@@ -1286,7 +1415,8 @@
   "cmp": "toller",
   "sup": "am tollsten",
   "ex": "Wow, das ist toll! — Wow, that is great!",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "wenig",
@@ -1296,7 +1426,8 @@
   "sup": "am wenigsten",
   "opp": "viel",
   "ex": "Maria spricht nur wenig Deutsch. — Maria speaks only a little German.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "rot",
@@ -1305,7 +1436,8 @@
   "cmp": "roter",
   "sup": "am rotesten",
   "ex": "Der Kugelschreiber ist rot. — The pen is red.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "blau",
@@ -1314,7 +1446,9 @@
   "cmp": "blauer",
   "sup": "am blausten",
   "ex": "Die Brille ist blau. — The glasses are blue.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "schwarz",
@@ -1323,7 +1457,8 @@
   "cmp": "schwärzer",
   "sup": "am schwärzesten",
   "ex": "Der Kugelschreiber ist schwarz. — The pen is black.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "grün",
@@ -1332,7 +1467,8 @@
   "cmp": "grüner",
   "sup": "am grünsten",
   "ex": "Der Kalender ist grün. — The calendar is green.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "weiß",
@@ -1341,7 +1477,8 @@
   "cmp": "weißer",
   "sup": "am weißesten",
   "ex": "Das Handy ist weiß. — The phone is white.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "gelb",
@@ -1350,7 +1487,8 @@
   "cmp": "gelber",
   "sup": "am gelbsten",
   "ex": "Die Bücher sind gelb. — The books are yellow.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "grau",
@@ -1359,16 +1497,8 @@
   "cmp": "grauer",
   "sup": "am grausten",
   "ex": "Der Bleistift ist grau. — The pencil is grey.",
-  "lvl": "A1"
- },
- {
-  "w": "orange",
-  "e": "orange",
-  "c": "Colours",
-  "ex": "Die Stifte sind orange. — The pens are orange.",
   "lvl": "A1",
-  "cmp": "–",
-  "sup": "–"
+  "dnl": "A1"
  },
  {
   "w": "braun",
@@ -1377,24 +1507,16 @@
   "cmp": "brauner",
   "sup": "am braunsten",
   "ex": "Die Kalender sind braun. — The calendars are brown.",
-  "lvl": "A1"
- },
- {
-  "w": "gern(e)",
-  "e": "gladly / with pleasure",
-  "c": "Other",
-  "cmp": "lieber",
-  "sup": "am liebsten",
-  "ex": "Ja, gern. — Yes, gladly.",
   "lvl": "A1",
-  "wc": "Adverb"
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "dies",
   "e": "this",
   "c": "Function Words",
   "ex": "Was machen wir dieses Semester? — What are we doing this semester?",
-  "lvl": "A1",
+  "lvl": "A2",
   "wc": "Artikelwort",
   "cmp": "–",
   "sup": "–"
@@ -1404,7 +1526,7 @@
   "e": "next",
   "c": "Function Words",
   "ex": "Ich fahre nächstes Wochenende Ski. — I am going skiing next weekend.",
-  "lvl": "A1",
+  "lvl": "A2",
   "wc": "Artikelwort",
   "cmp": "–",
   "sup": "–"
@@ -1416,7 +1538,9 @@
   "cmp": "lieber",
   "sup": "am liebsten",
   "ex": "Liebe Sabine, lieber Thomas! — Dear Sabine, dear Thomas!",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "erst",
@@ -1426,24 +1550,15 @@
   "lvl": "A1",
   "wc": "Ordinalzahl",
   "cmp": "–",
-  "sup": "–"
- },
- {
-  "w": "zweit",
-  "e": "second",
-  "c": "Numbers & Order",
-  "ex": "Die zweite Nachricht um acht Uhr drei: ... — The second message at 8:03: ...",
-  "lvl": "A1",
-  "wc": "Ordinalzahl",
-  "cmp": "–",
-  "sup": "–"
+  "sup": "–",
+  "dnl": "A1"
  },
  {
   "w": "dritt",
   "e": "third",
   "c": "Numbers & Order",
   "ex": "Die dritte Nachricht um elf Uhr eins: ... — The third message at 11:01: ...",
-  "lvl": "A1",
+  "lvl": "A2",
   "wc": "Ordinalzahl",
   "cmp": "–",
   "sup": "–"
@@ -1456,7 +1571,8 @@
   "sup": "–",
   "ex": "Er kommt bestimmt. — He is definitely coming.",
   "lvl": "A1",
-  "wc": "Partikel"
+  "wc": "Partikel",
+  "dnl": "A1"
  },
  {
   "w": "hoffentlich",
@@ -1466,7 +1582,8 @@
   "sup": "–",
   "ex": "Hoffentlich geht es schnell. — Hopefully it will be quick.",
   "lvl": "A1",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A1"
  },
  {
   "w": "schade",
@@ -1476,7 +1593,8 @@
   "sup": "–",
   "ex": "Hmm. Schade! — Hmm. What a shame!",
   "lvl": "A1",
-  "wc": "Partikel"
+  "wc": "Partikel",
+  "dnl": "A1"
  },
  {
   "w": "halb",
@@ -1486,7 +1604,8 @@
   "sup": "–",
   "ex": "Es ist halb elf. — It is half past ten.",
   "lvl": "A1",
-  "wc": "Zahlwort"
+  "wc": "Zahlwort",
+  "dnl": "A1"
  },
  {
   "w": "deutsch",
@@ -1498,23 +1617,14 @@
   "lvl": "A1"
  },
  {
-  "w": "na",
-  "e": "so",
-  "c": "Function Words",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Na, wie geht’s? — So, how are you?",
-  "lvl": "A1",
-  "wc": "Partikel"
- },
- {
   "w": "geöffnet",
   "e": "open",
   "c": "Other",
   "cmp": "–",
   "sup": "–",
   "ex": "Alle Museen sind von 18:00 bis 24:00 Uhr geöffnet. — All museums are open from 6 p.m. to midnight.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "täglich",
@@ -1523,7 +1633,8 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Das Museum ist täglich geöffnet. — The museum is open daily.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "klar",
@@ -1534,14 +1645,15 @@
   "opp": "unklar",
   "ex": "Ja, klar. — Yes, of course.",
   "lvl": "A1",
-  "wc": "Partikel"
+  "wc": "Partikel",
+  "dnl": "A1"
  },
  {
   "w": "letzt",
   "e": "last",
   "c": "Function Words",
   "ex": "Nimm das letzte Stück Pizza! — Take the last piece of pizza!",
-  "lvl": "A1",
+  "lvl": "A2",
   "wc": "Artikelwort",
   "cmp": "–",
   "sup": "–"
@@ -1554,7 +1666,8 @@
   "sup": "–",
   "ex": "Ich kann nicht mehr. — I cannot go on anymore.",
   "lvl": "A1",
-  "wc": "Zahlwort"
+  "wc": "Zahlwort",
+  "dnl": "A1"
  },
  {
   "w": "lieber",
@@ -1564,7 +1677,9 @@
   "sup": "–",
   "ex": "Ich möchte lieber grüne Äpfel. — I would rather have green apples.",
   "lvl": "A1",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "viel",
@@ -1574,14 +1689,17 @@
   "sup": "am meisten",
   "opp": "wenig",
   "ex": "In der Schule habe ich super viel Stress. — At school I have a lot of stress.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "prima",
   "e": "fantastic, great",
   "c": "Quality & Value",
   "ex": "Prima, dann nehme ich das Auto. — Great, then I will take the car.",
-  "lvl": "A1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "unterwegs",
@@ -1591,7 +1709,8 @@
   "sup": "–",
   "ex": "Sie ist viel unterwegs. — She is out and about a lot.",
   "lvl": "A1",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A1"
  },
  {
   "w": "ordentlich",
@@ -1600,7 +1719,8 @@
   "cmp": "ordentlicher",
   "sup": "am ordentlichsten",
   "ex": "Als Sekretärin muss sie sehr ordentlich arbeiten. — As a secretary she has to work very tidily.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "pro",
@@ -1610,14 +1730,17 @@
   "sup": "–",
   "ex": "Er arbeitet vier Tage pro Woche. — He works four days per week.",
   "lvl": "A1",
-  "wc": "Präposition"
+  "wc": "Präposition",
+  "dnl": "A1"
  },
  {
   "w": "klasse",
   "e": "great, super",
   "c": "Quality & Value",
   "ex": "Das ist klasse! — That is great!",
-  "lvl": "A1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "wunderbar",
@@ -1629,15 +1752,6 @@
   "lvl": "A1"
  },
  {
-  "w": "klangvoll",
-  "e": "melodious",
-  "c": "Other",
-  "cmp": "klangvoller",
-  "sup": "am klangvollsten",
-  "ex": "Unser Motto ist: Klangvoll. — Our motto is: melodious.",
-  "lvl": "A1"
- },
- {
   "w": "echt",
   "e": "real / genuine; really",
   "c": "Function Words",
@@ -1645,7 +1759,8 @@
   "sup": "–",
   "ex": "Echt? Das Stück ist doch toll. — Really? But the play is great.",
   "lvl": "A1",
-  "wc": "Partikel"
+  "wc": "Partikel",
+  "dnl": "A1"
  },
  {
   "w": "herzlich",
@@ -1654,7 +1769,8 @@
   "cmp": "herzlicher",
   "sup": "am herzlichsten",
   "ex": "Du bist herzlich eingeladen. — You are warmly invited.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "getrennt",
@@ -1664,7 +1780,8 @@
   "sup": "–",
   "ex": "Zahlen Sie zusammen oder getrennt? — Are you paying together or separately?",
   "lvl": "A1",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A1"
  },
  {
   "w": "nochmal",
@@ -1673,8 +1790,9 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Vielen Dank nochmal für die Einladung. — Many thanks again for the invitation.",
-  "lvl": "A1",
-  "wc": "Adverb"
+  "lvl": "A2",
+  "wc": "Adverb",
+  "dnl": "A2"
  },
  {
   "w": "breit",
@@ -1684,7 +1802,8 @@
   "sup": "am breitesten",
   "opp": "schmal / eng",
   "ex": "Der Flur ist sehr breit. — The hallway is very wide.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A2"
  },
  {
   "w": "sonnig",
@@ -1693,14 +1812,16 @@
   "cmp": "sonniger",
   "sup": "am sonnigsten",
   "ex": "Der Balkon ist sehr sonnig. — The balcony is very sunny.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "ander",
   "e": "other",
   "c": "Function Words",
   "ex": "Ich zeige Ihnen noch andere Wohnungen. — I will show you other apartments.",
-  "lvl": "A1",
+  "lvl": "A2",
   "wc": "Artikelwort",
   "cmp": "–",
   "sup": "–"
@@ -1712,7 +1833,9 @@
   "cmp": "froher",
   "sup": "am frohsten",
   "ex": "Ich bin ja so froh. — I am so glad.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "nervös",
@@ -1721,7 +1844,8 @@
   "cmp": "nervöser",
   "sup": "am nervösesten",
   "ex": "Sie ist nervös. — She is nervous.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "gespannt",
@@ -1730,7 +1854,9 @@
   "cmp": "gespannter",
   "sup": "am gespanntesten",
   "ex": "Ich bin gespannt. — I am curious.",
-  "lvl": "A1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "schmal",
@@ -1740,36 +1866,7 @@
   "sup": "am schmalsten",
   "opp": "breit",
   "ex": "Die Straße ist sehr schmal. — The street is very narrow.",
-  "lvl": "A1"
- },
- {
-  "w": "maximal",
-  "e": "maximum",
-  "c": "Numbers & Order",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Wir möchten maximal 700 Euro bezahlen. — We want to pay a maximum of 700 euros.",
-  "lvl": "A1",
-  "wc": "Zahlwort"
- },
- {
-  "w": "total",
-  "e": "absolutely",
-  "c": "Function Words",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Das Hotel ist total schön. — The hotel is absolutely beautiful.",
-  "lvl": "A1",
-  "wc": "Partikel"
- },
- {
-  "w": "chaotisch",
-  "e": "chaotic",
-  "c": "Other",
-  "cmp": "chaotischer",
-  "sup": "am chaotischsten",
-  "ex": "Der Umzug war total chaotisch! — The move was totally chaotic!",
-  "lvl": "A1"
+  "lvl": "B1"
  },
  {
   "w": "perfekt",
@@ -1778,7 +1875,8 @@
   "cmp": "perfekter",
   "sup": "am perfektesten",
   "ex": "Perfekt! Ich freue mich schon auf euch. — Perfect! I am already looking forward to seeing you.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "schrecklich",
@@ -1787,7 +1885,8 @@
   "cmp": "schrecklicher",
   "sup": "am schrecklichsten",
   "ex": "Das Wetter war schrecklich. — The weather was terrible.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "sozial",
@@ -1795,17 +1894,9 @@
   "c": "Other",
   "cmp": "sozialer",
   "sup": "am sozialsten",
-  "ex": "Sehr wichtig sind auch soziale Netzwerke.",
-  "lvl": "B1"
- },
- {
-  "w": "beendet",
-  "e": "finished",
-  "c": "Work & Study",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Das Gespräch ist beendet. — The call has ended.",
-  "lvl": "A1"
+  "ex": "Sehr wichtig sind auch soziale Netzwerke. — Social networks are also very important.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "frisch",
@@ -1815,7 +1906,8 @@
   "sup": "am frischesten",
   "opp": "alt / verdorben",
   "ex": "Alles ist frisch, hier kommt nichts aus der Tiefkühltruhe. — Everything is fresh, nothing here comes from the freezer.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "folgend(e)",
@@ -1824,27 +1916,10 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Folgende Fragen helfen Ihnen. — The following questions will help you.",
-  "lvl": "A1",
-  "wc": "Artikelwort"
- },
- {
-  "w": "so weit",
-  "e": "ready; the time has come",
-  "c": "Function Words",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Nun ist es so weit. — Now the time has come.",
-  "lvl": "A1",
-  "wc": "Partikel"
- },
- {
-  "w": "international",
-  "e": "international",
-  "c": "Other",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Internationales Essen – sehr interessant! — International food – very interesting!",
-  "lvl": "A1"
+  "lvl": "B1",
+  "wc": "Artikelwort",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "positiv",
@@ -1853,7 +1928,8 @@
   "cmp": "positiver",
   "sup": "am positivsten",
   "ex": "Das war alles positiv. — That was all positive.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "negativ",
@@ -1862,7 +1938,8 @@
   "cmp": "negativer",
   "sup": "am negativsten",
   "ex": "Das war alles negativ. — That was all negative.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "begeistert",
@@ -1871,7 +1948,7 @@
   "cmp": "begeisterter",
   "sup": "am begeistertesten",
   "ex": "Alle waren begeistert! — Everyone was delighted!",
-  "lvl": "A1"
+  "lvl": "B1"
  },
  {
   "w": "inklusive",
@@ -1881,16 +1958,8 @@
   "sup": "–",
   "ex": "Das Schlossticket gibt es inklusive Audioguide. — The castle ticket comes with an audio guide included.",
   "lvl": "A1",
-  "wc": "Präposition"
- },
- {
-  "w": "japanisch",
-  "e": "Japanese",
-  "c": "Other",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Ich esse gern japanisches Essen. — I like eating Japanese food.",
-  "lvl": "A1"
+  "wc": "Präposition",
+  "dnl": "A1"
  },
  {
   "w": "normalerweise",
@@ -1900,7 +1969,8 @@
   "sup": "–",
   "ex": "Normalerweise brauche ich circa 20 Minuten zur Arbeit. — Normally I need about 20 minutes to get to work.",
   "lvl": "A1",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A1"
  },
  {
   "w": "offiziell",
@@ -1909,7 +1979,8 @@
   "cmp": "offizieller",
   "sup": "am offiziellsten",
   "ex": "Pünktlichkeit ist bei offiziellen Terminen wichtig. — Punctuality is important for official appointments.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "unpünktlich",
@@ -1918,7 +1989,8 @@
   "cmp": "unpünktlicher",
   "sup": "am unpünktlichsten",
   "ex": "Er ist leider oft unpünktlich. — Unfortunately he is often unpunctual.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "stark",
@@ -1928,7 +2000,9 @@
   "sup": "am stärksten",
   "opp": "schwach",
   "ex": "Was spricht man stark aus? — What is pronounced with emphasis?",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "schwach",
@@ -1938,7 +2012,9 @@
   "sup": "am schwächsten",
   "opp": "stark",
   "ex": "Was spricht man schwach aus? — What is pronounced without emphasis?",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "fix",
@@ -1947,7 +2023,7 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Sie sind wirklich fix! — You are really quick!",
-  "lvl": "A1"
+  "lvl": "A2"
  },
  {
   "w": "sauer",
@@ -1956,7 +2032,9 @@
   "cmp": "saurer",
   "sup": "am sauersten",
   "ex": "Sonst wird sie richtig sauer auf mich! — Otherwise she will get really annoyed with me!",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "privat",
@@ -1965,16 +2043,8 @@
   "cmp": "privater",
   "sup": "am privatesten",
   "ex": "Sie dürfen privat telefonieren, aber bitte in der Pause. — You may make private calls, but please during the break.",
-  "lvl": "A1"
- },
- {
-  "w": "geschafft",
-  "e": "done, sorted",
-  "c": "Other",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Geschafft. Gute Arbeit, Kim. — Done. Good work, Kim.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "entspannt",
@@ -1983,7 +2053,7 @@
   "cmp": "entspannter",
   "sup": "am entspanntesten",
   "ex": "Meine Großmutter ist immer sehr entspannt. — My grandmother is always very relaxed.",
-  "lvl": "A1"
+  "lvl": "A2"
  },
  {
   "w": "weit",
@@ -1993,7 +2063,8 @@
   "sup": "am weitesten",
   "opp": "nah",
   "ex": "Der Weg zur Arbeit ist weit. — The way to work is far.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "ebenso",
@@ -2002,7 +2073,7 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Lukas und Lisa kommen ebenso. — Lukas and Lisa are coming as well.",
-  "lvl": "A1",
+  "lvl": "B1",
   "wc": "Adverb"
  },
  {
@@ -2012,7 +2083,8 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Sein Geschlecht ist männlich. — His gender is male.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "weiblich",
@@ -2021,7 +2093,8 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Ihr Geschlecht ist weiblich. — Her gender is female.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "dringend",
@@ -2030,14 +2103,16 @@
   "cmp": "dringender",
   "sup": "am dringendsten",
   "ex": "Roberto braucht dringend Urlaub. — Roberto urgently needs a holiday.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "besonder",
   "e": "special",
   "c": "Other",
   "ex": "Ein besonderes Fest kann das Ehepaar feiern. — The married couple can celebrate a special occasion.",
-  "lvl": "A1"
+  "lvl": "A2"
  },
  {
   "w": "aktiv",
@@ -2046,7 +2121,7 @@
   "cmp": "aktiver",
   "sup": "am aktivsten",
   "ex": "Beide sind noch immer sehr aktiv. — Both are still very active.",
-  "lvl": "A1"
+  "lvl": "A2"
  },
  {
   "w": "selbst",
@@ -2056,35 +2131,8 @@
   "sup": "–",
   "ex": "Im Garten machen sie noch alles selbst. — In the garden they still do everything themselves.",
   "lvl": "A1",
-  "wc": "Artikelwort"
- },
- {
-  "w": "tja",
-  "e": "well",
-  "c": "Function Words",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Tja, das war vor 60 Jahren. — Well, that was 60 years ago.",
-  "lvl": "A1",
-  "wc": "Partikel"
- },
- {
-  "w": "kommunikativ",
-  "e": "communicative",
-  "c": "Other",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Sie sind: kommunikativ und freundlich. — You are: communicative and friendly.",
-  "lvl": "A1"
- },
- {
-  "w": "gesendet",
-  "e": "sent",
-  "c": "Work & Study",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Gesendet: 20. Juni, 20:41. — Sent: 20 June, 20:41.",
-  "lvl": "A1"
+  "wc": "Artikelwort",
+  "dnl": "A1"
  },
  {
   "w": "aufregend",
@@ -2093,7 +2141,7 @@
   "cmp": "aufregender",
   "sup": "am aufregendsten",
   "ex": "Das war total aufregend. — That was totally exciting.",
-  "lvl": "A1"
+  "lvl": "A2"
  },
  {
   "w": "fantastisch",
@@ -2102,7 +2150,8 @@
   "cmp": "fantastischer",
   "sup": "am fantastischsten",
   "ex": "China ist fantastisch! — China is fantastic!",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "wohl",
@@ -2111,47 +2160,20 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Da muss ich wohl mehr Geld verdienen. — Then I will probably have to earn more money.",
-  "lvl": "A1",
-  "wc": "Partikel"
+  "lvl": "B1",
+  "wc": "Partikel",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "siebt",
   "e": "seventh",
   "c": "Numbers & Order",
   "ex": "Sie hat am siebten Juni Geburtstag. — Her birthday is on the seventh of June.",
-  "lvl": "A1",
+  "lvl": "A2",
   "wc": "Ordinalzahl",
   "cmp": "–",
   "sup": "–"
- },
- {
-  "w": "dreizehnt",
-  "e": "thirteenth",
-  "c": "Numbers & Order",
-  "ex": "Er hat am dreizehnten Mai Geburtstag. — His birthday is on the thirteenth of May.",
-  "lvl": "A1",
-  "wc": "Ordinalzahl",
-  "cmp": "–",
-  "sup": "–"
- },
- {
-  "w": "siebenundzwanzigst",
-  "e": "twenty-seventh",
-  "c": "Numbers & Order",
-  "ex": "Er hat am siebenundzwanzigsten Januar Geburtstag. — His birthday is on the twenty-seventh of January.",
-  "lvl": "A1",
-  "wc": "Ordinalzahl",
-  "cmp": "–",
-  "sup": "–"
- },
- {
-  "w": "fehlend",
-  "e": "missing",
-  "c": "Other",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Ergänzen Sie die Anmeldung mit den fehlenden Angaben. — Complete the registration with the missing details.",
-  "lvl": "A1"
  },
  {
   "w": "jährlich",
@@ -2160,7 +2182,7 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Die Miete wird jährlich erhöht. — The rent is increased annually.",
-  "lvl": "A1"
+  "lvl": "B1"
  },
  {
   "w": "schlimm",
@@ -2169,7 +2191,9 @@
   "cmp": "schlimmer",
   "sup": "am schlimmsten",
   "ex": "Es ist nicht so schlimm. — It is not that bad.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "plötzlich",
@@ -2179,7 +2203,9 @@
   "sup": "–",
   "ex": "Plötzlich hatte ich sehr starke Schmerzen. — Suddenly I had very severe pain.",
   "lvl": "A1",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "vormittags",
@@ -2189,14 +2215,15 @@
   "sup": "–",
   "ex": "Wir sind vormittags gemeinsam Ski gefahren. — In the mornings we went skiing together.",
   "lvl": "A1",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A1"
  },
  {
   "w": "manch",
   "e": "some",
   "c": "Size & Quantity",
   "ex": "Nebenwirkungen: Manche Personen verlieren den Appetit. — Side effects: some people lose their appetite.",
-  "lvl": "A1"
+  "lvl": "A2"
  },
  {
   "w": "spontan",
@@ -2205,7 +2232,8 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Hast du jetzt vielleicht spontan Zeit? — Do you happen to have time right now?",
-  "lvl": "A1"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "einmal",
@@ -2215,17 +2243,8 @@
   "sup": "–",
   "ex": "Einmal in der Woche macht Ute Gymnastik. — Once a week Ute does gymnastics.",
   "lvl": "A1",
-  "wc": "Adverb"
- },
- {
-  "w": "zweimal",
-  "e": "twice",
-  "c": "Numbers & Order",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Zweimal in der Woche gehe ich ins Fitnessstudio. — Twice a week I go to the gym.",
-  "lvl": "A1",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A1"
  },
  {
   "w": "aktuell",
@@ -2234,7 +2253,7 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Wo finde ich aktuelle Informationen? — Where can I find current information?",
-  "lvl": "A1"
+  "lvl": "A2"
  },
  {
   "w": "monatlich",
@@ -2243,7 +2262,9 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Den Kurs gibt es schon ab 34 € monatlich. — The course is available from €34 monthly.",
-  "lvl": "A1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "sportlich",
@@ -2252,7 +2273,8 @@
   "cmp": "–",
   "sup": "–",
   "ex": "61 % der Männer sind sportlich aktiv. — 61% of men are active in sports.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "regelmäßig",
@@ -2261,17 +2283,9 @@
   "cmp": "–",
   "sup": "–",
   "ex": "66 % machen regelmäßig Sport. — 66% do sport regularly.",
-  "lvl": "A1"
- },
- {
-  "w": "viert",
-  "e": "fourth",
-  "c": "Numbers & Order",
-  "ex": "Im vierten Stock kann man einen Kaffee trinken. — On the fourth floor you can have a coffee.",
   "lvl": "A1",
-  "wc": "Ordinalzahl",
-  "cmp": "–",
-  "sup": "–"
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "vorn(e)",
@@ -2280,8 +2294,10 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Die Kasse ist gleich dort vorne. — The checkout is right at the front there.",
-  "lvl": "A1",
-  "wc": "Adverb"
+  "lvl": "A2",
+  "wc": "Adverb",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "samstags",
@@ -2290,17 +2306,8 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Wir haben samstags länger geöffnet. — We are open longer on Saturdays.",
-  "lvl": "A1",
+  "lvl": "A2",
   "wc": "Adverb"
- },
- {
-  "w": "elegant",
-  "e": "elegant",
-  "c": "Other",
-  "cmp": "eleganter",
-  "sup": "am elegantesten",
-  "ex": "Ich finde sie elegant. — I find it elegant.",
-  "lvl": "A1"
  },
  {
   "w": "schick",
@@ -2309,7 +2316,8 @@
   "cmp": "schicker",
   "sup": "am schicksten",
   "ex": "Diese Schuhe sind sehr schick! — These shoes are very smart!",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "eng",
@@ -2319,7 +2327,9 @@
   "sup": "am engsten",
   "opp": "breit / weit",
   "ex": "Die Schuhe sind mir zu eng. — The shoes are too tight for me.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "lässig",
@@ -2328,16 +2338,7 @@
   "cmp": "lässiger",
   "sup": "am lässigsten",
   "ex": "Meine Klamotten müssen lässig sein. — My clothes have to be casual.",
-  "lvl": "A1"
- },
- {
-  "w": "feminin",
-  "e": "feminine",
-  "c": "Other",
-  "cmp": "femininer",
-  "sup": "am femininsten",
-  "ex": "Hier seht ihr mein Lieblingsoutfit, feminin und klassisch. — Here you see my favourite outfit, feminine and classic.",
-  "lvl": "A1"
+  "lvl": "A2"
  },
  {
   "w": "klassisch",
@@ -2346,17 +2347,8 @@
   "cmp": "klassischer",
   "sup": "am klassischsten",
   "ex": "Sie trägt gern klassische Kleidung in dunklen Farben. — She likes wearing classic clothes in dark colours.",
-  "lvl": "A1"
- },
- {
-  "w": "bitte schön",
-  "e": "what would you like?",
-  "c": "Function Words",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Guten Morgen! Bitte schön? — Good morning! What would you like?",
-  "lvl": "A1",
-  "wc": "Partikel"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "gleichfalls",
@@ -2366,7 +2358,8 @@
   "sup": "–",
   "ex": "Danke, gleichfalls. — Thanks, the same to you.",
   "lvl": "A1",
-  "wc": "Partikel"
+  "wc": "Partikel",
+  "dnl": "A1"
  },
  {
   "w": "zentral",
@@ -2375,14 +2368,8 @@
   "cmp": "zentraler",
   "sup": "am zentralsten",
   "ex": "Zentral am Heumarkt gibt es frisches Gemüse. — Centrally on the Heumarkt there are fresh vegetables.",
-  "lvl": "A1"
- },
- {
-  "w": "extra",
-  "e": "extra, particularly",
-  "c": "Other",
-  "ex": "Diese Äpfel sind extra süß. — These apples are extra sweet.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "berühmt",
@@ -2391,7 +2378,9 @@
   "cmp": "berühmter",
   "sup": "am berühmtesten",
   "ex": "Das Schloss Nymphenburg ist sehr berühmt. — Nymphenburg Palace is very famous.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "sowie",
@@ -2400,7 +2389,7 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Dort fahren Busse sowie Züge des Nahverkehrs. — Buses as well as local service trains run there.",
-  "lvl": "A1",
+  "lvl": "A2",
   "wc": "Konjunktion"
  },
  {
@@ -2410,7 +2399,9 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Die Türen schließen automatisch. — The doors close automatically.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "dadurch",
@@ -2419,7 +2410,7 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Dadurch gibt es Verspätungen der Linien 3 und 5. — As a result there are delays on lines 3 and 5.",
-  "lvl": "A1",
+  "lvl": "A2",
   "wc": "Adverb"
  },
  {
@@ -2430,7 +2421,9 @@
   "sup": "–",
   "ex": "Wie kommt man dorthin? — How do you get there?",
   "lvl": "A1",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "windig",
@@ -2439,7 +2432,9 @@
   "cmp": "windiger",
   "sup": "am windigsten",
   "ex": "Es ist zu windig heute auf Sylt. — It is too windy today on Sylt.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "bewölkt",
@@ -2448,27 +2443,7 @@
   "cmp": "bewölkter",
   "sup": "am bewölktesten",
   "ex": "Im Westen ist es den ganzen Tag bewölkt. — In the west it is cloudy all day.",
-  "lvl": "A1"
- },
- {
-  "w": "plus",
-  "e": "plus",
-  "c": "Numbers & Order",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "Es sind plus 8 Grad. — It is plus 8 degrees.",
-  "lvl": "A1",
-  "wc": "Zahlwort"
- },
- {
-  "w": "minus",
-  "e": "minus",
-  "c": "Numbers & Order",
-  "cmp": "–",
-  "sup": "–",
-  "ex": "In der Nacht sind es minus 8 Grad. — At night it is minus 8 degrees.",
-  "lvl": "A1",
-  "wc": "Zahlwort"
+  "lvl": "A2"
  },
  {
   "w": "traumhaft",
@@ -2477,7 +2452,7 @@
   "cmp": "traumhafter",
   "sup": "am traumhaftesten",
   "ex": "Der Schwarzwald und die Berge sind traumhaft. — The Black Forest and the mountains are heavenly.",
-  "lvl": "A1"
+  "lvl": "A2"
  },
  {
   "w": "selbstständig",
@@ -2486,7 +2461,9 @@
   "cmp": "selbstständiger",
   "sup": "am selbstständigsten",
   "ex": "Wie kann ich online als Übersetzer selbstständig arbeiten? — How can I work independently online as a translator?",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "momentan",
@@ -2495,7 +2472,7 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Wir suchen momentan Übersetzer für Deutsch und Englisch. — We are currently looking for translators for German and English.",
-  "lvl": "A1",
+  "lvl": "A2",
   "wc": "Adverb"
  },
  {
@@ -2505,7 +2482,8 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Ich bin zeitlich flexibel. — I am flexible in terms of time.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "flexibel",
@@ -2514,7 +2492,8 @@
   "cmp": "flexibler",
   "sup": "am flexibelsten",
   "ex": "Ich bin zeitlich flexibel. — I am flexible in terms of time.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "gesamt",
@@ -2523,7 +2502,8 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Im gesamten Büro ist das Rauchen verboten. — Smoking is forbidden in the whole office.",
-  "lvl": "A1"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "erlaubt",
@@ -2532,13 +2512,14 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Ja natürlich, hier ist Parken erlaubt. — Yes of course, parking is allowed here.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "all",
   "e": "all",
   "c": "Size & Quantity",
-  "ex": "Ich wünsche dir alles Gute!",
+  "ex": "Ich wünsche dir alles Gute! — I wish you all the best!",
   "lvl": "A2",
   "wc": "Artikelwort"
  },
@@ -2548,8 +2529,10 @@
   "c": "Work & Study",
   "cmp": "–",
   "sup": "–",
-  "ex": "Seit wann ist er schon arbeitslos?",
-  "lvl": "A2"
+  "ex": "Seit wann ist er schon arbeitslos? — How long has he been unemployed?",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "beide",
@@ -2557,9 +2540,10 @@
   "c": "Numbers & Order",
   "cmp": "–",
   "sup": "–",
-  "ex": "Wir kommen beide.",
-  "lvl": "A2",
-  "wc": "Zahlwort"
+  "ex": "Wir kommen beide. — We are both coming.",
+  "lvl": "A1",
+  "wc": "Zahlwort",
+  "dnl": "A1"
  },
  {
   "w": "bisschen",
@@ -2567,18 +2551,9 @@
   "c": "Numbers & Order",
   "cmp": "–",
   "sup": "–",
-  "ex": "Können Sie bitte ein bisschen lauter sprechen?",
-  "lvl": "A2",
+  "ex": "Können Sie bitte ein bisschen lauter sprechen? — Could you speak a little louder, please?",
+  "lvl": "A1",
   "wc": "Zahlwort"
- },
- {
-  "w": "bitter",
-  "e": "bitter",
-  "c": "Other",
-  "cmp": "bitterer",
-  "sup": "am bittersten",
-  "ex": "Kaffee ohne Zucker schmeckt bitter.",
-  "lvl": "A2"
  },
  {
   "w": "blöd",
@@ -2586,17 +2561,9 @@
   "c": "Describing People",
   "cmp": "blöder",
   "sup": "am blödesten",
-  "ex": "Ich finde es blöd, dass du morgen gehen musst.",
-  "lvl": "A2"
- },
- {
-  "w": "blond",
-  "e": "blond",
-  "c": "Colours",
-  "cmp": "blonder",
-  "sup": "am blondesten",
-  "ex": "Lisa hat blonde Haare.",
-  "lvl": "A2"
+  "ex": "Ich finde es blöd, dass du morgen gehen musst. — I think it's a shame that you have to leave tomorrow.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "bunt",
@@ -2604,8 +2571,9 @@
   "c": "Colours",
   "cmp": "bunter",
   "sup": "am buntesten",
-  "ex": "Anna trägt gern bunte Kleider.",
-  "lvl": "A2"
+  "ex": "Anna trägt gern bunte Kleider. — Anna likes wearing colourful dresses.",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "damals",
@@ -2613,9 +2581,10 @@
   "c": "Time & Frequency",
   "cmp": "–",
   "sup": "–",
-  "ex": "Damals, als Student, hatte ich viel Zeit und wollte reisen.",
+  "ex": "Damals, als Student, hatte ich viel Zeit und wollte reisen. — Back then, as a student, I had a lot of time and wanted to travel.",
   "lvl": "A2",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A2"
  },
  {
   "w": "dick",
@@ -2633,7 +2602,7 @@
   "c": "Distance & Position",
   "cmp": "–",
   "sup": "–",
-  "ex": "Da drüben ist die Haltestelle.",
+  "ex": "Da drüben ist die Haltestelle. — The bus stop is over there.",
   "lvl": "A2",
   "wc": "Adverb"
  },
@@ -2644,8 +2613,10 @@
   "cmp": "dünner",
   "sup": "am dünnsten",
   "opp": "dick",
-  "ex": "Das Buch ist sehr dünn.",
-  "lvl": "A2"
+  "ex": "Das Buch ist sehr dünn. — The book is very thin.",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "eilig",
@@ -2653,8 +2624,10 @@
   "c": "Other",
   "cmp": "eiliger",
   "sup": "am eiligsten",
-  "ex": "Hast du es eilig?",
-  "lvl": "A2"
+  "ex": "Hast du es eilig? — Are you in a hurry?",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "einig",
@@ -2663,7 +2636,8 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Wir sind uns einig. — We agree.",
-  "lvl": "A2"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "fett",
@@ -2671,7 +2645,7 @@
   "c": "Other",
   "cmp": "fetter",
   "sup": "am fettesten",
-  "ex": "Die Wurst ist mir zu fett.",
+  "ex": "Die Wurst ist mir zu fett. — The sausage is too fatty for me.",
   "lvl": "A2"
  },
  {
@@ -2680,8 +2654,10 @@
   "c": "Work & Study",
   "cmp": "–",
   "sup": "–",
-  "ex": "Manchmal bleibe ich freiwillig länger im Büro.",
-  "lvl": "A2"
+  "ex": "Manchmal bleibe ich freiwillig länger im Büro. — Sometimes I voluntarily stay longer at the office.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "furchtbar",
@@ -2689,8 +2665,10 @@
   "c": "Quality & Value",
   "cmp": "furchtbarer",
   "sup": "am furchtbarsten",
-  "ex": "Er hat furchtbare Schmerzen.",
-  "lvl": "A2"
+  "ex": "Er hat furchtbare Schmerzen. — He is in terrible pain.",
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "geehrt",
@@ -2699,7 +2677,7 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Sehr geehrte Damen und Herren, — Dear Sir or Madam,",
-  "lvl": "A2"
+  "lvl": "B1"
  },
  {
   "w": "günstig",
@@ -2708,8 +2686,10 @@
   "cmp": "günstiger",
   "sup": "am günstigsten",
   "opp": "teuer",
-  "ex": "In diesem Laden gibt es immer günstige Angebote.",
-  "lvl": "A2"
+  "ex": "In diesem Laden gibt es immer günstige Angebote. — There are always good offers in this shop.",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "hart",
@@ -2718,17 +2698,10 @@
   "cmp": "härter",
   "sup": "am härtesten",
   "opp": "weich",
-  "ex": "Ich finde das Bett zu hart.",
-  "lvl": "A2"
- },
- {
-  "w": "intelligent",
-  "e": "intelligent",
-  "c": "Other",
-  "cmp": "intelligenter",
-  "sup": "am intelligentesten",
-  "ex": "Einstein war sehr intelligent.",
-  "lvl": "A2"
+  "ex": "Ich finde das Bett zu hart. — I find the bed too hard.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "lange",
@@ -2736,8 +2709,8 @@
   "c": "Time & Frequency",
   "cmp": "–",
   "sup": "–",
-  "ex": "Wie lange fährt der Zug von Hamburg nach Berlin?",
-  "lvl": "A2",
+  "ex": "Wie lange fährt der Zug von Hamburg nach Berlin? — How long does the train take from Hamburg to Berlin?",
+  "lvl": "A1",
   "wc": "Adverb"
  },
  {
@@ -2745,7 +2718,7 @@
   "e": "most",
   "c": "Other",
   "ex": "Die meisten Leute fahren mit dem Bus. — Most people go by bus.",
-  "lvl": "A2"
+  "lvl": "B1"
  },
  {
   "w": "nebenan",
@@ -2753,9 +2726,11 @@
   "c": "Distance & Position",
   "cmp": "–",
   "sup": "–",
-  "ex": "Das ist José. Er wohnt nebenan.",
+  "ex": "Das ist José. Er wohnt nebenan. — This is José. He lives next door.",
   "lvl": "A2",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "neblig",
@@ -2763,8 +2738,10 @@
   "c": "Weather & Seasons",
   "cmp": "nebliger",
   "sup": "am nebligsten",
-  "ex": "Es ist neblig. Fahr vorsichtig!",
-  "lvl": "A2"
+  "ex": "Es ist neblig. Fahr vorsichtig! — It's foggy. Drive carefully!",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "nützlich",
@@ -2772,8 +2749,9 @@
   "c": "Other",
   "cmp": "nützlicher",
   "sup": "am nützlichsten",
-  "ex": "Danke für den Tipp, der war sehr nützlich.",
-  "lvl": "A2"
+  "ex": "Danke für den Tipp, der war sehr nützlich. — Thanks for the tip, it was very useful.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "preiswert",
@@ -2781,8 +2759,10 @@
   "c": "Quality & Value",
   "cmp": "preiswerter",
   "sup": "am preiswertesten",
-  "ex": "Die Jacke ist sehr preiswert.",
-  "lvl": "A2"
+  "ex": "Die Jacke ist sehr preiswert. — The jacket is very good value.",
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "reich",
@@ -2791,8 +2771,10 @@
   "cmp": "reicher",
   "sup": "am reichsten",
   "opp": "arm",
-  "ex": "Sie ist reich.",
-  "lvl": "A2"
+  "ex": "Sie ist reich. — She is rich.",
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "romantisch",
@@ -2800,8 +2782,9 @@
   "c": "Other",
   "cmp": "romantischer",
   "sup": "am romantischsten",
-  "ex": "Dieser Film ist sehr romantisch.",
-  "lvl": "A2"
+  "ex": "Dieser Film ist sehr romantisch. — This film is very romantic.",
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "scharf",
@@ -2810,8 +2793,10 @@
   "cmp": "schärfer",
   "sup": "am schärfsten",
   "opp": "mild",
-  "ex": "Die Suppe ist mir zu scharf.",
-  "lvl": "A2"
+  "ex": "Die Suppe ist mir zu scharf. — The soup is too spicy for me.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "schwanger",
@@ -2819,8 +2804,10 @@
   "c": "Other",
   "cmp": "–",
   "sup": "–",
-  "ex": "Sie ist schwanger.",
-  "lvl": "A2"
+  "ex": "Sie ist schwanger. — She is pregnant.",
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "sogar",
@@ -2828,9 +2815,11 @@
   "c": "Other",
   "cmp": "–",
   "sup": "–",
-  "ex": "Heute ist es sehr kalt, es schneit sogar.",
+  "ex": "Heute ist es sehr kalt, es schneit sogar. — It's very cold today, it's even snowing.",
   "lvl": "A2",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "spannend",
@@ -2839,8 +2828,10 @@
   "cmp": "spannender",
   "sup": "am spannendsten",
   "opp": "langweilig",
-  "ex": "Ich finde den Film sehr spannend.",
-  "lvl": "A2"
+  "ex": "Ich finde den Film sehr spannend. — I find the film very exciting.",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "stressig",
@@ -2848,8 +2839,10 @@
   "c": "Other",
   "cmp": "stressiger",
   "sup": "am stressigsten",
-  "ex": "Meine Arbeit ist stressig.",
-  "lvl": "A2"
+  "ex": "Meine Arbeit ist stressig. — My work is stressful.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "süß",
@@ -2857,8 +2850,9 @@
   "c": "Other",
   "cmp": "süßer",
   "sup": "am süßesten",
-  "ex": "Ich finde die Torte zu süß.",
-  "lvl": "A2"
+  "ex": "Ich finde die Torte zu süß. — I find the cake too sweet.",
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "sympathisch",
@@ -2866,8 +2860,10 @@
   "c": "Other",
   "cmp": "sympathischer",
   "sup": "am sympathischsten",
-  "ex": "Der neue Chef ist sehr sympathisch.",
-  "lvl": "A2"
+  "ex": "Der neue Chef ist sehr sympathisch. — The new boss is very likeable.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "tot",
@@ -2875,8 +2871,8 @@
   "c": "Other",
   "cmp": "–",
   "sup": "–",
-  "ex": "Meine Großeltern sind schon lange tot.",
-  "lvl": "A2"
+  "ex": "Meine Großeltern sind schon lange tot. — My grandparents have been dead for a long time.",
+  "lvl": "A1"
  },
  {
   "w": "übermorgen",
@@ -2884,9 +2880,11 @@
   "c": "Time & Frequency",
   "cmp": "–",
   "sup": "–",
-  "ex": "Morgen und übermorgen habe ich frei.",
+  "ex": "Morgen und übermorgen habe ich frei. — I have tomorrow and the day after off.",
   "lvl": "A2",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "vorbei",
@@ -2894,9 +2892,11 @@
   "c": "Distance & Position",
   "cmp": "–",
   "sup": "–",
-  "ex": "Die Linie 8 fährt am Krankenhaus vorbei.",
+  "ex": "Die Linie 8 fährt am Krankenhaus vorbei. — Line 8 goes past the hospital.",
   "lvl": "A2",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "vorgestern",
@@ -2904,9 +2904,10 @@
   "c": "Time & Frequency",
   "cmp": "–",
   "sup": "–",
-  "ex": "Er hat mich vorgestern angerufen.",
-  "lvl": "A2",
-  "wc": "Adverb"
+  "ex": "Er hat mich vorgestern angerufen. — He called me the day before yesterday.",
+  "lvl": "A1",
+  "wc": "Adverb",
+  "dnl": "A1"
  },
  {
   "w": "vorsichtig",
@@ -2914,8 +2915,10 @@
   "c": "Describing People",
   "cmp": "vorsichtiger",
   "sup": "am vorsichtigsten",
-  "ex": "Sei vorsichtig!",
-  "lvl": "A2"
+  "ex": "Sei vorsichtig! — Be careful!",
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "vorwärts",
@@ -2923,7 +2926,7 @@
   "c": "Distance & Position",
   "cmp": "–",
   "sup": "–",
-  "ex": "Fahren Sie bitte noch ein Stück vorwärts.",
+  "ex": "Fahren Sie bitte noch ein Stück vorwärts. — Please drive forward a bit more.",
   "lvl": "A2",
   "wc": "Adverb"
  },
@@ -2934,7 +2937,7 @@
   "cmp": "wacher",
   "sup": "am wachsten",
   "opp": "müde",
-  "ex": "Bist du schon lange wach?",
+  "ex": "Bist du schon lange wach? — Have you been awake for long?",
   "lvl": "A2"
  },
  {
@@ -2943,8 +2946,10 @@
   "c": "Other",
   "cmp": "–",
   "sup": "–",
-  "ex": "Das ist (nicht) wahr!",
-  "lvl": "A2"
+  "ex": "Das ist (nicht) wahr! — That is (not) true!",
+  "lvl": "A2",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "wahrscheinlich",
@@ -2952,9 +2957,11 @@
   "c": "Other",
   "cmp": "–",
   "sup": "–",
-  "ex": "Wahrscheinlich mache ich im Herbst einen Deutschkurs.",
+  "ex": "Wahrscheinlich mache ich im Herbst einen Deutschkurs. — I'll probably take a German course in autumn.",
   "lvl": "A2",
-  "wc": "Adverb"
+  "wc": "Adverb",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "weich",
@@ -2963,8 +2970,10 @@
   "cmp": "weicher",
   "sup": "am weichsten",
   "opp": "hart",
-  "ex": "Ich möchte zum Frühstück ein weiches Ei.",
-  "lvl": "A2"
+  "ex": "Ich möchte zum Frühstück ein weiches Ei. — I would like a soft-boiled egg for breakfast.",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "willkommen",
@@ -2972,8 +2981,8 @@
   "c": "Other",
   "cmp": "–",
   "sup": "–",
-  "ex": "Herzlich willkommen in Berlin!",
-  "lvl": "A2"
+  "ex": "Herzlich willkommen in Berlin! — Welcome to Berlin!",
+  "lvl": "A1"
  },
  {
   "w": "einverstanden",
@@ -2982,17 +2991,9 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Ich bin mit dem Plan einverstanden. — I agree with the plan.",
-  "lvl": "A2"
- },
- {
-  "w": "eingeladen",
-  "e": "invited",
-  "c": "Status & Condition",
-  "cmp": "–",
-  "sup": "–",
-  "opp": "–",
-  "ex": "Wir sind herzlich eingeladen. — We are warmly invited.",
-  "lvl": "A1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "geschieden",
@@ -3002,7 +3003,8 @@
   "sup": "–",
   "opp": "verheiratet",
   "ex": "Meine Eltern sind geschieden. — My parents are divorced.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "verboten",
@@ -3012,17 +3014,8 @@
   "sup": "–",
   "opp": "erlaubt",
   "ex": "Rauchen ist hier verboten. — Smoking is forbidden here.",
-  "lvl": "A1"
- },
- {
-  "w": "gebrochen",
-  "e": "broken",
-  "c": "Status & Condition",
-  "cmp": "–",
-  "sup": "–",
-  "opp": "heil / ganz",
-  "ex": "Mein Arm ist gebrochen. — My arm is broken.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "ähnlich",
@@ -3032,7 +3025,9 @@
   "sup": "am ähnlichsten",
   "opp": "verschieden",
   "ex": "Du siehst deiner Mutter sehr ähnlich. — You look very similar to your mother.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "ärgerlich",
@@ -3042,7 +3037,9 @@
   "sup": "am ärgerlichsten",
   "opp": "erfreulich",
   "ex": "Das ist wirklich ärgerlich! — That's really annoying!",
-  "lvl": "A2"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "doppelt",
@@ -3050,7 +3047,9 @@
   "c": "Size & Quantity",
   "opp": "halb",
   "ex": "Du hast die Datei doppelt gespeichert. — You saved the file twice.",
-  "lvl": "A2"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "hübsch",
@@ -3060,7 +3059,7 @@
   "sup": "am hübschesten",
   "opp": "hässlich",
   "ex": "Das ist ein hübsches Kleid. — That's a pretty dress.",
-  "lvl": "A2"
+  "lvl": "B1"
  },
  {
   "w": "kompliziert",
@@ -3070,7 +3069,9 @@
   "sup": "am kompliziertesten",
   "opp": "einfach",
   "ex": "Die Grammatik ist gar nicht so kompliziert. — The grammar isn't that complicated at all.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "niedrig",
@@ -3080,7 +3081,8 @@
   "sup": "am niedrigsten",
   "opp": "hoch",
   "ex": "Die Preise sind hier niedrig. — Prices are low here.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "satt",
@@ -3090,7 +3092,8 @@
   "sup": "–",
   "opp": "hungrig",
   "ex": "Danke, ich bin satt. — Thanks, I'm full.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "schlank",
@@ -3100,7 +3103,7 @@
   "sup": "am schlanksten",
   "opp": "dick",
   "ex": "Er ist groß und schlank. — He is tall and slim.",
-  "lvl": "A2"
+  "lvl": "B1"
  },
  {
   "w": "seltsam",
@@ -3110,7 +3113,8 @@
   "sup": "am seltsamsten",
   "opp": "normal",
   "ex": "Ein seltsames Geräusch kommt aus dem Keller. — A strange noise is coming from the cellar.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "still",
@@ -3120,7 +3124,7 @@
   "sup": "am stillsten",
   "opp": "laut",
   "ex": "Bitte sei still, das Baby schläft. — Please be quiet, the baby is sleeping.",
-  "lvl": "A2"
+  "lvl": "B1"
  },
  {
   "w": "verletzt",
@@ -3140,7 +3144,7 @@
   "sup": "am verrücktesten",
   "opp": "vernünftig",
   "ex": "Das ist eine verrückte Idee! — That's a crazy idea!",
-  "lvl": "A2"
+  "lvl": "B1"
  },
  {
   "w": "angenehm",
@@ -3150,7 +3154,8 @@
   "sup": "am angenehmsten",
   "opp": "unangenehm",
   "ex": "Hier ist es angenehm kühl. — It's pleasantly cool here.",
-  "lvl": "B1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "aufmerksam",
@@ -3160,7 +3165,9 @@
   "sup": "am aufmerksamsten",
   "opp": "unaufmerksam",
   "ex": "Die Schüler hören aufmerksam zu. — The students listen attentively.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "ausführlich",
@@ -3188,7 +3195,9 @@
   "ex": "Beide Eltern sind berufstätig. — Both parents work.",
   "lvl": "B1",
   "cmp": "–",
-  "sup": "–"
+  "sup": "–",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "bescheiden",
@@ -3211,20 +3220,14 @@
   "lvl": "B1"
  },
  {
-  "w": "digital",
-  "e": "digital",
-  "c": "Quality & Value",
-  "opp": "analog",
-  "ex": "Die Rechnung kommt nur noch digital. — The invoice now only comes digitally.",
-  "lvl": "B1"
- },
- {
   "w": "durchschnittlich",
   "e": "average",
   "c": "Size & Quantity",
   "opp": "außergewöhnlich",
   "ex": "Er verdient ein durchschnittliches Gehalt. — He earns an average salary.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "ehemalig",
@@ -3232,7 +3235,8 @@
   "c": "Time & Frequency",
   "opp": "zukünftig",
   "ex": "Mein ehemaliger Kollege arbeitet jetzt in Berlin. — My former colleague now works in Berlin.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "einsam",
@@ -3242,7 +3246,9 @@
   "sup": "am einsamsten",
   "opp": "gesellig",
   "ex": "Ohne Freunde fühlt man sich schnell einsam. — Without friends you quickly feel lonely.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "einzeln",
@@ -3250,7 +3256,8 @@
   "c": "Size & Quantity",
   "opp": "gemeinsam",
   "ex": "Die Schuhe werden nicht einzeln verkauft. — The shoes are not sold individually.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "einzig",
@@ -3285,7 +3292,9 @@
   "sup": "am entferntesten",
   "opp": "nah",
   "ex": "Der Bahnhof ist zwei Kilometer entfernt. — The station is two kilometres away.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "enttäuscht",
@@ -3305,14 +3314,17 @@
   "sup": "am erfahrensten",
   "opp": "unerfahren",
   "ex": "Sie ist eine erfahrene Ärztin. — She is an experienced doctor.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "finanziell",
   "e": "financial(ly)",
   "c": "Quality & Value",
   "ex": "Finanziell geht es der Familie gut. — Financially the family is doing well.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "geeignet",
@@ -3322,7 +3334,9 @@
   "sup": "am geeignetsten",
   "opp": "ungeeignet",
   "ex": "Der Film ist für Kinder nicht geeignet. — The film is not suitable for children.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "geduldig",
@@ -3332,7 +3346,8 @@
   "sup": "am geduldigsten",
   "opp": "ungeduldig",
   "ex": "Die Lehrerin ist sehr geduldig mit uns. — The teacher is very patient with us.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "gerecht",
@@ -3342,7 +3357,8 @@
   "sup": "am gerechtesten",
   "opp": "ungerecht",
   "ex": "Die Strafe war gerecht. — The punishment was just.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "gleichzeitig",
@@ -3350,7 +3366,8 @@
   "c": "Time & Frequency",
   "opp": "nacheinander",
   "ex": "Alle haben gleichzeitig geredet. — Everyone talked at the same time.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "großzügig",
@@ -3360,7 +3377,9 @@
   "sup": "am großzügigsten",
   "opp": "geizig",
   "ex": "Das war ein großzügiges Geschenk. — That was a generous gift.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "heftig",
@@ -3380,7 +3399,8 @@
   "sup": "am hilfsbereitesten",
   "opp": "egoistisch",
   "ex": "Unsere Nachbarn sind sehr hilfsbereit. — Our neighbours are very helpful.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "hervorragend",
@@ -3396,7 +3416,8 @@
   "c": "Size & Quantity",
   "opp": "unvollständig",
   "ex": "Die Wohnung ist komplett möbliert. — The flat is completely furnished.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "konkret",
@@ -3406,7 +3427,8 @@
   "sup": "am konkretesten",
   "opp": "vage",
   "ex": "Hast du einen konkreten Vorschlag? — Do you have a concrete suggestion?",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "körperlich",
@@ -3416,7 +3438,9 @@
   "ex": "Die Arbeit ist körperlich anstrengend. — The work is physically demanding.",
   "lvl": "B1",
   "cmp": "–",
-  "sup": "–"
+  "sup": "–",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "kreativ",
@@ -3426,7 +3450,8 @@
   "sup": "am kreativsten",
   "opp": "fantasielos",
   "ex": "Sie findet immer kreative Lösungen. — She always finds creative solutions.",
-  "lvl": "B1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "kritisch",
@@ -3436,7 +3461,8 @@
   "sup": "am kritischsten",
   "opp": "unkritisch",
   "ex": "Er stellt viele kritische Fragen. — He asks a lot of critical questions.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "lebendig",
@@ -3446,7 +3472,9 @@
   "sup": "am lebendigsten",
   "opp": "tot",
   "ex": "Der Unterricht war sehr lebendig. — The lesson was very lively.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "mehrere",
@@ -3454,7 +3482,8 @@
   "c": "Size & Quantity",
   "opp": "wenige",
   "ex": "Ich habe mehrere E-Mails geschrieben. — I wrote several e-mails.",
-  "lvl": "B1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "motiviert",
@@ -3484,7 +3513,9 @@
   "sup": "am optimistischsten",
   "opp": "pessimistisch",
   "ex": "Ich bin optimistisch, dass es klappt. — I'm optimistic that it will work out.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "pessimistisch",
@@ -3504,15 +3535,9 @@
   "sup": "am realistischsten",
   "opp": "unrealistisch",
   "ex": "Der Plan ist nicht realistisch. — The plan is not realistic.",
-  "lvl": "B1"
- },
- {
-  "w": "regional",
-  "e": "regional",
-  "c": "Quality & Value",
-  "opp": "überregional",
-  "ex": "Wir kaufen regionales Gemüse. — We buy regional vegetables.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "sinnvoll",
@@ -3522,7 +3547,8 @@
   "sup": "am sinnvollsten",
   "opp": "sinnlos",
   "ex": "Es ist sinnvoll, früh zu buchen. — It makes sense to book early.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "schädlich",
@@ -3532,7 +3558,8 @@
   "sup": "am schädlichsten",
   "opp": "nützlich",
   "ex": "Rauchen ist schädlich für die Gesundheit. — Smoking is harmful to your health.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "B1"
  },
  {
   "w": "selbstbewusst",
@@ -3542,7 +3569,8 @@
   "sup": "am selbstbewusstesten",
   "opp": "schüchtern",
   "ex": "Sie tritt sehr selbstbewusst auf. — She comes across as very self-confident.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "sparsam",
@@ -3552,7 +3580,8 @@
   "sup": "am sparsamsten",
   "opp": "verschwenderisch",
   "ex": "Meine Großeltern leben sehr sparsam. — My grandparents live very thriftily.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "ständig",
@@ -3560,24 +3589,17 @@
   "c": "Time & Frequency",
   "opp": "selten",
   "ex": "Er schaut ständig auf sein Handy. — He constantly looks at his phone.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "technisch",
   "e": "technical",
   "c": "Quality & Value",
   "ex": "Wir haben ein technisches Problem. — We have a technical problem.",
-  "lvl": "B1"
- },
- {
-  "w": "tolerant",
-  "e": "tolerant",
-  "c": "Describing People",
-  "cmp": "toleranter",
-  "sup": "am tolerantesten",
-  "opp": "intolerant",
-  "ex": "Meine Eltern sind sehr tolerant. — My parents are very tolerant.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "üblich",
@@ -3585,7 +3607,9 @@
   "c": "Time & Frequency",
   "opp": "ungewöhnlich",
   "ex": "In Deutschland ist Trinkgeld üblich. — Tipping is customary in Germany.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "umweltfreundlich",
@@ -3595,7 +3619,8 @@
   "sup": "am umweltfreundlichsten",
   "opp": "umweltschädlich",
   "ex": "Das Fahrrad ist das umweltfreundlichste Verkehrsmittel. — The bicycle is the most environmentally friendly means of transport.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "unbekannt",
@@ -3613,14 +3638,17 @@
   "sup": "am ungewöhnlichsten",
   "opp": "üblich",
   "ex": "Das ist ein ungewöhnlicher Name. — That's an unusual name.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "verantwortlich",
   "e": "responsible",
   "c": "Quality & Value",
   "ex": "Wer ist für das Projekt verantwortlich? — Who is responsible for the project?",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "vernünftig",
@@ -3640,7 +3668,9 @@
   "sup": "am verständlichsten",
   "opp": "unverständlich",
   "ex": "Die Erklärung war gut verständlich. — The explanation was easy to understand.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "vielfältig",
@@ -3658,7 +3688,8 @@
   "c": "Size & Quantity",
   "opp": "unvollständig",
   "ex": "Die Unterlagen sind vollständig. — The documents are complete.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "wirtschaftlich",
@@ -3685,14 +3716,17 @@
   "sup": "am zuverlässigsten",
   "opp": "unzuverlässig",
   "ex": "Er ist ein zuverlässiger Kollege. — He is a reliable colleague.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "zusätzlich",
   "e": "additional",
   "c": "Size & Quantity",
   "ex": "Das kostet zusätzlich zehn Euro. — That costs an additional ten euros.",
-  "lvl": "B1"
+  "lvl": "A1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "altmodisch",
@@ -3702,7 +3736,8 @@
   "sup": "am altmodischsten",
   "opp": "modern",
   "ex": "Sein Anzug ist ein bisschen altmodisch. — His suit is a little old-fashioned.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "flach",
@@ -3712,7 +3747,7 @@
   "sup": "am flachsten",
   "opp": "steil / tief",
   "ex": "Die Landschaft hier ist ganz flach. — The landscape here is completely flat.",
-  "lvl": "A2"
+  "lvl": "B1"
  },
  {
   "w": "großartig",
@@ -3722,7 +3757,8 @@
   "sup": "am großartigsten",
   "opp": "mittelmäßig",
   "ex": "Das Konzert war großartig. — The concert was great.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "korrekt",
@@ -3732,17 +3768,9 @@
   "sup": "am korrektesten",
   "opp": "falsch",
   "ex": "Deine Antwort ist korrekt. — Your answer is correct.",
-  "lvl": "A2"
- },
- {
-  "w": "mobil",
-  "e": "mobile",
-  "c": "Physical Properties",
-  "cmp": "mobiler",
-  "sup": "am mobilsten",
-  "opp": "unbeweglich",
-  "ex": "Ohne Auto bin ich weniger mobil. — Without a car I'm less mobile.",
-  "lvl": "A2"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "nutzlos",
@@ -3762,7 +3790,7 @@
   "sup": "am populärsten",
   "opp": "unbekannt",
   "ex": "Der Sänger ist bei jungen Leuten populär. — The singer is popular with young people.",
-  "lvl": "A2"
+  "lvl": "B1"
  },
  {
   "w": "schlau",
@@ -3832,7 +3860,8 @@
   "sup": "–",
   "opp": "gekocht",
   "ex": "Rohes Gemüse ist gesund. — Raw vegetables are healthy.",
-  "lvl": "A2"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "salzig",
@@ -3842,7 +3871,8 @@
   "sup": "am salzigsten",
   "opp": "süß",
   "ex": "Die Suppe ist mir zu salzig. — The soup is too salty for me.",
-  "lvl": "A2"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "würzig",
@@ -3862,7 +3892,8 @@
   "sup": "am glattesten",
   "opp": "rau / lockig",
   "ex": "Vorsicht, die Straße ist glatt. — Careful, the road is slippery.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "lockig",
@@ -3912,7 +3943,8 @@
   "sup": "am doofsten",
   "opp": "klug",
   "ex": "Das war eine doofe Idee. — That was a silly idea.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "ernsthaft",
@@ -3932,7 +3964,9 @@
   "sup": "am erschöpftesten",
   "opp": "ausgeruht",
   "ex": "Nach der Arbeit bin ich völlig erschöpft. — After work I'm completely exhausted.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "frech",
@@ -3942,7 +3976,7 @@
   "sup": "am frechsten",
   "opp": "brav",
   "ex": "Der Junge ist ganz schön frech. — That boy is pretty cheeky.",
-  "lvl": "A2"
+  "lvl": "B1"
  },
  {
   "w": "gierig",
@@ -3962,7 +3996,8 @@
   "sup": "am humorvollsten",
   "opp": "humorlos",
   "ex": "Er ist ein humorvoller Mensch. — He's a person with a good sense of humour.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "unangenehm",
@@ -3972,7 +4007,8 @@
   "sup": "am unangenehmsten",
   "opp": "angenehm",
   "ex": "Das war ein unangenehmes Gespräch. — That was an awkward conversation.",
-  "lvl": "A2"
+  "lvl": "B1",
+  "dnl": "B1"
  },
  {
   "w": "locker",
@@ -3982,7 +4018,7 @@
   "sup": "am lockersten",
   "opp": "eng / streng",
   "ex": "Die Hose sitzt locker. — The trousers fit loosely.",
-  "lvl": "A2"
+  "lvl": "B1"
  },
  {
   "w": "enorm",
@@ -4072,17 +4108,7 @@
   "sup": "am feuchtesten",
   "opp": "trocken",
   "ex": "Die Wände sind feucht. — The walls are damp.",
-  "lvl": "A2"
- },
- {
-  "w": "golden",
-  "e": "golden",
-  "c": "Colours",
-  "cmp": "–",
-  "sup": "–",
-  "opp": "–",
-  "ex": "Sie trägt eine goldene Kette. — She's wearing a golden necklace.",
-  "lvl": "A2"
+  "lvl": "B1"
  },
  {
   "w": "lila",
@@ -4092,7 +4118,8 @@
   "sup": "–",
   "opp": "–",
   "ex": "Ich mag das lila Kleid. — I like the purple dress.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "rosa",
@@ -4102,27 +4129,8 @@
   "sup": "–",
   "opp": "–",
   "ex": "Sie hat eine rosa Jacke. — She has a pink jacket.",
-  "lvl": "A1"
- },
- {
-  "w": "orangefarben",
-  "e": "orange (colour)",
-  "c": "Colours",
-  "cmp": "–",
-  "sup": "–",
-  "opp": "–",
-  "ex": "Die Wand ist orangefarben. — The wall is orange.",
-  "lvl": "A2"
- },
- {
-  "w": "silbern",
-  "e": "silver",
-  "c": "Colours",
-  "cmp": "–",
-  "sup": "–",
-  "opp": "–",
-  "ex": "Er hat eine silberne Uhr. — He has a silver watch.",
-  "lvl": "A2"
+  "lvl": "A1",
+  "dnl": "A1"
  },
  {
   "w": "violett",
@@ -4162,7 +4170,8 @@
   "sup": "am abwechslungsreichsten",
   "opp": "eintönig",
   "ex": "Die Arbeit ist sehr abwechslungsreich. — The work is very varied.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "anspruchsvoll",
@@ -4182,7 +4191,8 @@
   "sup": "–",
   "opp": "unzureichend",
   "ex": "Wir haben ausreichend Zeit. — We have sufficient time.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "außergewöhnlich",
@@ -4212,7 +4222,9 @@
   "sup": "–",
   "opp": "privat",
   "ex": "Ich bin beruflich oft in Berlin. — I'm often in Berlin for work.",
-  "lvl": "B1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "eindeutig",
@@ -4222,7 +4234,7 @@
   "sup": "am eindeutigsten",
   "opp": "mehrdeutig",
   "ex": "Die Antwort ist eindeutig: nein. — The answer is clear: no.",
-  "lvl": "B2"
+  "lvl": "B1"
  },
  {
   "w": "entscheidend",
@@ -4242,7 +4254,9 @@
   "sup": "–",
   "opp": "überflüssig",
   "ex": "Für den Antrag ist ein Pass erforderlich. — A passport is required for the application.",
-  "lvl": "B2"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "erheblich",
@@ -4271,7 +4285,8 @@
   "sup": "–",
   "opp": "einseitig",
   "ex": "Wir helfen uns gegenseitig. — We help each other.",
-  "lvl": "B2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "genervt",
@@ -4291,7 +4306,9 @@
   "sup": "am gründlichsten",
   "opp": "oberflächlich",
   "ex": "Lies den Vertrag gründlich durch. — Read the contract thoroughly.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "gültig",
@@ -4301,7 +4318,9 @@
   "sup": "–",
   "opp": "ungültig",
   "ex": "Ihr Ausweis ist nicht mehr gültig. — Your ID is no longer valid.",
-  "lvl": "B1"
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
  },
  {
   "w": "kurzfristig",
@@ -4311,7 +4330,8 @@
   "sup": "am kurzfristigsten",
   "opp": "langfristig",
   "ex": "Der Termin wurde kurzfristig abgesagt. — The appointment was cancelled at short notice.",
-  "lvl": "B2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "langfristig",
@@ -4331,7 +4351,9 @@
   "sup": "am merkwürdigsten",
   "opp": "normal",
   "ex": "Das ist merkwürdig. — That's odd.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "nachdenklich",
@@ -4380,7 +4402,8 @@
   "sup": "–",
   "opp": "zu spät",
   "ex": "Bitte kommen Sie rechtzeitig. — Please arrive in good time.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "rücksichtsvoll",
@@ -4399,7 +4422,9 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Selbstverständlich helfe ich dir. — Of course I'll help you.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "sorgfältig",
@@ -4419,7 +4444,8 @@
   "sup": "–",
   "opp": "privat",
   "ex": "Das ist eine staatliche Schule. — That's a state school.",
-  "lvl": "B2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "umständlich",
@@ -4449,7 +4475,8 @@
   "sup": "am unterschiedlichsten",
   "opp": "gleich",
   "ex": "Wir haben unterschiedliche Meinungen. — We have different opinions.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "unzufrieden",
@@ -4459,7 +4486,8 @@
   "sup": "am unzufriedensten",
   "opp": "zufrieden",
   "ex": "Ich bin mit dem Service unzufrieden. — I'm dissatisfied with the service.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "verständnisvoll",
@@ -4489,7 +4517,7 @@
   "sup": "–",
   "opp": "endgültig",
   "ex": "Das ist nur eine vorläufige Lösung. — That's only a provisional solution.",
-  "lvl": "B2"
+  "lvl": "B1"
  },
  {
   "w": "wesentlich",
@@ -4509,7 +4537,8 @@
   "sup": "am wütendsten",
   "opp": "ruhig",
   "ex": "Warum bist du so wütend? — Why are you so angry?",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "zukünftig",
@@ -4519,7 +4548,9 @@
   "sup": "–",
   "opp": "vergangen",
   "ex": "Das ist meine zukünftige Kollegin. — That's my future colleague.",
-  "lvl": "B1"
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
  },
  {
   "w": "zurückhaltend",
@@ -4548,7 +4579,9 @@
   "sup": "am ängstlichsten",
   "opp": "mutig",
   "ex": "Der Hund ist sehr ängstlich. — The dog is very timid.",
-  "lvl": "A2"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "ehrgeizig",
@@ -4577,7 +4610,8 @@
   "sup": "am unordentlichsten",
   "opp": "ordentlich",
   "ex": "Mein Zimmer ist ziemlich unordentlich. — My room is pretty messy.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "dnl": "A2"
  },
  {
   "w": "befristet",
@@ -4587,7 +4621,9 @@
   "sup": "–",
   "opp": "unbefristet",
   "ex": "Ich habe einen befristeten Vertrag. — I have a fixed-term contract.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
   "w": "unbefristet",
@@ -4615,15 +4651,337 @@
   "cmp": "–",
   "sup": "–",
   "ex": "Haben Sie auch etwas Vegetarisches? — Do you have anything vegetarian?",
-  "lvl": "A1"
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  },
  {
-  "w": "vegan",
-  "e": "vegan",
-  "c": "Other",
+  "w": "absolut",
+  "e": "absolute(ly)",
+  "c": "Quality & Value",
   "cmp": "–",
   "sup": "–",
-  "ex": "Ich esse seit zwei Jahren vegan. — I've been eating vegan for two years.",
-  "lvl": "A2"
+  "ex": "Das ist absolut richtig. — That is absolutely right.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "anwesend",
+  "e": "present (in a place)",
+  "c": "Status & Condition",
+  "cmp": "–",
+  "sup": "–",
+  "opp": "abwesend",
+  "ex": "Heute sind alle Teilnehmer anwesend. — All participants are present today.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "ausländisch",
+  "e": "foreign",
+  "c": "Describing People",
+  "cmp": "–",
+  "sup": "–",
+  "opp": "inländisch",
+  "ex": "Mein ausländischer Abschluss wurde anerkannt. — My foreign degree was recognised.",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
+ },
+ {
+  "w": "blass",
+  "e": "pale",
+  "c": "Describing People",
+  "cmp": "blasser",
+  "sup": "am blassesten",
+  "ex": "Du bist so blass, geht es dir gut? — You're so pale, are you all right?",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "biologisch",
+  "e": "biological / organic",
+  "c": "Quality & Value",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Dieses Gemüse kommt aus biologischem Anbau. — These vegetables are organically grown.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "dicht",
+  "e": "dense / thick; close",
+  "c": "Physical Properties",
+  "cmp": "dichter",
+  "sup": "am dichtesten",
+  "ex": "Heute Morgen war der Nebel sehr dicht. — The fog was very dense this morning.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "durcheinander",
+  "e": "confused / in a mess",
+  "c": "Status & Condition",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Meine Papiere sind völlig durcheinander. — My papers are in a complete mess.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "elektrisch",
+  "e": "electric",
+  "c": "Physical Properties",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Wir haben einen elektrischen Herd. — We have an electric cooker.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "eventuell",
+  "e": "possibly / perhaps (not: eventually!)",
+  "c": "Function Words",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Eventuell komme ich etwas später. — I might come a little later.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "extrem",
+  "e": "extreme(ly)",
+  "c": "Quality & Value",
+  "cmp": "extremer",
+  "sup": "am extremsten",
+  "ex": "Im Sommer war es extrem heiß. — It was extremely hot in the summer.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "fließend",
+  "e": "fluent",
+  "c": "Work & Study",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Sie spricht fließend Arabisch und Deutsch. — She speaks fluent Arabic and German.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "gleichberechtigt",
+  "e": "having equal rights",
+  "c": "Status & Condition",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Männer und Frauen sind gleichberechtigt. — Men and women have equal rights.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "heimlich",
+  "e": "secret(ly)",
+  "c": "Quality & Value",
+  "cmp": "–",
+  "sup": "–",
+  "opp": "offen",
+  "ex": "Er hat heimlich eine Party geplant. — He secretly planned a party.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "historisch",
+  "e": "historic(al)",
+  "c": "Quality & Value",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Wir haben die historische Altstadt besichtigt. — We visited the historic old town.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "intensiv",
+  "e": "intensive(ly)",
+  "c": "Quality & Value",
+  "cmp": "intensiver",
+  "sup": "am intensivsten",
+  "ex": "Vor der Prüfung habe ich intensiv gelernt. — I studied intensively before the exam.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "kulturell",
+  "e": "cultural",
+  "c": "Work & Study",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Die Stadt bietet viele kulturelle Veranstaltungen. — The city offers many cultural events.",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
+ },
+ {
+  "w": "netto",
+  "e": "net / after tax",
+  "c": "Work & Study",
+  "cmp": "–",
+  "sup": "–",
+  "opp": "brutto",
+  "ex": "Wie viel verdienst du netto im Monat? — How much do you earn net per month?",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "ökologisch",
+  "e": "ecological",
+  "c": "Quality & Value",
+  "cmp": "ökologischer",
+  "sup": "am ökologischsten",
+  "ex": "Zugfahren ist ökologischer als Fliegen. — Travelling by train is more ecological than flying.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "problemlos",
+  "e": "without any problems",
+  "c": "Quality & Value",
+  "cmp": "–",
+  "sup": "–",
+  "opp": "schwierig",
+  "ex": "Die Anmeldung hat problemlos geklappt. — The registration went without any problems.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "rechtlich",
+  "e": "legal",
+  "c": "Work & Study",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Das ist rechtlich nicht erlaubt. — That is not legally permitted.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "reif",
+  "e": "ripe / mature",
+  "c": "Physical Properties",
+  "cmp": "reifer",
+  "sup": "am reifsten",
+  "opp": "unreif",
+  "ex": "Die Bananen sind noch nicht reif. — The bananas are not ripe yet.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "sämtlich",
+  "e": "all / every single",
+  "c": "Size & Quantity",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Bitte bringen Sie sämtliche Unterlagen mit. — Please bring all your documents.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "städtisch",
+  "e": "municipal / urban",
+  "c": "Distance & Position",
+  "cmp": "–",
+  "sup": "–",
+  "opp": "ländlich",
+  "ex": "Das städtische Schwimmbad ist renoviert worden. — The municipal swimming pool has been renovated.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "theoretisch",
+  "e": "theoretical(ly)",
+  "c": "Work & Study",
+  "cmp": "–",
+  "sup": "–",
+  "opp": "praktisch",
+  "ex": "Die theoretische Prüfung habe ich schon bestanden. — I have already passed the theory test.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "traditionell",
+  "e": "traditional",
+  "c": "Quality & Value",
+  "cmp": "traditioneller",
+  "sup": "am traditionellsten",
+  "opp": "modern",
+  "ex": "Zu Weihnachten gibt es ein traditionelles Essen. — There is a traditional meal at Christmas.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "umgekehrt",
+  "e": "the other way round / reverse",
+  "c": "Quality & Value",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Nein, es war genau umgekehrt! — No, it was exactly the other way round!",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
+ },
+ {
+  "w": "unglaublich",
+  "e": "unbelievable / incredible",
+  "c": "Quality & Value",
+  "cmp": "unglaublicher",
+  "sup": "am unglaublichsten",
+  "opp": "normal",
+  "ex": "Das ist eine unglaubliche Geschichte! — That is an incredible story!",
+  "lvl": "A2",
+  "dnl": "A2",
+  "core": 1
+ },
+ {
+  "w": "verwitwet",
+  "e": "widowed",
+  "c": "Status & Condition",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Meine Nachbarin ist seit zwei Jahren verwitwet. — My neighbour has been widowed for two years.",
+  "lvl": "A1",
+  "dnl": "A1",
+  "core": 1
+ },
+ {
+  "w": "voraussichtlich",
+  "e": "expected / probably",
+  "c": "Time & Frequency",
+  "cmp": "–",
+  "sup": "–",
+  "ex": "Der Zug kommt voraussichtlich zehn Minuten später an. — The train is expected to arrive ten minutes late.",
+  "lvl": "B1",
+  "dnl": "B1",
+  "core": 1
  }
 ]

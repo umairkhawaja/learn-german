@@ -83,36 +83,40 @@ export function toggleSkip(prev) {
   return { ...base, skip: !base.skip, skipAt: Date.now() };
 }
 
-// A word counts as "mastered" — and is hidden from quiz + review — once it
-// reaches 4+ star mastery automatically, or is force-mastered via the
-// "Mark as mastered" button (`skip`). This matches the threshold Stats and
-// Browse use to display the green "mastered" label, so the label and the
-// hide-from-practice behaviour stay in sync.
+// A word counts as "mastered" — and is hidden from practice — once it reaches
+// 4★, or is force-mastered via the "Mark as mastered" button (`skip`).
 export const MASTERY_THRESHOLD = 4;
 export function isMastered(p) {
-  return !!p && (p.skip || p.mastery >= MASTERY_THRESHOLD);
+  return !!p && (!!p.skip || p.mastery >= MASTERY_THRESHOLD);
 }
 
 // Leitner-style intervals (days) indexed by mastery level 0..5.
-const INTERVALS_DAYS = [0, 1, 3, 7, 16, 35];
+export const INTERVALS_DAYS = [0, 1, 3, 7, 16, 35];
 const DAY = 86400000;
 
+export const isStarted = (p) => !!p && p.total > 0;
+// Review time has come. Records from before the schedule existed have no
+// `due` and count as due.
+export const isDue = (p, now = Date.now()) => isStarted(p) && (p.due == null || p.due <= now);
+// Answered correctly and waiting for its interval to pass.
+export const isResting = (p, now = Date.now()) => isStarted(p) && !isDue(p, now);
+// Mastered through practice (not by hand) and past its long interval: offered
+// only by the opt-in "Refresh mastered words" deck.
+export const needsRefresh = (p, now = Date.now()) =>
+  !!p && !p.skip && p.mastery >= MASTERY_THRESHOLD && isDue(p, now);
+
 // Apply an answer to a progress entry, returning the new entry.
-// Keeps the original mastery/correct/total/skip fields and adds the
-// SRS schedule fields `last` (answered at) and `due` (next review).
-export function applyAnswer(prev, ok) {
+//
+// A correct answer earns a star only when the word was due. Answering the
+// same word four times in one evening used to walk it 0 → 4★ and retire it
+// for good, which measures short-term memory; the stars now mean the word was
+// still there after 1, 3 and 7 days. An early correct answer is counted but
+// moves neither the star nor the date.
+export function applyAnswer(prev, ok, now = Date.now()) {
   const base = prev || { mastery: 0, correct: 0, total: 0 };
-  const mastery = ok
-    ? Math.min(base.mastery + 1, 5)
-    : Math.max(base.mastery - 1, 0);
-  const now = Date.now();
-  return {
-    ...base,
-    mastery,
-    correct: base.correct + (ok ? 1 : 0),
-    total: base.total + 1,
-    last: now,
-    // wrong answers are due again immediately; correct ones step out
-    due: ok ? now + INTERVALS_DAYS[mastery] * DAY : now,
-  };
+  const next = { ...base, correct: base.correct + (ok ? 1 : 0), total: base.total + 1, last: now };
+  if (!ok) return { ...next, mastery: Math.max(base.mastery - 1, 0), due: now };
+  if (isResting(base, now)) return next;
+  const mastery = Math.min(base.mastery + 1, 5);
+  return { ...next, mastery, due: now + INTERVALS_DAYS[mastery] * DAY };
 }
