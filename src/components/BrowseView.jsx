@@ -1,189 +1,111 @@
-// ── Browse view: searchable, filterable word list ─────────────
-import { useState, useMemo, useEffect } from "react";
-import { COLORS, TXT, MUTE, FAINT } from "../config/theme";
-import { lvlOf, levelMeta } from "../config/levels";
+// ── Words: the whole bank, searchable and filterable ──────────
+import { useState, useMemo, useEffect, useDeferredValue } from "react";
+import { COLORS } from "../config/theme";
+import { lvlOf } from "../config/levels";
 import { subcatsOf } from "../config/categories";
-import { keyOf, saveProgress, isMastered, toggleSkip, MASTERY_THRESHOLD } from "../engine/progress";
-import { MasterBtn, SpeakBtn, ExampleLine, Tag, Headword } from "./ui";
+import { keyOf, isMastered, isDue, isStarted, toggleSkip } from "../engine/progress";
+import { isWeak } from "../engine/quiz";
+import { CategorySwitcher } from "./LevelSwitcher";
+import { Button, Empty, ExampleLine, Headword, LevelTag, MasterBtn, SpeakBtn, Stars, Tag, genderStripe } from "./ui";
 import { isPluralOnly } from "../engine/nounForms";
 
-// The list used to render every match at once. With 2,236 nouns that is 2,236
-// cards of DOM on a phone before you have typed anything — the tab took a
-// visible second to appear and scrolled badly. Matches are counted in full
-// (the "N entries" line is still exact) but mounted a page at a time.
+// Matches are counted in full but mounted a page at a time.
 const PAGE = 60;
-
-// Learning status is the axis the list was missing. "Which of these have I not
-// started?" and "what am I still getting wrong?" were unanswerable without
-// scrolling the whole list and reading the stars.
 const STATUS = [
-  { id: "all", label: "All" },
-  { id: "new", label: "Not started", match: (p) => !p || !p.total },
-  { id: "learning", label: "Learning", match: (p) => p && p.total > 0 && !isMastered(p) },
-  { id: "weak", label: "Weak", match: (p) => p && p.total >= 2 && p.correct / p.total < 0.7 && !isMastered(p) },
-  { id: "mastered", label: "Mastered", match: (p) => isMastered(p) },
+  { id: "all", label: "Any status" },
+  { id: "core", label: "Exam words", match: (p, it) => !!it.core },
+  { id: "new", label: "Not started", match: (p) => !isStarted(p) && !isMastered(p) },
+  { id: "learning", label: "Learning", match: (p) => isStarted(p) && !isMastered(p) },
+  { id: "weak", label: "Weak", match: isWeak },
+  { id: "mastered", label: "Mastered", match: isMastered },
 ];
 
-export function BrowseView({ cat, progress, setProgress, levelFilter, db }) {
+// "strasse" and "straße", "kuche" and "Küche" find the same word.
+const fold = (s) => s.toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+
+export function BrowseView({ cat, activeCat, setActiveCat, progress, write, levelFilter, db }) {
   const [search, setSearch] = useState("");
-  const [catFilter, setCatFilter] = useState("All");
+  const query = useDeferredValue(fold(search.trim()));
+  const [topic, setTopic] = useState("All");
   const [status, setStatus] = useState("all");
   const [expanded, setExpanded] = useState(null);
   const [limit, setLimit] = useState(PAGE);
 
-  const toggleMastered = (k) => {
-    const np = { ...progress, [k]: toggleSkip(progress[k]) };
-    setProgress(np);
-    saveProgress(np);
-  };
-
-  const pool = useMemo(
-    () => db[cat.key].filter((x) => levelFilter === "All" || lvlOf(x) === levelFilter),
-    [cat, levelFilter, db]
-  );
+  const pool = useMemo(() => db[cat.key].filter((x) => levelFilter === "All" || lvlOf(x) === levelFilter)
+    .map((it) => ({ it, hay: fold([it.w, it.f, it.p, it.p2, it.e, it.n].filter(Boolean).join(" ")), head: fold(it.w.replace(/^(der|die|das|sich) /, "")) })),
+  [cat, levelFilter, db]);
+  const topics = useMemo(() => subcatsOf(cat, pool.map((x) => x.it)), [cat, pool]);
+  useEffect(() => { if (topic !== "All" && !topics.includes(topic)) setTopic("All"); }, [topics, topic]);
 
   const filtered = useMemo(() => {
-    const q = search.trim().toLowerCase();
-    const statusDef = STATUS.find((s) => s.id === status);
-    return pool.filter((it) => {
-      if (catFilter !== "All" && cat.catOf(it) !== catFilter) return false;
-      if (statusDef?.match && !statusDef.match(progress[keyOf(cat.id, it)])) return false;
-      if (!q) return true;
-      // Every field is coerced: an entry missing `e` or with an array `ex`
-      // used to throw here and blank the whole tab.
-      const hay = [it.w, it.e, it.n, it.c].filter(Boolean).join(" ").toLowerCase();
-      return hay.includes(q);
-    });
-  }, [pool, search, catFilter, status, cat, progress]);
-
-  // Any change to what is being listed starts the window over, or you would
-  // land halfway down a list you have not scrolled.
-  useEffect(() => { setLimit(PAGE); }, [search, catFilter, status, cat, levelFilter]);
-
-  // Memoised, or the identity changes on every render and the effect below
-  // re-runs each time.
-  const cats = useMemo(() => ["All", ...subcatsOf(cat, pool)], [cat, pool]);
-  useEffect(() => {
-    if (catFilter !== "All" && !cats.includes(catFilter)) setCatFilter("All");
-  }, [cats, catFilter]);
-
-  const shown = filtered.slice(0, limit);
+    const match = STATUS.find((s) => s.id === status)?.match;
+    const list = pool.filter(({ it, hay }) => (topic === "All" || cat.catOf(it) === topic)
+      && (!match || match(progress[keyOf(cat.id, it)], it)) && (!query || hay.includes(query)));
+    // Words that start with what you typed come before words that mention it.
+    if (query) list.sort((a, b) => b.head.startsWith(query) - a.head.startsWith(query));
+    return list.map((x) => x.it);
+  }, [pool, query, topic, status, cat, progress]);
+  useEffect(() => { setLimit(PAGE); }, [query, topic, status, cat, levelFilter]);
 
   return (
     <div>
-      <div style={{ display: "flex", gap: 8, marginBottom: 10, flexWrap: "wrap" }}>
-        <input
-          value={search} onChange={(e) => setSearch(e.target.value)}
-          type="search" aria-label="Search words, meanings and notes"
-          placeholder="Search words, meanings, notes…"
-          style={{ flex: 1, minWidth: 180, background: COLORS.surfaceAlt, border: `1px solid ${COLORS.borderSoft}`, borderRadius: 10, padding: "9px 13px", color: TXT, fontSize: 14 }}
-        />
-        <select value={catFilter} onChange={(e) => setCatFilter(e.target.value)} aria-label="Topic"
-          style={{ flex: "1 1 160px", minWidth: 0, maxWidth: "100%", background: COLORS.surfaceAlt, border: `1px solid ${COLORS.borderSoft}`, borderRadius: 10, padding: "9px 12px", color: TXT, fontSize: 13 }}>
-          {cats.map((c) => (
-            <option key={c} value={c}>
-              {c === "All"
-                ? `All topics (${pool.length.toLocaleString()})`
-                : `${c} (${pool.filter((i) => cat.catOf(i) === c).length.toLocaleString()})`}
-            </option>
-          ))}
+      <CategorySwitcher activeCat={activeCat} setActiveCat={setActiveCat} />
+      <input className="field" value={search} onChange={(e) => setSearch(e.target.value)} type="search"
+        aria-label="Search German or English" placeholder="Search German or English" style={{ width: "100%", minHeight: 46 }} />
+      <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 8, margin: "8px 0 10px" }}>
+        <select className="field" aria-label="Topic" value={topic} onChange={(e) => setTopic(e.target.value)}>
+          <option value="All">All topics</option>
+          {topics.map((c) => <option key={c} value={c}>{c}</option>)}
+        </select>
+        <select className="field" aria-label="Status" value={status} onChange={(e) => setStatus(e.target.value)}>
+          {STATUS.map((s) => <option key={s.id} value={s.id}>{s.label}</option>)}
         </select>
       </div>
+      <div className="note" role="status" style={{ marginBottom: 8 }}>{filtered.length.toLocaleString()} {filtered.length === 1 ? "word" : "words"}</div>
 
-      <div style={{ display: "flex", gap: 4, marginBottom: 10, flexWrap: "wrap" }}>
-        {STATUS.map((s) => {
-          const on = status === s.id;
-          return (
-            <button key={s.id} onClick={() => setStatus(s.id)} aria-pressed={on}
-              style={{
-                padding: "5px 11px", borderRadius: 8, fontSize: 12, cursor: "pointer", fontWeight: on ? 700 : 500,
-                border: `1px solid ${on ? cat.color : COLORS.borderSoft}`,
-                background: on ? cat.color + "22" : COLORS.surfaceAlt, color: on ? cat.color : MUTE,
-              }}>
-              {s.label}
-            </button>
-          );
-        })}
-      </div>
-
-      <div style={{ fontSize: 12, color: FAINT, marginBottom: 10 }}>
-        {filtered.length.toLocaleString()} {filtered.length === 1 ? "entry" : "entries"}
-        {filtered.length > shown.length && <> · showing {shown.length.toLocaleString()}</>}
-      </div>
-
-      <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
-        {shown.map((it) => {
+      <div style={{ borderRadius: 14, overflow: "hidden", border: filtered.length ? `1px solid ${COLORS.border}` : "none" }}>
+        {filtered.slice(0, limit).map((it, i) => {
           const k = keyOf(cat.id, it);
-          const p = progress[k] || { mastery: 0, correct: 0, total: 0 };
+          const p = progress[k];
           const mastered = isMastered(p);
-          const isOpen = expanded === k;
-          const lm = levelMeta(lvlOf(it));
+          const open = expanded === k;
+          const noun = cat.id === "nouns";
           return (
-            <div key={k} onClick={() => setExpanded(isOpen ? null : k)}
-              style={{ background: mastered ? "#0d1a0d" : "#141414", border: `1px solid ${isOpen ? cat.color + "55" : mastered ? "#22c55e33" : "#242424"}`, borderRadius: 12, padding: "11px 14px", cursor: "pointer", transition: "border-color .15s" }}>
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }}>
-                <div style={{ minWidth: 0, overflowWrap: "anywhere" }}>
-                  <span lang="de" style={{ fontWeight: 700, fontSize: 15.5, color: mastered ? "#6b7280" : COLORS.txtStrong }}>
-                    {cat.id === "nouns" && !mastered ? <Headword text={it.w} pluralOnly={isPluralOnly(it)} /> : it.w}
+            <div key={k} style={{ background: COLORS.surface, borderTop: i ? `1px solid ${COLORS.border}` : "none", boxShadow: noun ? `inset 4px 0 0 ${genderStripe(it, isPluralOnly(it)) || "transparent"}` : undefined }}>
+              <div style={{ display: "flex", alignItems: "center", gap: 8, padding: "6px 10px 6px 0" }}>
+                <button type="button" aria-expanded={open} onClick={() => setExpanded(open ? null : k)}
+                  style={{ flex: 1, minWidth: 0, background: "none", border: 0, color: "inherit", textAlign: "left", cursor: "pointer", padding: "8px 0 8px 16px", overflowWrap: "anywhere" }}>
+                  <span lang="de" className="de" style={{ fontSize: 19, color: COLORS.txtStrong, marginRight: 8 }}>
+                    {noun ? <Headword text={it.w} pluralOnly={isPluralOnly(it)} /> : it.w}
                   </span>
-                  <span style={{ marginLeft: 8, fontSize: 13, color: MUTE }}>{it.e}</span>
-                  {/* The level was only visible via the switcher, so on "All
-                      levels" there was no way to tell an A1 word from a B1 one. */}
-                  {levelFilter === "All" && (
-                    <span style={{ marginLeft: 8, fontSize: 10, color: lm.color, fontWeight: 700 }}>{lm.code}</span>
-                  )}
-                  {mastered && <span style={{ marginLeft: 8, fontSize: 10, color: COLORS.success, background: "#0a2a16", border: "1px solid #22c55e33", borderRadius: 4, padding: "1px 5px", fontWeight: 600 }}>mastered</span>}
-                </div>
-                <div style={{ display: "flex", gap: 6, alignItems: "center", flex: "0 0 auto" }}>
-                  {p.total > 0 && !mastered && (
-                    <span title={`${p.correct} of ${p.total} correct`}
-                      style={{ fontSize: 11, color: p.mastery >= MASTERY_THRESHOLD ? COLORS.success : p.correct / p.total >= 0.7 ? "#eab308" : COLORS.streak, background: "#1f1f1f", borderRadius: 5, padding: "2px 7px", fontWeight: 600 }}>
-                      {"★".repeat(p.mastery)}{"☆".repeat(5 - p.mastery)}
-                    </span>
-                  )}
-                  <MasterBtn isSkipped={!!p.skip} onToggle={() => toggleMastered(k)} />
-                  <SpeakBtn text={cat.german(it)} color={cat.color} />
-                </div>
+                  {levelFilter === "All" && <LevelTag>{lvlOf(it)}</LevelTag>}
+                  <span className="note" style={{ display: "block", marginTop: 1 }}>{it.e}</span>
+                </button>
+                {isStarted(p) && !mastered && <Stars p={p} />}
+                <MasterBtn isSkipped={mastered} onToggle={() => write(cat.id, it, mastered && !p.skip
+                  // Mastered by practice: "practise again" puts it back at 3★.
+                  ? (q) => ({ ...q, mastery: 3, due: Date.now() }) : toggleSkip)} />
+                <SpeakBtn text={cat.german(it)} />
               </div>
-              {isOpen && (
-                <div className="dm-reveal" style={{ marginTop: 9, borderTop: "1px solid #242424", paddingTop: 9 }}>
-                  {/* Verbs carry an array of examples, which ExampleLine cannot
-                      render — their detail view lists them itself. */}
+              {open && (
+                <div className="dm-reveal" style={{ padding: "0 16px 16px" }}>
                   {typeof it.ex === "string" && <ExampleLine text={it.ex} />}
                   {cat.detail(it)}
-                  {p.total > 0 && (
-                    <div style={{ marginTop: 10, display: "flex", gap: 8, flexWrap: "wrap", alignItems: "center" }}>
-                      <Tag color={FAINT}>{p.correct}/{p.total} correct</Tag>
-                      {p.due != null && (
-                        <Tag color={p.due <= Date.now() ? "#7dd3fc" : FAINT}>
-                          {p.due <= Date.now() ? "due now" : `next review ${new Date(p.due).toLocaleDateString()}`}
-                        </Tag>
-                      )}
-                    </div>
-                  )}
+                  <div className="row" style={{ marginTop: 12 }}>
+                    {it.dnl && <Tag title="Die neue Linie 1 (Klett): first book of the course that teaches this word">Linie 1 {it.dnl}</Tag>}
+                    {it.core && <Tag title="Marked in the course as required vocabulary for the exam">Exam word</Tag>}
+                    {isStarted(p) && <Tag>{p.correct} of {p.total} right</Tag>}
+                    {isStarted(p) && !mastered && <Tag>{isDue(p) ? "Due now" : `Next review ${new Date(p.due).toLocaleDateString()}`}</Tag>}
+                  </div>
                 </div>
               )}
             </div>
           );
         })}
-
-        {filtered.length > shown.length && (
-          <button onClick={() => setLimit((n) => n + PAGE * 4)}
-            style={{ marginTop: 4, background: COLORS.surfaceAlt, border: `1px solid ${COLORS.borderSoft}`, borderRadius: 10, padding: "12px", color: MUTE, fontSize: 13, fontWeight: 600, cursor: "pointer" }}>
-            Show more ({(filtered.length - shown.length).toLocaleString()} left)
-          </button>
-        )}
-
-        {filtered.length === 0 && (
-          <div style={{ color: FAINT, textAlign: "center", padding: 30, fontSize: 13 }}>
-            {search.trim()
-              ? <>No matches for “{search.trim()}”.</>
-              : status !== "all"
-                ? <>No {STATUS.find((s) => s.id === status)?.label.toLowerCase()} words here yet.</>
-                : "Nothing here."}
-          </div>
-        )}
       </div>
+      {filtered.length > limit && <Button block style={{ marginTop: 10 }} onClick={() => setLimit((n) => n + PAGE * 4)}>Show more ({(filtered.length - limit).toLocaleString()} left)</Button>}
+      {!filtered.length && <Empty title={search.trim() ? `No match for “${search.trim()}”` : "No words with this status"}>
+        {search.trim() ? "Check the word type and level above, or search for the English word." : "Choose another status, topic or level."}</Empty>}
     </div>
   );
 }

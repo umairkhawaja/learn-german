@@ -1,35 +1,52 @@
-# Deutsch Meister — PWA
+# Learn German
 
-An installable, offline German trainer built around what an A1–B1 course actually
-teaches: ~3,800 CEFR-levelled words and 450 everyday chunks, full conjugation,
-declension tables, spaced repetition, and a 32-card A1–B1 grammar
-reference. Vite + React, no backend required — all data is bundled and progress is
-stored on-device (with optional cloud sync, see below).
+An installable, offline German trainer for an A1 to B1 course: about 3,300 words checked
+against *Die neue Linie 1* (Klett), 455 everyday chunks, full conjugation and declension
+tables, spaced repetition and an A1–B1 grammar reference. Vite + React, no backend required:
+all data is bundled and progress is stored on the device (with optional cloud sync, below).
 
 ## How you practise
 
-| Tab | What it is |
+| Section | What it is |
 | --- | --- |
-| **Mixed** | The landing view. A flashcard deck drawn across nouns, verbs, adjectives and grammar at once, weighted so nouns and verbs carry it. **Review** narrows the deck to the words whose spacing interval has elapsed. |
-| **Quiz** | Multiple choice within one word type, in whatever mode that type supports — article, plural, Partizip II, haben/sein, comparative, case effect. Works a chunk of ten words at a time; new words unlock as the chunk is mastered. |
-| **Chunks** | Whole Redemittel and Nomen-Verb-Verbindungen, learned as units rather than words (A2+). |
-| **Drills** | Cases and word order. **Kasus-Drill** declines article + adjective + noun through any slice of case × der/die/das/plural × der/ein/kein/mein/no article × with/without adjective — named case, after a fixed-case preposition, or after a Wechselpräposition with Wo?/Wohin? — as multiple choice or typed, with a weak-spot grid that drills the case × gender squares you keep missing. **Echte Sätze** asks for the case of a highlighted phrase in a real sentence. **Satzbau** rebuilds a scrambled sentence from its English meaning, by sentence type (Hauptsatz, Frage, Nebensatz, Relativsatz, Satzklammer). |
-| **Browse** | The whole dataset, searchable, filterable by topic and by learning status (not started / learning / weak / mastered). |
-| **Spickzettel** | 35 grammar cards covering A1–B1: cases, Genus hacks, plural patterns, every tense, Konjunktiv II, Passiv, adjective endings, the Satzbau algorithm, Relativsätze, prepositions — including the wohin/wo/woher decision (ins Kino vs zum Arzt vs nach München) and the im/ins/zum/zur contractions — and 26 Stolperfallen. |
-| **Notes** | Your own Notion pages, read live (optional — see the proxy setup below). |
-| **Stats** | Mastery by level and by word type, a fortnight of daily practice, your streak and daily goal, and backup/restore. |
+| **Practice → Cards** | The landing view. A flashcard deck across nouns, verbs, adjectives and grammar: words due for review first, then new ones with the exam words ahead. A card marked *Again* comes back in the same deck. Deck options: due only, refresh mastered words, word types, English side first. |
+| **Practice → Quiz** | One word type at a time: translation, article, plural, Partizip II, haben/sein, comparative, case effect, **listening** and **type it**. Missed words are asked again at the end of the round. |
+| **Practice → Chunks** | Whole Redemittel and Nomen-Verb-Verbindungen, learned as units (A2+). |
+| **Practice → Drills** | **Case endings** declines article + adjective + noun through any slice of case × gender × article, with a weak-spot grid. **Spot the case** asks for the case of a phrase in a real sentence. **Word order** rebuilds a scrambled sentence. |
+| **Words** | The whole bank, searchable in both languages (umlauts optional), by topic and status, including *Exam words*. |
+| **Grammar** | The Spickzettel: cases, tenses, word order, prepositions and Stolperfallen. |
+| **Notes** | Your own Notion pages, read live (optional, see the proxy setup below). |
+| **Progress** | Practice days, mastery by level and word type, sync, backup and reset. |
 
-Mastery is one shared number: a word answered in Mixed counts in Quiz, Browse and
-Stats alike. 4★ retires a word from practice; "Mark as mastered" retires it by hand.
+### When a word counts as mastered
+
+A right answer earns a star only when the word was due, and the waits are 1, 3 and 7 days, so
+four stars mean it was still there about two weeks later. A wrong answer costs a star and makes
+the word due at once. Mastered words leave practice for good unless you deal a *Refresh mastered*
+deck, which offers them again after 16 days or more. Words that are waiting do not block new ones.
+
+## Design rules
+
+`src/config/theme.js` holds the tokens, `src/styles.css` the classes, `src/components/ui.jsx`
+the shared components. **Colour means grammar**: blue, pink and green are der, die and das, and
+the case colours are the cases. Anything you can press or that shows progress is gold, right is
+teal, wrong is red. German words are set in Barlow Semi Condensed so long compounds fit a phone.
 
 ## Working on the data
 
-`public/data/*.json` is the dataset and is fetched at runtime — adding words needs
-no rebuild. It is also the part most likely to go quietly wrong, so there is a
-validator for the invariants the engine relies on:
+`public/data/*.json` is the dataset and is fetched at runtime, so adding words needs no rebuild.
+
+Every entry has a level (`lvl`). Two optional fields come from the cross-check with the official
+word lists of *Die neue Linie 1* A1, A2 and B1: `dnl` is the first book that teaches the word, and
+`core: 1` marks what those lists print in bold as required exam vocabulary. `lvl` is the earliest
+level at which the course or the Goethe lists teach the word. Nouns for people carry the feminine
+in `f` instead of a second card. Not in the bank on purpose: English loanwords, words that are the
+same in English, country and language names, and one-off compounds. The full list with reasons is
+`scripts/data/removed-words.json`, and the validator fails if one of them returns.
 
 ```bash
 npm run data:check     # also runs automatically before every build
+npm test               # spacing, decks, typed answers, every quiz mode
 ```
 
 It enforces one category per headword (progress is keyed `<category>:<word>`, so a
@@ -102,7 +119,7 @@ Upload the contents of `dist/` to any of:
 - **Cloudflare Pages** / **Netlify** — drag-and-drop `dist/`, or connect the repo (build cmd `npm run build`, output `dist`).
 - **GitHub Pages** — push the repo and serve `dist/` (e.g. via an action or the `gh-pages` branch).
   - `base: "./"` is already set, so assets load correctly under a project subpath
-    (`username.github.io/deutsch-meister/`) as well as at a domain root.
+    (`username.github.io/learn-german/`) as well as at a domain root.
 
 ## Install on iPhone
 1. Open the deployed **https** URL in **Safari**.
@@ -116,7 +133,7 @@ The app is modular — composition lives in `src/App.jsx`, everything else is sp
   - `categories.jsx` — the word-type registry. **Add a category = one descriptor** + a `public/data/<key>.json`.
   - `theme.js` — colour/font design tokens.
 - `src/engine/` — `progress.js` (persistence + spaced-repetition schedule), `quiz.js` (question building, chunk/session/deck pickers, due counts), `activity.js` (daily tally, streak, goal), `useCloudSync.js`, `useDriveSync.js`.
-- `src/components/` — `Header`, `BottomNav`, `AppStyles` (the global stylesheet), the views (`Mixed`, `Quiz`, `Chunks`, `Browse`, `Cheatsheet`, `Notes`, `Stats`), the reusable `QuizRunner`, shared `ui` primitives, and `detail` card-backs.
+- `src/components/` — `Header` (with the phone tab bar), the views, the reusable `QuizRunner` and `Flashcard`, shared `ui` components, and `detail` card-backs.
 - `public/data/*.json` — the dataset. **Add words here**; tag entries with `lvl:"A2"` etc. (no `lvl` → A1). No rebuild needed — fetched at runtime.
 - `src/storage.js` — progress persistence via **IndexedDB** (`idb-keyval`).
 - `src/speak.js` — German text-to-speech (Web Speech API).
@@ -128,7 +145,7 @@ The app is modular — composition lives in `src/App.jsx`, everything else is sp
 iOS may clear an unused PWA's storage after ~7 days. Mitigations are built in:
 - IndexedDB + a `navigator.storage.persist()` request on startup.
 - Installing to the home screen reduces eviction.
-- **Stats → Backup & restore** exports your progress; a "Last backup N days ago" nudge
+- **Progress → Sync and backup** exports your progress; a "Last backup N days ago" nudge
   appears (amber after a week). Export occasionally and you're safe — restore re-imports it.
 
 ## Google Drive sync (cross-device persistence)
@@ -159,7 +176,7 @@ Drive REST API directly via `fetch`.
 6. Rebuild and deploy (`npm run build`, push `dist/`).
 
 **Using it (the user):**
-- Open **Stats → Backup & restore → Connect Google Drive**, sign in, grant the
+- Open **Progress → Sync and backup → Import from Google Drive**, sign in, grant the
   "see, create, and delete its own configuration data" permission (this is the
   `drive.appdata` scope — Drive can't see or touch your other files).
 - After connecting, the app auto-syncs in the background: it pulls + merges remote
@@ -179,7 +196,7 @@ can wipe local mastery so mastered words reappear in the deck until you reconnec
 Cloud sync fixes both by storing progress on a **Cloudflare Worker + KV** store,
 reached with a **secret key baked into the build** — no login, ever, and it
 survives storage eviction. On load the app pulls the cloud snapshot, merges it
-with local, and pushes back; it also pushes on tab-hide/close. This is now the
+with local, and pushes back; it does the same when you leave or return to the app. This is now the
 primary sync channel; Drive is kept only to import an old snapshot once.
 
 **One-time setup (developer):**
@@ -206,7 +223,7 @@ primary sync channel; Drive is kept only to import an old snapshot once.
    Rebuild and deploy the app (`npm run build`, push `dist/`).
 
 **Using it:** nothing to do — when `VITE_SYNC_URL` + `VITE_SYNC_KEY` are set, the
-**Stats → Backup & restore** panel shows "☁️ Cloud sync (active)" and syncs
+**Progress → Sync and backup** panel shows the last sync and syncs
 automatically. To bring your existing progress over, connect Google Drive once
 under the same panel — it imports the latest Drive snapshot and seeds the cloud
 store; after that you can ignore Drive.

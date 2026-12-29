@@ -1,205 +1,156 @@
-// ── QuizRunner: reusable question-card / options / summary engine
-// Consumes a fixed queue of { item, cat, question } entries and owns
-// answering, keyboard control, streak, the SRS write-back, and the
-// session-summary screen. Used by QuizView, which scopes the queue to
-// the active chunk of words being mastered (see engine/quiz.js).
-import { useState, useEffect, useCallback, useRef } from "react";
-import { COLORS, TXT, MUTE, FAINT } from "../config/theme";
-import { keyOf, applyAnswer, saveProgress, toggleSkip } from "../engine/progress";
-import { SpeakBtn, ExampleLine, isTypingTarget } from "./ui";
+// ── QuizRunner: one round of questions in any mode ────────────
+// Takes a queue of { item, cat, question } and owns answering, the keyboard,
+// the write-back and the summary. A question is multiple choice by default;
+// `kind: "listen"` hides the word and plays it, `kind: "type"` asks for it to
+// be typed. A missed word is asked once more at the end of the round; the
+// score counts first tries.
+import { useState, useEffect, useRef } from "react";
+import { COLORS } from "../config/theme";
+import { keyOf, applyAnswer, toggleSkip } from "../engine/progress";
+import { checkTyped } from "../engine/quiz";
+import { speak } from "../speak";
+import { Button, Empty, ExampleLine, Feedback, Icon, Option, RoundBar, SpeakBtn, Stars, Summary, genderStripe, optionState, useKeys } from "./ui";
+import { isPluralOnly } from "../engine/nounForms";
 
-export function QuizRunner({ queue, progress, setProgress, accent, controls, emptyText, onRestart, onPracticeWeak, recordAnswer }) {
+export function QuizRunner({ queue: initial, progress, write, controls, empty, onRestart, onPractise, recordAnswer }) {
+  const [queue, setQueue] = useState(initial);
   const [idx, setIdx] = useState(0);
   const [chosen, setChosen] = useState(null);
+  const [verdict, setVerdict] = useState(null); // { ok, hint }
+  const [typed, setTyped] = useState("");
   const [streak, setStreak] = useState(0);
-  const [results, setResults] = useState([]); // { item, cat, ok }
+  const [results, setResults] = useState([]);
   const [done, setDone] = useState(false);
+  const inputRef = useRef(null);
 
-  const progressRef = useRef(progress);
-  progressRef.current = progress;
-
-  // Reset whenever a fresh queue arrives.
   useEffect(() => {
-    setIdx(0); setChosen(null); setStreak(0); setResults([]); setDone(false);
-  }, [queue]);
+    setQueue(initial); setIdx(0); setChosen(null); setVerdict(null); setTyped(""); setStreak(0); setResults([]); setDone(false);
+  }, [initial]);
 
   const entry = queue[idx];
   const q = entry?.question;
-  const item = entry?.item;
-  const cat = entry?.cat;
 
-  const answer = useCallback((opt) => {
+  useEffect(() => { if (q?.kind === "type" && chosen === null) inputRef.current?.focus(); }, [q, chosen]);
+
+  const answer = (given) => {
     if (chosen !== null || !entry) return;
-    const ok = opt === q.answer;
-    setChosen(opt);
-    setStreak((s) => (ok ? s + 1 : 0));
-    setResults((r) => [...r, { item, cat, ok }]);
-    const k = keyOf(cat.id, item);
-    const np = { ...progressRef.current, [k]: applyAnswer(progressRef.current[k], ok) };
-    setProgress(np);
-    saveProgress(np);
-    recordAnswer?.(1);
-  }, [chosen, entry, q, item, cat, setProgress, recordAnswer]);
+    const v = q.kind === "type" ? checkTyped(given, q.answer, q.accept) : { ok: given === q.answer, hint: null };
+    setChosen(given); setVerdict(v);
+    setStreak((s) => (v.ok ? s + 1 : 0));
+    if (!entry.again) {
+      setResults((r) => [...r, { item: entry.item, cat: entry.cat, ok: v.ok }]);
+      if (!v.ok) setQueue((list) => [...list, { ...entry, again: true, question: entry.rebuild ? entry.rebuild() : q }]);
+    }
+    write(entry.cat.id, entry.item, (prev) => applyAnswer(prev, v.ok));
+    recordAnswer(1);
+  };
 
-  const advance = useCallback(() => {
+  const advance = () => {
     if (chosen === null) return;
     if (idx + 1 >= queue.length) { setDone(true); return; }
-    setIdx(idx + 1);
-    setChosen(null);
-  }, [chosen, idx, queue.length]);
+    setIdx(idx + 1); setChosen(null); setVerdict(null); setTyped("");
+  };
 
-  // keyboard: 1-N to answer, Enter/→/Space to advance or restart.
-  // Guarded against the category <select> in the controls above: with it
-  // focused, a digit used to answer the question behind it.
-  useEffect(() => {
-    const onKey = (e) => {
-      if (isTypingTarget(e.target) || e.metaKey || e.ctrlKey || e.altKey) return;
-      if (done) { if (e.key === "Enter") onRestart(); return; }
-      if (chosen === null && q) {
-        const n = parseInt(e.key, 10);
-        if (n >= 1 && n <= q.options.length) { answer(q.options[n - 1]); e.preventDefault(); }
-      } else if (chosen !== null) {
-        if (e.key === "Enter" || e.key === "ArrowRight" || e.key === " ") { advance(); e.preventDefault(); }
-      }
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [chosen, q, done, answer, advance, onRestart]);
+  useKeys((e) => {
+    if (done) { if (e.key === "Enter") { onRestart(); return true; } return false; }
+    if (!q) return false;
+    if (chosen !== null) {
+      if (["Enter", "ArrowRight", " "].includes(e.key)) { advance(); return true; }
+      return false;
+    }
+    const n = parseInt(e.key, 10);
+    if (q.options && n >= 1 && n <= q.options.length) { answer(q.options[n - 1]); return true; }
+    return false;
+  });
 
-  // ── Session summary ──
   if (done) {
-    const score = results.filter((r) => r.ok).length;
     const missed = results.filter((r) => !r.ok);
-    const pct = results.length ? Math.round((score / results.length) * 100) : 0;
     return (
-      <div className="dm-reveal" style={{ textAlign: "center", paddingTop: 8 }}>
-        <div style={{ fontSize: 13, color: MUTE, letterSpacing: 1, textTransform: "uppercase" }}>Session complete</div>
-        <div style={{ fontSize: 56, fontWeight: 800, color: accent, margin: "6px 0", letterSpacing: "-1px" }}>{score}/{results.length}</div>
-        <div style={{ fontSize: 14, color: MUTE, marginBottom: 22 }}>{pct}% correct{score === results.length ? " · perfect! 🎉" : ""}</div>
-        {missed.length > 0 && (
-          <div style={{ textAlign: "left", background: COLORS.surface, border: `1px solid ${COLORS.border}`, borderRadius: 12, padding: 14, marginBottom: 18 }}>
-            <div style={{ fontSize: 12, color: FAINT, marginBottom: 8, textTransform: "uppercase", letterSpacing: 0.5 }}>Review ({missed.length})</div>
-            {missed.map(({ item: m, cat: mc }, i) => (
-              <div key={i} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, padding: "5px 0", borderTop: i ? "1px solid #1f1f1f" : "none" }}>
-                <div><b style={{ color: COLORS.txtStrong }}>{m.w}</b> <span style={{ color: MUTE, fontSize: 13 }}>— {m.e}</span></div>
-                <SpeakBtn text={mc.german(m)} color={mc.color} size={26} />
-              </div>
-            ))}
-          </div>
-        )}
-        <div style={{ display: "flex", gap: 8 }}>
-          {missed.length > 0 && onPracticeWeak && (
-            <button onClick={onPracticeWeak}
-              style={{ flex: 1, background: "#1a1a1a", border: `1px solid ${accent}55`, borderRadius: 12, padding: "13px", color: accent, fontSize: 14, fontWeight: 700, cursor: "pointer" }}>
-              Practice weak words
-            </button>
-          )}
-          <button onClick={onRestart}
-            style={{ flex: 1, background: accent, border: "none", borderRadius: 12, padding: "13px", color: "#fff", fontSize: 14, fontWeight: 700, cursor: "pointer" }}>
-            New session →
-          </button>
+      <div>{controls}
+        <div style={{ marginTop: 14 }}>
+          <Summary score={results.length - missed.length} total={results.length}
+            missed={missed.map(({ item, cat }) => ({ key: item.w, main: item.w, sub: item.e, speak: cat.german(item) }))}>
+            <Button kind="primary" block onClick={onRestart}>Next round</Button>
+            {missed.length > 0 && (
+              <Button block onClick={() => onPractise(missed.map((m) => m.item))}>
+                Practise the {missed.length === 1 ? "missed word" : `${missed.length} missed words`}
+              </Button>
+            )}
+          </Summary>
         </div>
       </div>
     );
   }
 
-  // The controls stay on screen: without them an empty mode (every word
-  // mastered, or none that has the form it asks about) was a dead end with
-  // no way to switch to another.
-  if (!entry || !q) {
-    return (
-      <div>
-        {controls}
-        <div style={{ color: FAINT, textAlign: "center", padding: 40 }}>{emptyText || "No words match these filters."}</div>
-      </div>
-    );
-  }
+  if (!entry) return <div>{controls}<div style={{ marginTop: 14 }}>{empty || <Empty title="No words match">Choose another topic or level.</Empty>}</div></div>;
 
-  const oneCol = q.options.some((o) => String(o).length > 22) || q.options.length <= 2;
-  const k = keyOf(cat.id, item);
-  const isSkipped = !!progressRef.current[k]?.skip;
+  const { item, cat } = entry;
+  const p = progress[keyOf(cat.id, item)];
+  const answered = chosen !== null;
+  const oneCol = q.options && (q.options.some((o) => String(o).length > 18) || q.options.length !== 4);
+  const stripe = cat.id === "nouns" && (answered || !q.hideAudio) && q.kind !== "listen" ? genderStripe(item, isPluralOnly(item)) : undefined;
 
   return (
     <div>
       {controls}
+      <RoundBar done={idx} total={queue.length} streak={streak} />
 
-      {/* progress + streak */}
-      <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
-        <div style={{ flex: 1, height: 5, background: "#1f1f1f", borderRadius: 999 }}>
-          {/* Fills as the *answered* count, not the index, so the last
-              question shows a full bar rather than stopping one step short. */}
-          <div style={{ width: `${((idx + (chosen !== null ? 1 : 0)) / queue.length) * 100}%`, height: 5, background: accent, borderRadius: 999, transition: "width .3s" }} />
+      <div className="card" style={{ "--stripe": stripe }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 12, minHeight: 40 }}>
+          <span className="note">{q.sub}</span>
+          {(answered || (!q.hideAudio && q.kind !== "listen")) && <SpeakBtn text={cat.german(item)} />}
         </div>
-        <span style={{ fontSize: 12, color: FAINT, fontVariantNumeric: "tabular-nums" }}>{idx + 1}/{queue.length}</span>
-        {streak > 1 && <span style={{ fontSize: 13, color: COLORS.streak, fontWeight: 700 }}>🔥 {streak}</span>}
-      </div>
-
-      {/* Question card */}
-      <div style={{ background: "#131313", border: `1px solid ${cat.color}33`, borderRadius: 16, padding: "22px 22px 24px", marginBottom: 14 }}>
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 12 }}>
-          <div style={{ fontSize: 12, color: FAINT, textTransform: "uppercase", letterSpacing: 0.5 }}>
-            {q.sub}{controls == null && <span style={{ color: cat.color, marginLeft: 8 }}>· {cat.label}</span>}
-          </div>
-          <SpeakBtn text={cat.german(item)} color={cat.color} />
-        </div>
-        <div lang={q.promptLang || "de"} style={{ fontSize: 30, fontWeight: 800, color: COLORS.txtStrong, letterSpacing: "-0.5px", marginTop: 8, lineHeight: 1.15, overflowWrap: "anywhere" }}>{q.prompt}</div>
-        {chosen !== null && (
-          <div className="dm-reveal" role="status" aria-live="polite" style={{ marginTop: 16, borderTop: "1px solid #222", paddingTop: 12 }}>
-            <div style={{ fontSize: 13, color: MUTE }}>
-              Answer: <span style={{ color: COLORS.successText, fontWeight: 700 }}>{q.answer}</span>
-            </div>
-            {item.ex && !Array.isArray(item.ex) && <ExampleLine text={item.ex} style={{ marginTop: 8 }} />}
-            {cat.detail(item)}
-          </div>
+        {q.kind === "listen" && !answered ? (
+          <Button block onClick={() => speak(cat.german(item))} style={{ marginTop: 8, minHeight: 72 }}><Icon name="sound" size={26} />Play the word</Button>
+        ) : (
+          <p lang={q.kind === "listen" ? "de" : q.promptLang || "de"} className={q.promptLang === "en" && q.kind !== "listen" ? "card-word" : "de card-word"}
+            style={{ marginTop: 6, ...(q.promptLang === "en" && q.kind !== "listen" ? { fontSize: 26, fontWeight: 700 } : {}) }}>
+            {q.kind === "listen" ? item.w : q.prompt}
+          </p>
         )}
       </div>
 
-      {/* Options */}
-      <div style={{ display: "grid", gridTemplateColumns: oneCol ? "1fr" : "1fr 1fr", gap: 8 }}>
-        {q.options.map((opt, i) => {
-          const isChosen = chosen === opt;
-          const isCorrect = opt === q.answer;
-          let bg = "#171717", border = COLORS.borderSoft, color = TXT, mark = null;
-          if (chosen !== null) {
-            if (isCorrect) { bg = "#0a2a16"; border = COLORS.success; color = "#5eead4"; mark = "✓"; }
-            else if (isChosen) { bg = "#2a0d0d"; border = COLORS.danger; color = COLORS.dangerText; mark = "✗"; }
-            else { color = "#6b7280"; }
-          }
-          return (
-            <button key={i} className="dm-opt" onClick={() => answer(opt)} disabled={chosen !== null}
-              style={{
-                background: bg, border: `1.5px solid ${border}`, borderRadius: 12, padding: "13px 14px", color, fontSize: 14.5, fontWeight: 600,
-                cursor: chosen ? "default" : "pointer", textAlign: "left", transition: "all .15s", lineHeight: 1.3, display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8,
-              }}>
-              <span style={{ minWidth: 0, overflowWrap: "anywhere" }}><span style={{ color: FAINT, fontWeight: 400, marginRight: 8, fontSize: 12 }}>{i + 1}</span>{opt}</span>
-              {mark && <span style={{ fontWeight: 800 }}>{mark}</span>}
-            </button>
-          );
-        })}
-      </div>
-
-      {chosen !== null && (
-        <>
-          <button onClick={advance}
-            style={{ marginTop: 14, width: "100%", background: accent, border: "none", borderRadius: 12, padding: "14px", color: "#fff", fontSize: 15, fontWeight: 700, cursor: "pointer" }}>
-            {idx + 1 >= queue.length ? "Finish session" : "Next →"}
-          </button>
-          <div style={{ textAlign: "center", marginTop: 8 }}>
-            <button
-              onClick={() => {
-                const np = { ...progressRef.current, [k]: toggleSkip(progressRef.current[k]) };
-                setProgress(np); saveProgress(np);
-              }}
-              style={{ background: "transparent", border: "none", color: isSkipped ? COLORS.success : FAINT, fontSize: 12, cursor: "pointer", padding: "4px 8px" }}
-            >
-              {isSkipped ? "✓ Marked as mastered — click to undo" : "✓ Mark as mastered"}
-            </button>
+      {q.kind === "type" ? (!answered && (
+        <form onSubmit={(e) => { e.preventDefault(); if (typed.trim()) answer(typed); }} style={{ marginTop: 12, display: "grid", gap: 8 }}>
+          <input ref={inputRef} className="field" value={typed} onChange={(e) => setTyped(e.target.value)} lang="de"
+            autoCapitalize="off" autoCorrect="off" autoComplete="off" spellCheck={false} aria-label="Your answer" style={{ minHeight: 50, fontSize: 18 }} />
+          <div className="row" style={{ flexWrap: "nowrap" }}>
+            {["ä", "ö", "ü", "ß"].map((c) => (
+              <Button key={c} small aria-label={`Insert ${c}`} style={{ minWidth: 44, minHeight: 44, fontSize: 17 }}
+                onClick={() => { setTyped((t) => t + c); inputRef.current?.focus(); }}>{c}</Button>
+            ))}
+            <Button type="submit" kind="primary" disabled={!typed.trim()} style={{ flex: 1 }}>Check</Button>
           </div>
-        </>
+          <Button kind="text" onClick={() => answer("")}>I don’t know</Button>
+        </form>
+      )) : (
+        <div style={{ display: "grid", gridTemplateColumns: oneCol ? "1fr" : "1fr 1fr", gap: 8, marginTop: 12 }}>
+          {q.options.map((opt, i) => (
+            <Option key={opt} index={i} state={optionState(chosen, opt, q.answer)} onClick={() => answer(opt)}>{opt}</Option>
+          ))}
+        </div>
       )}
-      <div className="dm-kbd-tip" style={{ textAlign: "center", marginTop: 10, fontSize: 11, color: "#4a4f59" }}>
-        Tip: keys 1–{q.options.length} to answer · Enter to continue
-      </div>
+
+      {answered && (
+        <Feedback stripe={stripe}>
+            <div style={{ fontWeight: 700, color: verdict.ok ? COLORS.successText : COLORS.dangerText }}>
+              {verdict.ok ? "Right" : verdict.hint || "Not quite"}
+            </div>
+            {(!verdict.ok || q.kind === "type") && (
+              <div style={{ marginTop: 4, fontSize: 20 }} className="de" lang="de">{q.answer}</div>
+            )}
+            {typeof item.ex === "string" && <ExampleLine text={item.ex} style={{ marginTop: 10 }} />}
+            {cat.detail(item)}
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, marginTop: 14 }}>
+              <Stars p={p} />
+              <Button kind="text" onClick={() => write(cat.id, item, toggleSkip)} aria-pressed={!!p?.skip}>
+                {p?.skip ? "Mastered. Practise it again" : "Mark as mastered"}
+              </Button>
+            </div>
+        </Feedback>
+      )}
+      {answered && <div className="grade"><Button kind="primary" onClick={advance}>{idx + 1 >= queue.length ? "Finish round" : "Continue"}</Button></div>}
+      {q.options && <div className="dm-kbd-tip">1 to {q.options.length} answers, Enter continues</div>}
     </div>
   );
 }

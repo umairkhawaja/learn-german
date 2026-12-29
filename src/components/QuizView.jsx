@@ -1,123 +1,79 @@
-// ── Quiz view: single-category session with mode/filter controls
+// ── Quiz view: one word type at a time, in any of its modes ───
 import { useState, useMemo, useCallback, useRef, useEffect } from "react";
-import { COLORS, TXT, MUTE, FAINT } from "../config/theme";
 import { lvlOf } from "../config/levels";
-import { subcatsOf } from "../config/categories";
+import { CATEGORIES, subcatsOf } from "../config/categories";
 import { keyOf, isMastered } from "../engine/progress";
-import { pickSession, pickChunk } from "../engine/quiz";
+import { pickSession, splitPool, isWeak, SESSION_LEN } from "../engine/quiz";
 import { QuizRunner } from "./QuizRunner";
+import { Empty, Segmented } from "./ui";
 
-export function QuizView({ cat, progress, setProgress, levelFilter, db, recordAnswer }) {
+export function QuizView({ cat, activeCat, setActiveCat, progress, write, levelFilter, db, recordAnswer }) {
   const [mode, setMode] = useState(cat.modes[0].id);
-  const [catFilter, setCatFilter] = useState("All");
+  const [topic, setTopic] = useState("All");
   const [focusWeak, setFocusWeak] = useState(false);
   const [queue, setQueue] = useState([]);
   const progressRef = useRef(progress);
   progressRef.current = progress;
-
-  // QuizView is keyed by category, so `mode` always belongs to `cat` — but
-  // fall back rather than crash if that ever stops holding.
   const modeDef = cat.modes.find((m) => m.id === mode) || cat.modes[0];
 
   const levelPool = useMemo(
     () => db[cat.key].filter((x) => levelFilter === "All" || lvlOf(x) === levelFilter),
     [cat, levelFilter, db]
   );
+  const usable = useMemo(
+    () => levelPool.filter((x) => (!modeDef.eligible || modeDef.eligible(x)) && (topic === "All" || cat.catOf(x) === topic)),
+    [levelPool, modeDef, topic, cat]
+  );
+  const poolOf = useCallback((p) => usable.filter((x) => !isMastered(p[keyOf(cat.id, x)])), [usable, cat.id]);
+  const pool = useMemo(() => poolOf(progress), [poolOf, progress]);
+  const { due, fresh, resting } = useMemo(() => splitPool(pool, progress, cat.id), [pool, progress, cat.id]);
+  const weakCount = useMemo(() => pool.filter((x) => isWeak(progress[keyOf(cat.id, x)])).length, [pool, progress, cat.id]);
 
-  const pool = useMemo(() => {
-    return db[cat.key].filter((x) => {
-      if (levelFilter !== "All" && lvlOf(x) !== levelFilter) return false;
-      if (catFilter !== "All" && cat.catOf(x) !== catFilter) return false;
-      if (isMastered(progress[keyOf(cat.id, x)])) return false;
-      if (modeDef.eligible && !modeDef.eligible(x)) return false;
-      return true;
-    });
-  }, [cat, catFilter, levelFilter, db, progress, modeDef]);
+  // Wrong answers come from every word of the level the mode can use, mastered
+  // or not; from the topic while it has enough words.
+  const optionPool = useMemo(() => (usable.length >= 8 ? usable
+    : levelPool.filter((x) => !modeDef.eligible || modeDef.eligible(x))), [usable, levelPool, modeDef]);
 
-  // The chunk currently being mastered — new words beyond it stay locked
-  // until every word already introduced (attempted) reaches mastery, or
-  // is marked mastered by hand.
-  const chunk = useMemo(() => pickChunk(pool, progress, cat.id), [pool, progress, cat.id]);
-  const isBacklogChunk = chunk.length > 0 && chunk.some((it) => progress[keyOf(cat.id, it)]?.total > 0);
-  const locked = Math.max(0, pool.length - chunk.length);
+  const ask = useCallback((items) => setQueue(items.map((item) => {
+    const rebuild = () => modeDef.build(item, optionPool);
+    return { item, cat, question: rebuild(), rebuild };
+  })), [cat, modeDef, optionPool]);
+  const start = useCallback(
+    (weak = focusWeak) => ask(pickSession(poolOf(progressRef.current), progressRef.current, cat.id, weak)),
+    [ask, poolOf, cat.id, focusWeak]
+  );
 
-  // Wrong answers come from every word of the level that the mode can use,
-  // mastered or not. Drawing them from the practice pool alone left a small
-  // topic, or the last few unmastered words, with two options or one.
-  // A topic filter still keeps them on-topic while it has enough words.
-  const optionPool = useMemo(() => {
-    const usable = levelPool.filter((x) => !modeDef.eligible || modeDef.eligible(x));
-    const topic = catFilter === "All" ? usable : usable.filter((x) => cat.catOf(x) === catFilter);
-    return topic.length >= 8 ? topic : usable;
-  }, [levelPool, modeDef, catFilter, cat]);
-
-  const buildQueue = useCallback((weak) => {
-    const items = pickSession(pool, progressRef.current, cat.id, weak);
-    setQueue(items.map((it) => ({ item: it, cat, question: modeDef.build(it, optionPool) })));
-  }, [pool, optionPool, cat, modeDef]);
-
-  const startSession = useCallback(() => { setFocusWeak(false); buildQueue(false); }, [buildQueue]);
-  const practiceWeak = useCallback(() => { setFocusWeak(true); buildQueue(true); }, [buildQueue]);
-
-  // A topic selected at one level often does not exist at another, which left
-  // the filter pointing at an empty pool and the session blank with no
-  // explanation. Fall back to "All" when the current pick goes away.
-  useEffect(() => {
-    if (catFilter !== "All" && !subcatsOf(cat, levelPool).includes(catFilter)) setCatFilter("All");
-  }, [cat, levelPool, catFilter]);
-
-  useEffect(() => { buildQueue(focusWeak); /* eslint-disable-next-line */ }, [mode, catFilter, cat, levelFilter]);
+  // A topic often does not exist at another level.
+  const topics = useMemo(() => subcatsOf(cat, levelPool), [cat, levelPool]);
+  useEffect(() => { if (topic !== "All" && !topics.includes(topic)) setTopic("All"); }, [topics, topic]);
+  useEffect(() => { start(); /* eslint-disable-next-line */ }, [modeDef, topic, cat, levelFilter, focusWeak]);
 
   const controls = (
     <div>
-    {chunk.length > 0 && (
-      <div style={{ fontSize: 12, color: MUTE, marginBottom: 10, display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
-        <span>📦 {isBacklogChunk ? "Mastering" : "New chunk"}: <b style={{ color: cat.color }}>{chunk.length}</b> word{chunk.length === 1 ? "" : "s"}</span>
-        {locked > 0 && <span style={{ color: FAINT }}>· {locked.toLocaleString()} more word{locked === 1 ? "" : "s"} locked until these are mastered</span>}
+      <div style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr) minmax(0, 1fr)", gap: 8, marginBottom: 8 }}>
+        <select className="field" aria-label="Word type" value={activeCat} onChange={(e) => setActiveCat(Number(e.target.value))}>
+          {CATEGORIES.map((c, i) => <option key={c.id} value={i}>{c.label}</option>)}
+        </select>
+        <select className="field" aria-label="Topic" value={topic} onChange={(e) => setTopic(e.target.value)}>
+          <option value="All">All topics</option>
+          {topics.map((c) => <option key={c} value={c}>{c}</option>)}
+        </select>
       </div>
-    )}
-    <div style={{ display: "flex", gap: 8, marginBottom: 12, flexWrap: "wrap", alignItems: "center" }}>
-      <div style={{ display: "flex", gap: 3, background: COLORS.surfaceAlt, borderRadius: 9, padding: 3, flexWrap: "wrap" }}>
-        {cat.modes.map((m) => (
-          <button key={m.id} onClick={() => setMode(m.id)}
-            style={{
-              padding: "5px 11px", borderRadius: 6, border: "none", cursor: "pointer", fontSize: 12,
-              background: mode === m.id ? cat.color : "transparent", color: mode === m.id ? "#fff" : MUTE, fontWeight: mode === m.id ? 700 : 400,
-            }}>
-            {m.label}
-          </button>
-        ))}
+      <Segmented soft scroll label="Question type" value={modeDef.id} onChange={setMode} options={cat.modes.map((m) => ({ value: m.id, label: m.label }))} />
+      <div className="row" style={{ marginTop: 10, justifyContent: "space-between", flexWrap: "nowrap" }}>
+        <span className="note">{due.length} due, {fresh.length.toLocaleString()} new{resting.length > 0 && `, ${resting.length} resting`}</span>
+        {(weakCount > 0 || focusWeak) && (
+          <button type="button" className="chip" aria-pressed={focusWeak} onClick={() => setFocusWeak(!focusWeak)}>Weak words ({weakCount})</button>
+        )}
       </div>
-      <select value={catFilter} onChange={(e) => setCatFilter(e.target.value)}
-        style={{ minWidth: 0, maxWidth: "100%", background: COLORS.surfaceAlt, border: `1px solid ${COLORS.borderSoft}`, borderRadius: 9, padding: "6px 10px", color: TXT, fontSize: 12 }}>
-        <option value="All">All categories</option>
-        {/* Built from the level-filtered pool: the dropdown used to offer
-            topics that have no words at the selected level, which then
-            produced an empty session. */}
-        {subcatsOf(cat, levelPool).map((c) => <option key={c} value={c}>{c}</option>)}
-      </select>
-      <button onClick={() => { const v = !focusWeak; setFocusWeak(v); buildQueue(v); }} title="Prioritise words you struggle with"
-        style={{ padding: "6px 10px", borderRadius: 9, border: `1px solid ${focusWeak ? cat.color : COLORS.borderSoft}`, background: focusWeak ? cat.color + "22" : COLORS.surfaceAlt, color: focusWeak ? cat.color : MUTE, fontSize: 12, cursor: "pointer", fontWeight: 600 }}>
-        ◎ Weak
-      </button>
-    </div>
     </div>
   );
 
   return (
-    <QuizRunner
-      key={cat.id}
-      queue={queue}
-      progress={progress}
-      setProgress={setProgress}
-      accent={cat.color}
-      controls={controls}
-      emptyText={levelPool.some((x) => (!modeDef.eligible || modeDef.eligible(x)) && (catFilter === "All" || cat.catOf(x) === catFilter))
-        ? "Every word here is mastered 🎉 — try another mode, topic or level."
-        : "No words match these filters."}
-      onRestart={startSession}
-      onPracticeWeak={practiceWeak}
-      recordAnswer={recordAnswer}
-    />
+    <QuizRunner queue={queue} progress={progress} write={write} recordAnswer={recordAnswer} controls={controls}
+      onRestart={() => start()} onPractise={(items) => ask(items.slice(0, SESSION_LEN))}
+      empty={usable.length > 0
+        ? <Empty title="Everything here is mastered">Try another question type, topic or level.</Empty>
+        : <Empty title="No words for this choice">Choose another topic or level.</Empty>} />
   );
 }

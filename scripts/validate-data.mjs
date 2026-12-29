@@ -134,6 +134,27 @@ for (const f of FILES) {
   }
 }
 
+// ── 8. The December 2026 review stays done ────────────────────────────────
+// Every word was checked against the publisher's lists for Die neue Linie 1
+// A1, A2 and B1 and the Goethe lists. scripts/data/removed-words.json names
+// what was taken out and why; nothing on it may come back unnoticed.
+const removed = JSON.parse(readFileSync(join(__dirname, "data/removed-words.json"), "utf8"));
+for (const [why, keys] of Object.entries(removed)) {
+  for (const key of keys) {
+    const i = key.indexOf(":");
+    if (db[key.slice(0, i)].some((x) => x.w === key.slice(i + 1)))
+      err(`"${key}" was removed (${why}); take it off scripts/data/removed-words.json if it should return`);
+  }
+}
+for (const f of FILES) {
+  for (const x of db[f]) {
+    for (const ex of [x.ex ?? []].flat())
+      if (!ex.includes(" — ")) err(`${f}: "${x.w}" example has no English translation`);
+    if (x.dnl && !["A1", "A2", "B1"].includes(x.dnl)) err(`${f}: "${x.w}" has course level "${x.dnl}"`);
+    if (x.f && !/^die /.test(x.f)) err(`${f}: "${x.w}" feminine form is "${x.f}"`);
+  }
+}
+
 // ── Report ────────────────────────────────────────────────────────────────
 const counts = FILES.map((f) => `${f} ${db[f].length}`).join(" · ");
 console.log(`entries: ${counts}\n`);

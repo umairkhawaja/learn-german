@@ -1,6 +1,7 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import App from "./App.jsx";
+import "./styles.css";
 import { registerSW } from "virtual:pwa-register";
 
 // Ask the browser to keep our IndexedDB data from being evicted (honoured where supported).

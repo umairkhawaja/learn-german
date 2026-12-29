@@ -73,7 +73,7 @@ const lastPart = (sg) => {
 const ADJECTIVAL = new Set([
   "Angestellte", "Bekannte", "Verwandte", "Erwachsene", "Jugendliche", "Deutsche", "Ehrenamtliche",
   "Selbstständige", "Arbeitslose", "Kranke", "Reisende", "Verlobte", "Vorsitzende", "Alleinerziehende",
-  "Richtige", "Gute", "Neue", "Beste", "Einzige", "Beamte", "Fremde", "Fortgeschrittene", "Ermäßigte",
+  "Richtige", "Gute", "Neue", "Beste", "Einzige", "Beamte", "Fremde", "Fortgeschrittene", "Ermäßigte", "Auszubildende",
 ]);
 
 // English and other loans whose genitive no German rule predicts.

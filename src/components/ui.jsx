@@ -1,172 +1,246 @@
-// ── Shared UI primitives (built on the theme tokens) ──────────
+// ── Shared UI ─────────────────────────────────────────────────
+// Every view is built from these, so a button, a progress bar or a finished
+// round looks and behaves the same wherever it appears. Looks live in
+// styles.css; colours in config/theme.js.
+import { useEffect, useRef } from "react";
 import { COLORS, MUTE, FAINT } from "../config/theme";
 import { speak } from "../speak";
 
-// Minimum comfortable touch target. The icon buttons were 28px, below the
-// 44px both Apple and Material ask for — on a phone the speaker and the
-// mastered tick sit side by side and were easy to hit the wrong one of.
-export const TAP = 34;
-
-// The practice views bind bare number and letter keys as answer shortcuts on
-// `window`. Without this guard, typing "1" into the Browse search box answers
-// the question behind it, and pressing space with a <select> focused grades
-// the current card.
-export function isTypingTarget(el) {
-  if (!el) return false;
-  const tag = el.tagName;
-  return tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || el.isContentEditable === true;
+// ── Icons: one stroke set instead of a mix of emoji ───────────
+const PATHS = {
+  practice: "M4 7h11v13H4zM8 7V4h12v13h-5",
+  words: "M10.5 17a6.5 6.5 0 1 0 0-13 6.5 6.5 0 0 0 0 13zM15.5 15.5 20 20",
+  grammar: "M4 5h16v14H4zM4 10h16M10 10v9",
+  notes: "M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h5",
+  stats: "M5 20v-7M12 20V4M19 20v-11",
+  sound: "M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11",
+  check: "M5 12.5 10 17.5 19.5 7",
+  cross: "M6 6l12 12M18 6 6 18",
+  chevron: "M9 5l7 7-7 7",
+  menu: "M4 7h16M4 12h16M4 17h16",
+};
+export function Icon({ name, size = 20 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9"
+      strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ flex: "0 0 auto" }}>
+      <path d={PATHS[name]} />
+    </svg>
+  );
 }
 
-export function Card({ children, accent, style, ...rest }) {
+// The practice views bind bare number and letter keys on `window`. Without
+// this guard, typing "1" into a search box answers the question behind it.
+export function isTypingTarget(el) {
+  if (!el) return false;
+  return ["INPUT", "TEXTAREA", "SELECT"].includes(el.tagName) || el.isContentEditable === true;
+}
+
+// Window-level shortcuts for a practice view. `handler(e)` returns true when it
+// used the key. A held key fires once: auto-repeat used to run through cards.
+export function useKeys(handler, { inFields = false } = {}) {
+  const ref = useRef(handler);
+  ref.current = handler;
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.repeat || e.metaKey || e.ctrlKey || e.altKey) return;
+      if (!inFields && isTypingTarget(e.target)) return;
+      if (ref.current(e)) e.preventDefault();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [inFields]);
+}
+
+// ── Controls ──────────────────────────────────────────────────
+export function Button({ kind = "quiet", block, small, className = "", ...rest }) {
+  return <button type="button" className={`btn btn-${kind}${block ? " btn-block" : ""}${small ? " btn-small" : ""} ${className}`} {...rest} />;
+}
+
+export function Segmented({ label, options, value, onChange, soft, scroll, style }) {
   return (
-    <div
-      style={{
-        background: COLORS.surface,
-        border: `1px solid ${accent || COLORS.border}`,
-        borderRadius: 12,
-        padding: 15,
-        ...style,
-      }}
-      {...rest}
-    >
+    <div role="group" aria-label={label} className={`seg${soft ? " seg-soft" : ""}${scroll ? " seg-scroll" : ""}`} style={style}>
+      {options.map((o) => (
+        <button key={o.value} type="button" aria-pressed={value === o.value} title={o.title} onClick={() => onChange(o.value)}>
+          {o.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+export const Panel = ({ children, className = "", ...rest }) => <div className={`panel ${className}`} {...rest}>{children}</div>;
+
+export function Bar({ value, seen, label }) {
+  const pct = (v) => `${Math.max(0, Math.min(100, v || 0))}%`;
+  return (
+    <div className="bar" role="progressbar" aria-label={label} aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(value || 0)}>
+      {seen != null && <i className="soft" style={{ width: pct(seen) }} />}
+      <i style={{ width: pct(value) }} />
+    </div>
+  );
+}
+
+// ── Practice round ────────────────────────────────────────────
+export function RoundBar({ done, total, streak = 0 }) {
+  return (
+    <div style={{ display: "flex", alignItems: "center", gap: 12, margin: "14px 0 12px" }}>
+      <Bar value={total ? (done / total) * 100 : 0} label="Round progress" />
+      <span className="note" style={{ fontVariantNumeric: "tabular-nums" }}>{Math.min(done + 1, total)} of {total}</span>
+      {streak > 2 && <span className="note" style={{ color: COLORS.accent, fontWeight: 700 }}>{streak} in a row</span>}
+    </div>
+  );
+}
+
+// One multiple-choice answer. `state`: null | "good" | "bad" | "off".
+export function Option({ index, state, lang, children, onClick }) {
+  return (
+    <button type="button" className={`opt ${state === "good" || state === "bad" ? state : ""}`} disabled={state != null} onClick={onClick}>
+      <span style={{ minWidth: 0 }}><kbd>{index + 1}</kbd><span lang={lang}>{children}</span></span>
+      {state === "good" && <Icon name="check" />}
+      {state === "bad" && <Icon name="cross" />}
+    </button>
+  );
+}
+export const optionState = (chosen, opt, answer) =>
+  chosen === null ? null : opt === answer ? "good" : opt === chosen ? "bad" : "off";
+
+// What appears once a question is answered. Scrolls just far enough that the
+// verdict and the explanation clear the Continue button on a small phone,
+// while the question and your choice stay in sight.
+export function Feedback({ stripe, children }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    const r = ref.current?.getBoundingClientRect();
+    const hidden = r ? Math.min(r.bottom, r.top + 170) - (window.innerHeight - 140) : 0;
+    if (hidden > 0) window.scrollBy(0, hidden);
+    return () => window.scrollTo(0, 0);
+  }, []);
+  return (
+    <div ref={ref} className="dm-reveal card" role="status" aria-live="polite"
+      style={{ "--stripe": stripe, marginTop: 12, paddingTop: 18, paddingBottom: 18 }}>
       {children}
     </div>
   );
 }
 
-// Pill row used for quiz modes, view tabs, etc.
-export function SegmentedControl({ options, value, onChange, accent = "#2a2a2a", compact }) {
+// The end of every round: score, what went wrong, what to do next.
+// `missed`: [{ key, main, sub, speak }].
+export function Summary({ score, total, missed = [], children, note }) {
   return (
-    <div style={{ display: "flex", gap: 3, background: COLORS.surfaceAlt, borderRadius: 9, padding: 3, flexWrap: "wrap" }}>
-      {options.map((o) => {
-        const active = value === o.value;
-        return (
-          <button key={o.value} onClick={() => onChange(o.value)}
-            style={{
-              padding: compact ? "5px 10px" : "6px 11px", borderRadius: 6, border: "none", cursor: "pointer",
-              fontSize: 12, background: active ? accent : "transparent",
-              color: active ? "#fff" : MUTE, fontWeight: active ? 700 : 400,
-            }}>
-            {o.label}
-          </button>
-        );
-      })}
-    </div>
-  );
-}
-
-export function ProgressBar({ value, color, track = "#1f1f1f", height = 5, overlay }) {
-  return (
-    <div style={{ position: "relative", flex: 1, height, background: track, borderRadius: 999, overflow: "hidden" }}>
-      {overlay != null && (
-        <div style={{ position: "absolute", inset: 0, width: `${overlay}%`, background: color + "55", borderRadius: 999, transition: "width .5s" }} />
+    <div className="dm-reveal">
+      <Panel style={{ textAlign: "center", padding: "26px 18px" }}>
+        <div className="de" style={{ fontSize: 46, lineHeight: 1, color: COLORS.txtStrong }}>{score} of {total}</div>
+        <div className="note" style={{ marginTop: 8 }}>
+          {total === 0 ? "Round finished." : score === total ? "Everything right." : "right on the first try"}
+        </div>
+        {note && <div className="note">{note}</div>}
+      </Panel>
+      {missed.length > 0 && (
+        <Panel style={{ marginTop: 12 }}>
+          <h2 className="h" style={{ marginBottom: 6 }}>To look at again</h2>
+          {missed.map((m, i) => (
+            <div key={m.key ?? i} style={{ display: "flex", alignItems: "center", gap: 10, padding: "8px 0", borderTop: i ? `1px solid ${COLORS.border}` : "none" }}>
+              <div style={{ flex: 1, minWidth: 0 }}>
+                <div lang="de" className="de" style={{ fontSize: 17, color: COLORS.txtStrong }}>{m.main}</div>
+                <div className="note">{m.sub}</div>
+              </div>
+              {m.speak && <SpeakBtn text={m.speak} />}
+            </div>
+          ))}
+        </Panel>
       )}
-      <div style={{ position: "absolute", inset: 0, width: `${value}%`, height, background: color, borderRadius: 999, transition: "width .3s" }} />
+      <div style={{ display: "grid", gap: 8, marginTop: 12 }}>{children}</div>
     </div>
   );
 }
 
-export function StatTile({ label, value, color }) {
+export function Empty({ title, children, action }) {
   return (
-    <div style={{ flex: 1, background: COLORS.surface, border: `1px solid ${COLORS.border}`, borderRadius: 12, padding: "14px 12px", textAlign: "center" }}>
-      <div style={{ fontSize: 26, fontWeight: 800, color, fontVariantNumeric: "tabular-nums" }}>{value}</div>
-      <div style={{ fontSize: 11.5, color: MUTE, marginTop: 2 }}>{label}</div>
-    </div>
+    <Panel style={{ textAlign: "center", padding: "28px 20px" }}>
+      <h2 className="h" style={{ fontSize: 18 }}>{title}</h2>
+      {children && <p className="note" style={{ margin: "8px auto 0", maxWidth: 420 }}>{children}</p>}
+      {action && <div style={{ marginTop: 16 }}>{action}</div>}
+    </Panel>
   );
 }
 
-// ── Force-mastered toggle button ──────────────────────────
+export function Loading({ error, onRetry }) {
+  return error
+    ? <Empty title="This list didn’t load" action={<Button kind="primary" onClick={onRetry}>Try again</Button>}>Check your connection. After it has loaded once it works offline.</Empty>
+    : <div className="note" style={{ textAlign: "center", padding: 40 }}>Loading…</div>;
+}
+
+// ── Mastery ───────────────────────────────────────────────────
 export function MasterBtn({ isSkipped, onToggle }) {
-  const label = isSkipped ? "Mastered — unmark to practise again" : "Mark as mastered, skip in practice";
+  const label = isSkipped ? "Marked as mastered. Press to practise it again" : "Mark as mastered and stop practising it";
   return (
-    <button
-      title={label} aria-label={label} aria-pressed={isSkipped}
-      onClick={(e) => { e.stopPropagation(); onToggle(); }}
-      style={{
-        width: TAP, height: TAP, flex: "0 0 auto", borderRadius: 8,
-        border: `1px solid ${isSkipped ? COLORS.success : COLORS.borderSoft}`,
-        background: isSkipped ? "#0a2a16" : "#1a1a1a",
-        color: isSkipped ? COLORS.success : "#4a4f59",
-        cursor: "pointer", fontSize: 13, lineHeight: 1,
-        display: "inline-flex", alignItems: "center", justifyContent: "center",
-      }}
-    >✓</button>
+    <button type="button" className="icon-btn" title={label} aria-label={label} aria-pressed={isSkipped}
+      onClick={(e) => { e.stopPropagation(); onToggle(); }}>
+      <Icon name="check" size={18} />
+    </button>
+  );
+}
+export function Stars({ p }) {
+  const n = p?.mastery || 0;
+  const label = !p?.total ? "New word" : `${Math.min(n, 4)} of 4 stars`;
+  return (
+    <span role="img" aria-label={label} title={label} style={{ display: "inline-flex", gap: 3 }}>
+      {[0, 1, 2, 3].map((i) => (
+        <i key={i} style={{ width: 14, height: 5, borderRadius: 3, background: i < n ? COLORS.accent : COLORS.borderSoft }} />
+      ))}
+    </span>
   );
 }
 
-// ── Audio button ─────────────────────────────────────
-export function SpeakBtn({ text, color = COLORS.der, size = TAP }) {
-  const label = `Listen: ${text}`;
+// ── Audio ─────────────────────────────────────────────────────
+export function SpeakBtn({ text }) {
   return (
-    <button
-      title="Listen (Deutsch)" aria-label={label}
-      onClick={(e) => { e.stopPropagation(); speak(text); }}
-      style={{ width: size, height: size, flex: "0 0 auto", borderRadius: 8, border: `1px solid ${COLORS.borderSoft}`, background: "#1a1a1a", color, cursor: "pointer", fontSize: 14, lineHeight: 1, display: "inline-flex", alignItems: "center", justifyContent: "center" }}
-    >🔊</button>
+    <button type="button" className="icon-btn" title="Listen" aria-label={`Listen: ${text}`}
+      onClick={(e) => { e.stopPropagation(); speak(text); }}>
+      <Icon name="sound" />
+    </button>
   );
 }
 
-// ── Bilingual example ─────────────────────────────────
-// Examples are stored as "German sentence — English translation". " — "
-// (space em-dash space) is reserved as that separator, so splitting on the
-// FIRST occurrence keeps any em dash inside the translation intact.
+// ── Bilingual example ─────────────────────────────────────────
+// Stored as "German sentence — English translation"; " — " is reserved as the
+// separator, so split on the first one only.
 export function splitExample(text) {
   const idx = String(text).indexOf(" — ");
-  return idx >= 0
-    ? { de: text.slice(0, idx), en: text.slice(idx + 3) }
-    : { de: text, en: null };
+  return idx >= 0 ? { de: text.slice(0, idx), en: text.slice(idx + 3) } : { de: text, en: null };
 }
-
-// German uses low-then-high quotation marks — „so“, not „so". The straight
-// closing quote was a small but constant piece of wrong typography on every
-// example in the app.
 export function ExampleLine({ text, style }) {
   if (!text) return null;
   const { de, en } = splitExample(text);
   return (
-    <div style={{ fontSize: 13, fontStyle: "italic", ...style }}>
-      <span lang="de" style={{ color: "#9aa6b6" }}>„{de}“</span>
-      {en && <span style={{ color: FAINT }}> — {en}</span>}
+    <div style={{ fontSize: 15, lineHeight: 1.45, ...style }}>
+      <div lang="de" style={{ color: COLORS.txt }}>{de}</div>
+      {en && <div style={{ color: MUTE, fontSize: 13.5, marginTop: 2 }}>{en}</div>}
     </div>
   );
 }
 
-// ── Usage note ───────────────────────────────────────
-// An English note *about* the word — when to use it, what it collocates with,
-// the trap it sets. Deliberately not styled like ExampleLine: a note is not
-// German the learner should be reading back.
+// An English note about the word: when to use it, the trap it sets.
 export function UsageNote({ text, style }) {
   if (!text) return null;
   return (
-    <div style={{
-      marginTop: 8, fontSize: 12.5, color: "#9aa6b6", background: "#13161c",
-      border: "1px solid #1f2630", borderRadius: 8, padding: "7px 10px", lineHeight: 1.5,
-      ...style,
-    }}>
-      💡 {text}
+    <div style={{ marginTop: 10, fontSize: 13.5, color: MUTE, background: COLORS.surfaceAlt, borderRadius: 8, padding: "9px 12px", lineHeight: 1.5, ...style }}>
+      {text}
     </div>
   );
 }
 
-// ── Noun headword with a gender-coloured article ─────────────
-// The Spickzettel, the declension tables and the Kasus drill all colour
-// der / die / das blue / pink / green; the word lists showed the same
-// article in plain white. Plural-only nouns (die Eltern) take the plural
-// grey, since their "die" says nothing about gender.
+// ── Gender ────────────────────────────────────────────────────
 const ART_COLOR = { der: COLORS.derText, die: COLORS.dieText, das: COLORS.dasText };
+const STRIPE = { der: COLORS.der, die: COLORS.die, das: COLORS.das };
+export const genderStripe = (it, pluralOnly) => (pluralOnly ? COLORS.plural : STRIPE[it?.a]);
 export function Headword({ text, pluralOnly = false }) {
   const m = /^(der|die|das)\s+(.*)$/i.exec(String(text));
   if (!m) return text;
-  const color = pluralOnly ? COLORS.plural : ART_COLOR[m[1].toLowerCase()];
-  return <><span style={{ color }}>{m[1]}</span> {m[2]}</>;
+  return <><span style={{ color: pluralOnly ? COLORS.plural : ART_COLOR[m[1].toLowerCase()] }}>{m[1]}</span> {m[2]}</>;
 }
 
-// ── Word-class / grammar tag ─────────────────────────────
-export function Tag({ children, color = MUTE, bg = "#1f1f1f", title }) {
-  return (
-    <span title={title} style={{
-      background: bg, borderRadius: 6, padding: "2px 8px", fontSize: 11,
-      color, fontWeight: 700, letterSpacing: 0.2, whiteSpace: "nowrap",
-    }}>{children}</span>
-  );
+export function Tag({ children, color = MUTE, bg = COLORS.surfaceAlt, title }) {
+  return <span title={title} style={{ background: bg, borderRadius: 6, padding: "3px 8px", fontSize: 12, color, fontWeight: 600 }}>{children}</span>;
 }
+export const LevelTag = ({ children }) => <span style={{ fontSize: 12, fontWeight: 700, color: FAINT }}>{children}</span>;

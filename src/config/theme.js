@@ -1,61 +1,66 @@
 // ── Design tokens ─────────────────────────────────────────────
-// Single source of truth for colours and fonts. Components import
-// from here instead of repeating raw hex literals inline.
+// One rule: colour means grammar. Blue, pink and green are der, die and das,
+// and the case colours are the cases; nothing else in the interface may use
+// them. Everything you can press or that shows progress is gold, right is
+// teal, wrong is red, and the rest is slate.
 //
-// The Spickzettel (scripts/cheatsheet/template.html → public/cheatsheet.html)
-// is a static page in an iframe and cannot import this file, so its :root
-// block copies these values. Change a colour here → change it there too.
+// styles.css reads the same values as custom properties (App sets them from
+// here). The Spickzettel (scripts/cheatsheet/template.html) is a static page
+// in an iframe and cannot import this file, so its :root block copies them.
 
 export const COLORS = {
   // surfaces
-  bg: "#0a0a0a",
-  surface: "#141414",
-  surfaceAlt: "#161616",
-  surfaceDeep: "#0f0f0f",
-  border: "#242424",
-  borderSoft: "#2a2a2a",
+  bg: "#12151c",
+  surface: "#1a1f29",
+  surfaceAlt: "#212734",
+  surfaceDeep: "#0e1117",
+  border: "#2b3241",
+  borderSoft: "#353e50",
 
   // text
-  txt: "#e2e8f0",
-  txtStrong: "#f1f5f9",
-  mute: "#8b94a3",
-  faint: "#5b626f",
-  ghost: "#3f4651",
+  txt: "#dfe4ec",
+  txtStrong: "#f5f7fa",
+  mute: "#9ba5b7",
+  faint: "#7c879b",
+  ghost: "#7c879b",
 
-  // status
-  success: "#22c55e",
-  successText: "#4ade80",
-  danger: "#ef4444",
-  dangerText: "#fca5a5",
-  warn: "#fbbf24",
-  streak: "#f97316",
+  // actions and progress
+  accent: "#f5c451",
+  accentText: "#f5c451",
+  onAccent: "#1d1605",
 
-  // app accent: progress, active tab marker, section headings
-  accent: "#a855f7",
-  accentText: "#c084fc",
+  // feedback
+  success: "#2fb8a0",
+  successText: "#5fdcc5",
+  successBg: "#12332f",
+  danger: "#e5605f",
+  dangerText: "#ff9f9b",
+  dangerBg: "#3a1d22",
+  warn: "#f5c451",
+  streak: "#f5c451",
 
-  // noun genders (der / die / das / plural). The solid colour fills buttons
-  // and bars; the *Text shade is the one for coloured words on the dark
-  // background, where the solid colour is a touch too dark to read.
+  // noun genders (der / die / das / plural)
   der: "#3b82f6",
   die: "#ec4899",
   das: "#22c55e",
-  plural: "#a3a3a3",
-  derText: "#60a5fa",
-  dieText: "#f472b6",
-  dasText: "#4ade80",
+  plural: "#a3acbb",
+  derText: "#6eabff",
+  dieText: "#f783bd",
+  dasText: "#5bdc86",
 
-  // grammatical cases — text colour and tinted background
-  nom: "#a3a3a3", nomBg: "#a3a3a31a",
-  akk: "#e0a458", akkBg: "#33260f",
+  // grammatical cases: text colour and tinted background
+  nom: "#a3acbb", nomBg: "#a3acbb1f",
+  akk: "#f0926b", akkBg: "#3b2319",
   dat: "#6ecbd6", datBg: "#173238",
-  gen: "#b4a2ee", genBg: "#241e3a",
+  gen: "#b4a2ee", genBg: "#2a2445",
 };
 
-// Legacy short aliases kept so moved view code reads unchanged.
 export const TXT = COLORS.txt;
 export const MUTE = COLORS.mute;
 export const FAINT = COLORS.faint;
 
 export const FONT =
   "ui-sans-serif, -apple-system, 'Segoe UI', Roboto, system-ui, sans-serif";
+// German words. A semi-condensed face in the spirit of DIN road signs: long
+// compounds (Geschwindigkeitsbeschränkung) stay on one line on a phone.
+export const FONT_DE = `'Barlow Semi Condensed', ${FONT}`;

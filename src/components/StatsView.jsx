@@ -1,214 +1,120 @@
-// ── Stats view: per-level + per-category progress, backup, reset
+// ── Progress view: practice days, mastery, backup, reset ──────
 import { useState, useEffect } from "react";
-import { COLORS, MUTE, FAINT } from "../config/theme";
-import { LEVELS, lvlOf, levelsPresent } from "../config/levels";
+import { COLORS } from "../config/theme";
+import { lvlOf, levelsPresent } from "../config/levels";
 import { CATEGORIES } from "../config/categories";
-import { keyOf, clearProgress, isMastered } from "../engine/progress";
-import { StatTile, Tag } from "./ui";
+import { keyOf, isMastered, isStarted } from "../engine/progress";
+import { Bar, Button, Panel, Segmented } from "./ui";
 import { CHUNK_CAT_ID } from "./ChunksView";
 import { BackupPanel } from "./BackupPanel";
+import { loadJson } from "../data/db";
 import { answeredToday, streakOf, recentDays, GOAL_CHOICES } from "../engine/activity";
 
-// ── Activity ──────────────────────────────────────────────────
-// Mastery counts said how far through the dataset you are. They said nothing
-// about whether you are actually turning up, which is the part that decides
-// whether any of it sticks.
-function ActivityPanel({ activity, goal, setGoal, dueCount }) {
-  const done = answeredToday(activity);
+function tally(entries, progress) {
+  const t = { total: 0, seen: 0, mastered: 0, correct: 0, answered: 0 };
+  for (const [catId, it] of entries) {
+    const p = progress[keyOf(catId, it)];
+    t.total++;
+    if (isStarted(p)) { t.seen++; t.correct += p.correct; t.answered += p.total; }
+    if (isMastered(p)) t.mastered++;
+  }
+  return t;
+}
+const pct = (a, b) => (b ? (a / b) * 100 : 0);
+
+function PracticePanel({ activity, goal, setGoal, dueCount }) {
   const streak = streakOf(activity);
   const days = recentDays(activity, 14);
-  const best = Math.max(goal, ...days.map((d) => d.count), 1);
+  const best = Math.max(goal, ...days.map((d) => d.count));
   const total = days.reduce((a, d) => a + d.count, 0);
-
   return (
-    <div style={{ background: COLORS.surface, border: `1px solid ${COLORS.border}`, borderRadius: 12, padding: 15, marginBottom: 18 }}>
-      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: 10, flexWrap: "wrap" }}>
-        <span style={{ fontWeight: 700, color: COLORS.txtStrong, fontSize: 14 }}>🔥 Daily practice</span>
-        <span style={{ fontSize: 12.5, color: MUTE }}>
-          {streak > 0 ? `${streak}-day streak` : "No streak yet"} · {total} cards in 14 days
+    <Panel>
+      <h2 className="h">Daily practice</h2>
+      <p className="note" style={{ margin: "4px 0 0" }}>
+        {answeredToday(activity)} cards today, {total.toLocaleString()} in the last 14 days.
+        {streak > 1 ? ` ${streak} days in a row.` : ""}{dueCount > 0 ? ` ${dueCount.toLocaleString()} words are due for review.` : ""}
+      </p>
+      <div role="img" aria-label={`Cards per day over the last 14 days, ${total} in total`}
+        style={{ position: "relative", display: "flex", alignItems: "flex-end", gap: 4, height: 72, marginTop: 14 }}>
+        <span aria-hidden="true" style={{ position: "absolute", left: 0, right: 0, bottom: `${pct(goal, best)}%`, borderTop: `1px dashed ${COLORS.borderSoft}` }} />
+        {days.map(({ key, count }) => (
+          <div key={key} title={`${key}: ${count} cards`} style={{
+            flex: 1, height: `${Math.max(count ? 6 : 3, pct(count, best))}%`, borderRadius: 3,
+            background: !count ? COLORS.border : COLORS.accent, opacity: count && count < goal ? 0.5 : 1,
+          }} />
+        ))}
+      </div>
+      <div style={{ display: "flex", justifyContent: "space-between", marginTop: 4 }} className="note"><span>14 days ago</span><span>Today</span></div>
+      <div className="row" style={{ marginTop: 14, justifyContent: "space-between" }}>
+        <span className="note">Cards per day</span>
+        <Segmented soft label="Cards per day" value={goal} onChange={setGoal} options={GOAL_CHOICES.map((g) => ({ value: g, label: g }))} />
+      </div>
+      <p className="note" style={{ margin: "10px 0 0" }}>Days are counted on this device. Word progress syncs.</p>
+    </Panel>
+  );
+}
+
+function MasteryRow({ label, t }) {
+  return (
+    <div style={{ padding: "10px 0" }}>
+      <div style={{ display: "flex", justifyContent: "space-between", gap: 10, marginBottom: 6 }}>
+        <span style={{ fontWeight: 600, color: COLORS.txtStrong }}>{label}</span>
+        <span className="note" style={{ fontVariantNumeric: "tabular-nums" }}>
+          {t.mastered.toLocaleString()} of {t.total.toLocaleString()}{t.answered > 0 && `, ${Math.round(pct(t.correct, t.answered))}% right`}
         </span>
       </div>
-
-      {/* Two weeks of daily counts. A bar at or above the goal is green, so
-          the run of kept days is readable at a glance. */}
-      <div style={{ display: "flex", alignItems: "flex-end", gap: 3, height: 54, marginTop: 12 }}>
-        {days.map(({ key, count }) => {
-          const h = Math.max(count > 0 ? 4 : 2, Math.round((count / best) * 50));
-          const met = count >= goal;
-          return (
-            <div key={key} title={`${key}: ${count} card${count === 1 ? "" : "s"}`}
-              style={{
-                flex: 1, height: h, borderRadius: 3,
-                background: count === 0 ? "#1c1c1c" : met ? COLORS.success : COLORS.accent,
-                opacity: count === 0 ? 1 : 0.9,
-              }} />
-          );
-        })}
-      </div>
-      <div style={{ display: "flex", justifyContent: "space-between", fontSize: 10.5, color: COLORS.ghost, marginTop: 5 }}>
-        <span>14 days ago</span><span>today</span>
-      </div>
-
-      <div style={{ display: "flex", gap: 8, alignItems: "center", flexWrap: "wrap", marginTop: 14 }}>
-        <span style={{ fontSize: 12.5, color: MUTE }}>Daily goal:</span>
-        <div style={{ display: "flex", gap: 3, background: COLORS.surfaceAlt, borderRadius: 9, padding: 3 }}>
-          {GOAL_CHOICES.map((g) => (
-            <button key={g} onClick={() => setGoal(g)} aria-pressed={goal === g}
-              style={{
-                padding: "5px 11px", borderRadius: 6, border: "none", cursor: "pointer", fontSize: 12,
-                background: goal === g ? COLORS.accent : "transparent", color: goal === g ? "#fff" : MUTE, fontWeight: goal === g ? 700 : 400,
-              }}>{g}</button>
-          ))}
-        </div>
-        <span style={{ fontSize: 12.5, color: done >= goal ? COLORS.successText : MUTE }}>
-          {done >= goal ? `✓ ${done} done today` : `${done} done today`}
-        </span>
-        {dueCount > 0 && <Tag color="#7dd3fc" bg="#0d2430">↻ {dueCount} due for review</Tag>}
-      </div>
-
-      <div style={{ fontSize: 11, color: "#3f4651", marginTop: 10, lineHeight: 1.5 }}>
-        Counted on this device only — your word mastery syncs, the streak does not.
-      </div>
+      <Bar value={pct(t.mastered, t.total)} seen={pct(Math.max(t.seen, t.mastered), t.total)} label={`${label}: ${t.mastered} of ${t.total} mastered`} />
     </div>
   );
 }
 
-export function StatsView({ progress, setProgress, levelFilter, driveStatus, setDriveStatus, cloudStatus, setCloudStatus, db, activity, goal, setGoal, dueCount, preloadGis }) {
-  const [confirm, setConfirm] = useState(false);
-
-  // Chunks live outside the category registry (their own tab and card UI),
-  // so their mastery is rolled up here from public/data/chunks.json.
+export function StatsView({ db, progress, levelFilter, replaceProgress, activity, goal, setGoal, dueCount, cloud, driveSync, resetAll }) {
   const [chunks, setChunks] = useState([]);
-  useEffect(() => {
-    fetch(`${import.meta.env.BASE_URL}data/chunks.json`)
-      .then((r) => r.json()).then(setChunks).catch(() => setChunks([]));
-  }, []);
-  const chunkScope = chunks.filter((x) => levelFilter === "All" || x.lvl === levelFilter);
-  const chunkStats = chunkScope.reduce((a, x) => {
-    const p = progress[keyOf(CHUNK_CAT_ID, x)];
-    if (p && p.total > 0) { a.seen++; a.correct += p.correct; a.answered += p.total; }
-    if (isMastered(p)) a.mastered++;
-    return a;
-  }, { seen: 0, mastered: 0, correct: 0, answered: 0 });
+  const [confirm, setConfirm] = useState(false);
+  const [resetState, setResetState] = useState(null);
+  useEffect(() => { loadJson("chunks").then(setChunks).catch(() => { }); }, []);
 
-  let mastered = 0, seen = 0, totalWords = 0, totCorrect = 0, totAns = 0;
-  const perCat = CATEGORIES.map((cat) => {
-    const pool = db[cat.key].filter((x) => levelFilter === "All" || lvlOf(x) === levelFilter);
-    let cSeen = 0, cMast = 0, cCorrect = 0, cTot = 0;
-    pool.forEach((it) => {
-      const p = progress[keyOf(cat.id, it)];
-      if (p && p.total > 0) { cSeen++; seen++; cCorrect += p.correct; cTot += p.total; totCorrect += p.correct; totAns += p.total; }
-      if (isMastered(p)) { cMast++; mastered++; }
-    });
-    totalWords += pool.length;
-    return { cat, total: pool.length, seen: cSeen, mastered: cMast, correct: cCorrect, answered: cTot };
-  });
+  const inLevel = (x) => levelFilter === "All" || lvlOf(x) === levelFilter;
+  const entries = CATEGORIES.flatMap((c) => db[c.key].map((it) => [c.id, it]));
+  const levels = levelsPresent(entries.map((e) => e[1]));
+  const all = tally(entries.filter((e) => inLevel(e[1])), progress);
+  const chunkEntries = chunks.filter(inLevel).map((it) => [CHUNK_CAT_ID, it]);
 
-  // ── Per-level rollup (across all categories) ──
-  const allItems = CATEGORIES.flatMap((cat) => db[cat.key].map((it) => ({ it, cat })));
-  const presentLevels = levelsPresent(allItems.map((x) => x.it));
-  const perLevel = presentLevels.map((code) => {
-    let total = 0, lMast = 0, lSeen = 0;
-    allItems.forEach(({ it, cat }) => {
-      if (lvlOf(it) !== code) return;
-      total++;
-      const p = progress[keyOf(cat.id, it)];
-      if (p && p.total > 0) lSeen++;
-      if (isMastered(p)) lMast++;
-    });
-    return { code, total, mastered: lMast, seen: lSeen, meta: LEVELS.find((l) => l.code === code) };
-  });
+  const reset = async () => {
+    setResetState("busy");
+    try { await resetAll(); setConfirm(false); setResetState(null); }
+    catch { setResetState("The synced copy could not be cleared, so nothing was erased. Check your connection and try again."); }
+  };
 
   return (
-    <div>
-      <div style={{ display: "flex", gap: 10, marginBottom: 18 }}>
-        <StatTile label="Mastered" value={mastered.toLocaleString()} color={COLORS.success} />
-        <StatTile label="Seen" value={seen.toLocaleString()} color={COLORS.der} />
-        <StatTile label="Accuracy" value={totAns ? Math.round((totCorrect / totAns) * 100) + "%" : "—"} color={COLORS.accent} />
-      </div>
+    <div className="stack">
+      <PracticePanel activity={activity} goal={goal} setGoal={setGoal} dueCount={dueCount} />
+      <Panel>
+        <h2 className="h">Mastered {levelFilter === "All" ? "words" : `${levelFilter} words`}</h2>
+        <p className="note" style={{ margin: "4px 0 6px" }}>
+          {all.mastered.toLocaleString()} mastered and {Math.max(0, all.seen - all.mastered).toLocaleString()} in progress out of {all.total.toLocaleString()}.
+          A word is mastered after right answers on four separate days over about two weeks.
+        </p>
+        {levelFilter === "All" && levels.map((code) => <MasteryRow key={code} label={code} t={tally(entries.filter((e) => lvlOf(e[1]) === code), progress)} />)}
+      </Panel>
+      <Panel>
+        <h2 className="h">By word type</h2>
+        {CATEGORIES.map((c) => <MasteryRow key={c.id} label={c.label} t={tally(entries.filter((e) => e[0] === c.id && inLevel(e[1])), progress)} />)}
+        {chunkEntries.length > 0 && <MasteryRow label="Chunks" t={tally(chunkEntries, progress)} />}
+      </Panel>
 
-      <ActivityPanel activity={activity} goal={goal} setGoal={setGoal} dueCount={dueCount} />
+      <BackupPanel progress={progress} replaceProgress={replaceProgress} cloud={cloud} driveSync={driveSync} />
 
-      {/* Per-level progress (always whole-dataset, independent of filter) */}
-      {perLevel.length > 1 && (
-        <div style={{ marginBottom: 20 }}>
-          <div style={{ fontSize: 11, color: FAINT, textTransform: "uppercase", letterSpacing: 0.5, marginBottom: 10 }}>By level</div>
-          <div style={{ display: "grid", gap: 9 }}>
-            {perLevel.map(({ code, total, mastered, meta }) => {
-              const mpct = total ? Math.round((mastered / total) * 100) : 0;
-              const color = meta?.color || "#6b7280";
-              return (
-                <div key={code} style={{ display: "flex", alignItems: "center", gap: 12 }}>
-                  <div style={{ width: 30, fontSize: 13, fontWeight: 800, color }}>{code}</div>
-                  <div style={{ flex: 1, position: "relative", background: "#1f1f1f", borderRadius: 999, height: 7, overflow: "hidden" }}>
-                    <div style={{ position: "absolute", inset: 0, width: `${mpct}%`, background: color, borderRadius: 999, transition: "width .5s" }} />
-                  </div>
-                  {/* "0/2,121 mastered" does not fit 96px and wrapped onto two
-                      lines against a 7px bar; the word is dropped and the row
-                      is kept on one line. */}
-                  <div title={`${mastered} of ${total} mastered`}
-                    style={{ minWidth: 74, textAlign: "right", fontSize: 12, color: MUTE, fontVariantNumeric: "tabular-nums", whiteSpace: "nowrap" }}>
-                    {mastered.toLocaleString()}/{total.toLocaleString()}
-                  </div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      )}
-
-      <div style={{ fontSize: 12, color: FAINT, marginBottom: 8 }}>{mastered.toLocaleString()} of {totalWords.toLocaleString()} words mastered (★★★★+){levelFilter !== "All" ? ` · ${levelFilter}` : ""}</div>
-      <div style={{ display: "grid", gap: 11 }}>
-        {perCat.map(({ cat, total, seen, mastered, correct, answered }) => {
-          const pct = total ? Math.round((seen / total) * 100) : 0;
-          const mpct = total ? Math.round((mastered / total) * 100) : 0;
-          return (
-            <div key={cat.id} style={{ background: COLORS.surface, border: `1px solid ${COLORS.border}`, borderRadius: 12, padding: 15 }}>
-              <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 8 }}>
-                <span style={{ color: cat.color, fontWeight: 700 }}>{cat.label}</span>
-                <span style={{ color: MUTE, fontSize: 13 }}>{seen.toLocaleString()}/{total.toLocaleString()} seen · {mastered.toLocaleString()} mastered</span>
-              </div>
-              <div style={{ position: "relative", background: "#1f1f1f", borderRadius: 999, height: 7, marginBottom: 8, overflow: "hidden" }}>
-                <div style={{ position: "absolute", inset: 0, width: `${pct}%`, background: cat.color + "55", borderRadius: 999, transition: "width .5s" }} />
-                <div style={{ position: "absolute", inset: 0, width: `${mpct}%`, background: cat.color, borderRadius: 999, transition: "width .5s" }} />
-              </div>
-              <div style={{ fontSize: 12, color: FAINT }}>{answered > 0 ? `${correct}/${answered} correct (${Math.round((correct / answered) * 100)}%)` : "No quizzes yet"}</div>
+      <div style={{ textAlign: "center" }}>
+        {!confirm ? <Button kind="text" onClick={() => setConfirm(true)}>Reset all progress</Button> : (
+          <Panel>
+            <p style={{ margin: "0 0 12px" }}>Erase your progress on this device and in cloud sync? This cannot be undone, so export a backup first if you are unsure.</p>
+            {resetState && resetState !== "busy" && <p style={{ color: COLORS.dangerText }}>{resetState}</p>}
+            <div className="row" style={{ justifyContent: "center" }}>
+              <Button onClick={() => setConfirm(false)}>Keep my progress</Button>
+              <Button kind="danger" disabled={resetState === "busy"} onClick={reset}>Erase progress</Button>
             </div>
-          );
-        })}
-      </div>
-
-      {chunkScope.length > 0 && (
-        <div style={{ marginTop: 18 }}>
-          <div style={{ fontSize: 11, color: FAINT, textTransform: "uppercase", letterSpacing: 0.5, marginBottom: 8 }}>Chunks</div>
-          <div style={{ background: COLORS.surface, border: `1px solid ${COLORS.border}`, borderRadius: 12, padding: 15 }}>
-            <div style={{ display: "flex", justifyContent: "space-between", marginBottom: 8 }}>
-              <span style={{ color: "#14b8a6", fontWeight: 700 }}>Everyday chunks</span>
-              <span style={{ color: MUTE, fontSize: 13 }}>{chunkStats.seen}/{chunkScope.length} seen · {chunkStats.mastered} mastered</span>
-            </div>
-            <div style={{ position: "relative", background: "#1f1f1f", borderRadius: 999, height: 7, marginBottom: 8, overflow: "hidden" }}>
-              <div style={{ position: "absolute", inset: 0, width: `${chunkScope.length ? (chunkStats.seen / chunkScope.length) * 100 : 0}%`, background: "#14b8a655", borderRadius: 999, transition: "width .5s" }} />
-              <div style={{ position: "absolute", inset: 0, width: `${chunkScope.length ? (chunkStats.mastered / chunkScope.length) * 100 : 0}%`, background: "#14b8a6", borderRadius: 999, transition: "width .5s" }} />
-            </div>
-            <div style={{ fontSize: 12, color: FAINT }}>{chunkStats.answered > 0 ? `${chunkStats.correct}/${chunkStats.answered} recalled (${Math.round((chunkStats.correct / chunkStats.answered) * 100)}%)` : "No chunk practice yet"}</div>
-          </div>
-        </div>
-      )}
-
-      <BackupPanel progress={progress} setProgress={setProgress} driveStatus={driveStatus} setDriveStatus={setDriveStatus} cloudStatus={cloudStatus} setCloudStatus={setCloudStatus} preloadGis={preloadGis} />
-
-      <div style={{ marginTop: 22, textAlign: "center" }}>
-        {!confirm ? (
-          <button onClick={() => setConfirm(true)} style={{ background: "transparent", border: `1px solid ${COLORS.borderSoft}`, color: FAINT, borderRadius: 9, padding: "8px 16px", fontSize: 12.5, cursor: "pointer" }}>
-            Reset all progress
-          </button>
-        ) : (
-          <div style={{ display: "inline-flex", gap: 8, alignItems: "center", flexWrap: "wrap", justifyContent: "center" }}>
-            <span style={{ fontSize: 12.5, color: MUTE }}>Erase everything? Export a backup first if unsure.</span>
-            <button onClick={async () => { await clearProgress(); setProgress({}); setConfirm(false); }}
-              style={{ background: "#2a0d0d", border: `1px solid ${COLORS.danger}`, color: COLORS.dangerText, borderRadius: 8, padding: "7px 14px", fontSize: 12.5, fontWeight: 700, cursor: "pointer" }}>Yes, reset</button>
-            <button onClick={() => setConfirm(false)} style={{ background: "transparent", border: `1px solid ${COLORS.borderSoft}`, color: MUTE, borderRadius: 8, padding: "7px 14px", fontSize: 12.5, cursor: "pointer" }}>Cancel</button>
-          </div>
+          </Panel>
         )}
       </div>
     </div>
