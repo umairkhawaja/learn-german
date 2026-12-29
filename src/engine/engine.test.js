@@ -1,7 +1,7 @@
 import { describe, it, expect } from "vitest";
 import { readFileSync } from "node:fs";
 import { applyAnswer, isMastered, isResting, isDue, mergeEntry, migrateKeys, needsRefresh } from "./progress";
-import { pickChunk, pickMixedDeck, checkTyped, sameMeaning } from "./quiz";
+import { pickChunk, pickMixedDeck, checkTyped, sameMeaning, usefulness, splitPool } from "./quiz";
 import { CATEGORIES } from "../config/categories";
 
 const DAY = 86400000, T = Date.UTC(2026, 0, 1);
@@ -47,6 +47,21 @@ describe("batches", () => {
     expect(deck).toHaveLength(40);
     expect(new Set(deck.map((d) => d.cat.id + d.item.w)).size).toBe(40);
     expect(deck.some((d) => d.item.w === w)).toBe(false);
+  });
+  it("teaches the most used words first, in the quiz and in the cards", () => {
+    const words = [{ w: "rare", fr: 2 }, { w: "daily", fr: 6 }, { w: "exam", fr: 5.6, core: 1 }];
+    expect(splitPool(words, {}, "x", T).fresh.map((x) => x.w)).toEqual(["exam", "daily", "rare"]);
+    for (const id of ["nouns", "verbs"]) {
+      const cat = CATEGORIES.find((c) => c.id === id);
+      const deck = pickMixedDeck(db, CATEGORIES, {}, "A1", { size: 20, catIds: [id] }).map((d) => d.item);
+      const rest = db[cat.key].filter((x) => x.lvl === "A1" && !deck.includes(x));
+      expect(Math.min(...deck.map(usefulness))).toBeGreaterThanOrEqual(Math.max(...rest.map(usefulness)));
+    }
+  });
+  it("puts the most useful reviews first when more are due than fit", () => {
+    const words = [{ w: "a", fr: 3 }, { w: "b", fr: 6 }, { w: "c", fr: 5 }];
+    const p = Object.fromEntries(words.map((x) => [`x:${x.w}`, due]));
+    expect(pickChunk(words, p, "x", 2, T).map((x) => x.w)).toEqual(["b", "c"]);
   });
 });
 

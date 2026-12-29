@@ -5,7 +5,8 @@
   "c": "Pronoun",
   "ex": "Mein Name ist Karin Jungmann. — My name is Karin Jungmann.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.9
  },
  {
   "w": "wer?",
@@ -13,7 +14,8 @@
   "c": "Question Word",
   "ex": "Wer bist du? — Who are you?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.9
  },
  {
   "w": "wie?",
@@ -21,7 +23,8 @@
   "c": "Question Word",
   "ex": "Wie heißt du? (Wie ist dein Name?) — What is your name?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.7
  },
  {
   "w": "woher?",
@@ -29,7 +32,8 @@
   "c": "Question Word",
   "ex": "Woher kommst du? — Where do you come from?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "wo?",
@@ -37,14 +41,16 @@
   "c": "Question Word",
   "ex": "Wo wohnst du? — Where do you live?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.9
  },
  {
   "w": "welch-?",
   "e": "which?",
   "c": "Question Word",
   "ex": "Welche Sprachen sprichst du? — Which languages do you speak?",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.2
  },
  {
   "w": "dein, deine",
@@ -52,7 +58,8 @@
   "c": "Pronoun",
   "ex": "Wie ist dein Name? — What is your name?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.5
  },
  {
   "w": "Ihr, Ihre",
@@ -60,7 +67,8 @@
   "c": "Pronoun",
   "ex": "Und wie ist Ihre Telefonnummer? — And what is your telephone number?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.2
  },
  {
   "w": "Ihnen (Sie)",
@@ -68,7 +76,8 @@
   "c": "Pronoun",
   "ex": "Guten Tag, Herr Reuter. Wie geht es Ihnen? — Good day, Mr Reuter. How are you?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.7
  },
  {
   "w": "dir (du)",
@@ -76,7 +85,8 @@
   "c": "Pronoun",
   "ex": "Danke gut. Und dir? — Fine, thanks. And you?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.0
  },
  {
   "w": "es geht",
@@ -84,7 +94,8 @@
   "c": "Expression",
   "ex": "Wie geht’s Ihnen? - Danke! Es geht. — How are you? - Thanks! I am OK.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.0
  },
  {
   "w": "nicht",
@@ -92,7 +103,8 @@
   "c": "Particle",
   "ex": "Wie geht’s? - Nicht gut. — How are you? - Not good.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 7.0
  },
  {
   "w": "gar",
@@ -100,7 +112,8 @@
   "c": "Adverb",
   "ex": "Wie geht es Ihnen? - Gar nicht gut. — How are you? - Not good at all.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.6
  },
  {
   "w": "sie",
@@ -108,7 +121,8 @@
   "c": "Pronoun",
   "ex": "Das ist Patricia. Sie kommt aus Mexiko. — This is Patricia. She comes from Mexico.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.8
  },
  {
   "w": "ein, eine",
@@ -116,7 +130,8 @@
   "c": "Article",
   "ex": "Sie macht einen Deutschkurs. — She is taking a German course.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.9
  },
  {
   "w": "Herzlich willkommen",
@@ -124,7 +139,8 @@
   "c": "Expression",
   "ex": "Herzlich willkommen in Deutschland. — Welcome to Germany.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.4
  },
  {
   "w": "nun",
@@ -132,7 +148,8 @@
   "c": "Adverb",
   "ex": "Bitte stellen Sie sich nun vor. — Now please introduce yourself.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.9
  },
  {
   "w": "was?",
@@ -140,7 +157,8 @@
   "c": "Question Word",
   "ex": "Was machen Sie beruflich? — What do you do for a living?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.5
  },
  {
   "w": "da",
@@ -148,7 +166,8 @@
   "c": "Adverb",
   "ex": "Das Sportprogramm ist da. — The sports programme is here.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.4
  },
  {
   "w": "wann?",
@@ -156,7 +175,8 @@
   "c": "Question Word",
   "ex": "Wann machst du gern Sport? — When do you like doing sport?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "Ski fahren",
@@ -164,7 +184,8 @@
   "c": "Expression",
   "ex": "Stefan und Julia fahren Ski. — Stefan and Julia are skiing.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.1
  },
  {
   "w": "circa",
@@ -172,7 +193,8 @@
   "c": "Adverb",
   "ex": "Die Fahrt dauert circa eine Stunde. — The trip takes approximately an hour.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.1
  },
  {
   "w": "bis",
@@ -180,7 +202,8 @@
   "c": "Preposition",
   "ex": "Ich arbeite von 9 bis 17 Uhr. — I work from 9 a.m. to 5 p.m.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.2
  },
  {
   "w": "ihr",
@@ -188,7 +211,8 @@
   "c": "Pronoun",
   "ex": "Kommt ihr? — Are you coming?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.2
  },
  {
   "w": "gemeinsam",
@@ -196,7 +220,8 @@
   "c": "Adverb",
   "ex": "Lernen wir gemeinsam? — Shall we study together?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.1
  },
  {
   "w": "kein, keine",
@@ -204,7 +229,8 @@
   "c": "Article",
   "ex": "Nein, ich habe keine Zeit. — No, I have no time.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.9
  },
  {
   "w": "mich (ich)",
@@ -212,7 +238,8 @@
   "c": "Pronoun",
   "ex": "Für mich ein Bier, bitte. — A beer for me, please.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.3
  },
  {
   "w": "wirklich",
@@ -220,7 +247,8 @@
   "c": "Adverb",
   "ex": "Das Fleisch ist wirklich gut. — The meat is really good.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.7
  },
  {
   "w": "was (etwas)",
@@ -228,14 +256,16 @@
   "c": "Pronoun",
   "ex": "Und ich möchte auch was essen. — And I would also like something to eat.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.5
  },
  {
   "w": "Viertel vor",
   "e": "quarter to",
   "c": "Number & Time",
   "ex": "Der Film beginnt um Viertel vor neun. — The film starts at a quarter to nine.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.5
  },
  {
   "w": "bis dann",
@@ -243,21 +273,24 @@
   "c": "Expression",
   "ex": "Gut! Bis dann! — Good! Until then!",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.2
  },
  {
   "w": "Viertel nach",
   "e": "quarter past",
   "c": "Number & Time",
   "ex": "Es ist Viertel nach elf. — It is a quarter past eleven.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.5
  },
  {
   "w": "Lust haben",
   "e": "to feel like, to have a desire",
   "c": "Expression",
   "ex": "Hast du Lust? — Do you feel like it?",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.9
  },
  {
   "w": "mal",
@@ -266,7 +299,8 @@
   "ex": "Gehen wir mal in die Kneipe? — Shall we go to the pub?",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 6.3
  },
  {
   "w": "wieder",
@@ -274,14 +308,16 @@
   "c": "Adverb",
   "ex": "Gehen wir mal wieder in die Kneipe? — Shall we go to the pub again?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.2
  },
  {
   "w": "so um",
   "e": "at about",
   "c": "Adverb",
   "ex": "Wann kommst du? – So um halb sieben. — When are you coming? – At about half past six.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 6.5
  },
  {
   "w": "unser, unsere",
@@ -289,7 +325,8 @@
   "c": "Pronoun",
   "ex": "Kommt ihr am Samstag zu unserer Party? — Are you coming to our party on Saturday?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "warum?",
@@ -297,7 +334,8 @@
   "c": "Question Word",
   "ex": "Warum fragst du? — Why do you ask?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.7
  },
  {
   "w": "euch (ihr)",
@@ -306,7 +344,8 @@
   "ex": "Wann sehe ich euch? — When will I see you?",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.7
  },
  {
   "w": "mögen (mag)",
@@ -314,7 +353,8 @@
   "c": "Expression",
   "ex": "Anja mag keine Birnen im Obstsalat. — Anja does not like pears in fruit salad.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "nachher",
@@ -322,7 +362,8 @@
   "c": "Adverb",
   "ex": "Ich gehe nachher einkaufen. — I am going shopping afterwards.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.4
  },
  {
   "w": "mir (ich)",
@@ -330,14 +371,16 @@
   "c": "Pronoun",
   "ex": "Geben Sie mir zwei Brötchen, bitte. — Give me two bread rolls, please.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.3
  },
  {
   "w": "satt sein",
   "e": "to have had enough (to eat)",
   "c": "Expression",
   "ex": "Ich bin satt. — I am full.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.1
  },
  {
   "w": "ganz",
@@ -345,7 +388,8 @@
   "c": "Adverb",
   "ex": "Ich habe den ganzen Tag Termine. — I have appointments all day.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.0
  },
  {
   "w": "abends",
@@ -353,7 +397,8 @@
   "c": "Adverb",
   "ex": "Abends bin ich müde. — In the evening I am tired.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "doch",
@@ -361,21 +406,24 @@
   "c": "Particle",
   "ex": "Ihr könnt ihn doch mitnehmen. — You can take him with you anyway.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.2
  },
  {
   "w": "weit weg",
   "e": "far away",
   "c": "Adverb",
   "ex": "Der Alltag ist weit weg. — Everyday life is far away.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.4
  },
  {
   "w": "Spaß machen",
   "e": "to be fun",
   "c": "Expression",
   "ex": "Die Arbeit macht ihr viel Spaß. — She really enjoys the work.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.2
  },
  {
   "w": "gerade",
@@ -383,21 +431,24 @@
   "c": "Adverb",
   "ex": "Wir machen gerade Pläne für eine neue Schule. — We are currently making plans for a new school.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.8
  },
  {
   "w": "frei haben",
   "e": "to have free time",
   "c": "Expression",
   "ex": "Sie hat am Nachmittag frei. — She has the afternoon off.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.2
  },
  {
   "w": "na klar",
   "e": "of course",
   "c": "Particle",
   "ex": "Na klar möchte ich ihn sehen. — Of course I want to see him.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.1
  },
  {
   "w": "euer, eure",
@@ -406,21 +457,24 @@
   "ex": "Danke für eure Einladung! — Thanks for your invitation!",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "Bis bald.",
   "e": "see you soon",
   "c": "Expression",
   "ex": "Bis bald. — See you soon.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.3
  },
  {
   "w": "in Ruhe",
   "e": "in peace",
   "c": "Adverb",
   "ex": "Ich möchte in Ruhe arbeiten. — I want to work in peace.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.9
  },
  {
   "w": "fast",
@@ -428,21 +482,24 @@
   "c": "Adverb",
   "ex": "Die Küche kostet fast 10.000 Euro. — The kitchen costs almost 10,000 euros.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "südlich (von)",
   "e": "south",
   "c": "Preposition",
   "ex": "Der Tegernsee ist südlich von München. — The Tegernsee is south of Munich.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.1
  },
  {
   "w": "Spaß haben",
   "e": "to have fun",
   "c": "Expression",
   "ex": "Hattet ihr Spaß? — Did you have fun?",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.2
  },
  {
   "w": "zum Beispiel",
@@ -450,7 +507,8 @@
   "c": "Adverb",
   "ex": "Viele Menschen telefonieren zum Beispiel mit Skype. — Many people make calls, for example with Skype.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "genug",
@@ -458,7 +516,8 @@
   "c": "Adverb",
   "ex": "Wie immer essen wir Fondue, und Sekt ist auch genug da. — As always we eat fondue, and there is enough sparkling wine too.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "sich kennen",
@@ -466,7 +525,8 @@
   "c": "Expression",
   "ex": "Die Personen kennen sich. — The people know each other.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.1
  },
  {
   "w": "Glückwunsch, Glückwünsche",
@@ -475,7 +535,8 @@
   "ex": "Herzlichen Glückwunsch! — Congratulations!",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "Frohe Weihnachten",
@@ -483,7 +544,8 @@
   "c": "Expression",
   "ex": "Frohe Weihnachten! — Merry Christmas!",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.9
  },
  {
   "w": "uns (wir)",
@@ -491,7 +553,8 @@
   "c": "Pronoun",
   "ex": "Könnt ihr uns auf dem Stadtplan das Schloss zeigen? — Can you show us the castle on the city map?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.1
  },
  {
   "w": "ihm (er)",
@@ -499,7 +562,8 @@
   "c": "Pronoun",
   "ex": "Schenk ihm doch das Buch. — Give him the book as a present.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.8
  },
  {
   "w": "ihm (es)",
@@ -507,14 +571,16 @@
   "c": "Pronoun",
   "ex": "Das Kind ist müde. Gib ihm bitte ein Kissen. — The child is tired. Please give it a pillow.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.8
  },
  {
   "w": "bitte sehr",
   "e": "here: there you go",
   "c": "Expression",
   "ex": "Hier, bitte sehr. — Here, there you go.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.7
  },
  {
   "w": "los sein",
@@ -522,7 +588,8 @@
   "c": "Expression",
   "ex": "Was ist los? — What is the matter?",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 5.3
  },
  {
   "w": "da sein",
@@ -530,14 +597,16 @@
   "c": "Expression",
   "ex": "Schön, dass Sie da sind. — Nice that you are here.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 6.3
  },
  {
   "w": "zu Mittag",
   "e": "for lunch",
   "c": "Number & Time",
   "ex": "Was isst Magdalena zu Mittag? — What does Magdalena eat for lunch?",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.3
  },
  {
   "w": "vorher",
@@ -546,7 +615,8 @@
   "ex": "Beide hatten vorher schon eine Familie. — Both already had a family previously.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "wem?",
@@ -554,7 +624,8 @@
   "c": "Question Word",
   "ex": "Mit wem sitzt deine Mutter hier im Garten? — Who is your mother sitting with here in the garden?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "wen?",
@@ -562,7 +633,8 @@
   "c": "Question Word",
   "ex": "Und wen sieht man hier? — And who do you see here?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "zu Ende",
@@ -570,7 +642,8 @@
   "c": "Adverb",
   "ex": "Ah, die Pause ist zu Ende. — Ah, the break is over.",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 5.7
  },
  {
   "w": "in Ordnung",
@@ -579,14 +652,16 @@
   "ex": "Also, ich finde das Gehalt nicht in Ordnung. — Well, I do not think the salary is okay.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "zum Glück",
   "e": "luckily",
   "c": "Adverb",
   "ex": "Zum Glück hat mich meine Freundin abgeholt. — Luckily my friend picked me up.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.2
  },
  {
   "w": "Bescheid sagen",
@@ -595,14 +670,16 @@
   "ex": "Okay. Sag Bescheid. — Okay. Let me know.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "Fahrrad fahren",
   "e": "to cycle, to ride a bicycle",
   "c": "Expression",
   "ex": "Ich bin Fahrrad gefahren. — I rode my bicycle.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.5
  },
  {
   "w": "sich anziehen",
@@ -611,7 +688,8 @@
   "ex": "Aber ziehen Sie sich warm an. — But dress warmly.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "Fußball spielen",
@@ -619,7 +697,8 @@
   "c": "Expression",
   "ex": "Er spielt gerne Fußball. — He likes playing football.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.0
  },
  {
   "w": "mindestens",
@@ -628,7 +707,8 @@
   "ex": "Männer machen mindestens 2,5 Stunden Sport pro Woche. — Men do at least 2.5 hours of sport per week.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  },
  {
   "w": "bio (biologisch)",
@@ -636,21 +716,24 @@
   "c": "Particle",
   "ex": "Hier sind die Produkte 100 Prozent bio. — Here the products are 100 per cent organic.",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.4
  },
  {
   "w": "bis zu",
   "e": "up to / as far as",
   "c": "Preposition",
   "ex": "Dort kann man bis zu den Bergen sehen. — From there you can see as far as the mountains.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 6.2
  },
  {
   "w": "an Bord",
   "e": "on board",
   "c": "Expression",
   "ex": "Danke, dass Sie heute unser Gast an Bord sind. — Thank you for being our guest on board today.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.5
  },
  {
   "w": "nachts",
@@ -658,7 +741,8 @@
   "c": "Adverb",
   "ex": "Ab Mittwoch arbeite ich nachts. — From Wednesday I work at night.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "morgens",
@@ -666,7 +750,8 @@
   "c": "Adverb",
   "ex": "Ich arbeite nachts, nie morgens. — I work at night, never in the morning.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "mittags",
@@ -674,7 +759,8 @@
   "c": "Adverb",
   "ex": "Mittags esse ich fast immer mit Kollegen. — At lunchtime I almost always eat with colleagues.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.9
  },
  {
   "w": "arm",
@@ -683,7 +769,8 @@
   "ex": "Sie haben nicht viel Geld, sie sind arm. — They don't have much money, they are poor.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "bar",
@@ -692,7 +779,8 @@
   "ex": "Muss ich bar zahlen oder geht’s auch mit Karte? — Do I have to pay in cash, or can I pay by card?",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "eigentlich",
@@ -700,7 +788,8 @@
   "c": "Adverb",
   "ex": "Wir wollten eigentlich Freunde besuchen, aber dann sind wir doch zu Hause geblieben. — We actually wanted to visit friends, but then we stayed at home after all.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "geboren",
@@ -708,7 +797,8 @@
   "c": "Adjective",
   "ex": "Ich bin in Zagreb geboren. — I was born in Zagreb.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.8
  },
  {
   "w": "hinten",
@@ -716,7 +806,8 @@
   "c": "Adverb",
   "ex": "Die Tür zum Aussteigen ist hinten. — The exit door is at the back.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.8
  },
  {
   "w": "nirgends",
@@ -725,7 +816,8 @@
   "ex": "Hier kann man nirgends parken. — You can't park anywhere here.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "rund",
@@ -733,7 +825,8 @@
   "c": "Number & Time",
   "ex": "Unser Wohnzimmertisch ist rund. — Our living-room table is round.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.3
  },
  {
   "w": "weiter",
@@ -741,7 +834,8 @@
   "c": "Adverb",
   "ex": "Der Bus fährt nicht weiter. — The bus doesn't go any further.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.7
  },
  {
   "w": "wenigstens",
@@ -750,7 +844,8 @@
   "ex": "Ich habe keinen Hunger, aber wenigstens einen Kaffee trinke ich. — I'm not hungry, but I'll at least have a coffee.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "wohin?",
@@ -758,7 +853,8 @@
   "c": "Question Word",
   "ex": "Wohin fährt dieser Bus? — Where does this bus go?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.5
  },
  {
   "w": "zuletzt",
@@ -767,7 +863,8 @@
   "ex": "Wir haben uns vor drei Jahren zuletzt gesehen. — We last saw each other three years ago.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "mitten",
@@ -775,7 +872,8 @@
   "c": "Adverb",
   "ex": "Wir standen mitten im Park. — We were standing in the middle of the park.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.7
  },
  {
   "w": "eben",
@@ -784,7 +882,8 @@
   "ex": "Sie ist eben erst gegangen. — She has only just left.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.4
  },
  {
   "w": "ihnen",
@@ -792,7 +891,8 @@
   "c": "Pronoun",
   "ex": "Ich gebe ihnen das Buch. — I give them the book.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.7
  },
  {
   "w": "Sie",
@@ -800,7 +900,8 @@
   "c": "Pronoun",
   "ex": "Wie heißen Sie? — What is your name?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.8
  },
  {
   "w": "etwa",
@@ -809,7 +910,8 @@
   "ex": "Der Kurs kostet etwa 200 Euro. — The course costs about 200 euros.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.6
  },
  {
   "w": "kaum",
@@ -818,7 +920,8 @@
   "ex": "Ich habe letzte Nacht kaum geschlafen. — I hardly slept last night.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.4
  },
  {
   "w": "los",
@@ -826,7 +929,8 @@
   "c": "Adverb",
   "ex": "Was ist hier los? — What's going on here?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.3
  },
  {
   "w": "ungefähr",
@@ -834,7 +938,8 @@
   "c": "Adverb",
   "ex": "Die Fahrt dauert ungefähr eine Stunde. — The journey takes roughly an hour.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "ziemlich",
@@ -842,21 +947,24 @@
   "c": "Adverb",
   "ex": "Der Test war ziemlich schwer. — The test was quite hard.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "zufällig",
   "e": "by chance",
   "c": "Adverb",
   "ex": "Ich habe ihn zufällig im Supermarkt getroffen. — I met him by chance in the supermarket.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.5
  },
  {
   "w": "anschließend",
   "e": "afterwards",
   "c": "Adverb",
   "ex": "Wir essen zuerst, anschließend gehen wir spazieren. — We'll eat first, and afterwards go for a walk.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.8
  },
  {
   "w": "beinahe",
@@ -865,14 +973,16 @@
   "ex": "Ich hätte beinahe den Bus verpasst. — I almost missed the bus.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "beziehungsweise",
   "e": "or rather / respectively (bzw.)",
   "c": "Conjunction",
   "ex": "Ich wohne in München beziehungsweise in einem Vorort von München. — I live in Munich, or rather in a suburb of Munich.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.4
  },
  {
   "w": "bloß",
@@ -881,7 +991,8 @@
   "ex": "Was soll ich bloß machen? — What on earth should I do?",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "daher",
@@ -890,14 +1001,16 @@
   "ex": "Er ist krank, daher kommt er nicht. — He is ill; hence he isn't coming.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.4
  },
  {
   "w": "dennoch",
   "e": "nevertheless",
   "c": "Conjunction",
   "ex": "Es war verboten, dennoch hat er es getan. — It was forbidden; nevertheless he did it.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.0
  },
  {
   "w": "ebenfalls",
@@ -906,7 +1019,8 @@
   "ex": "Schönes Wochenende! – Danke, ebenfalls! — Have a nice weekend! – Thanks, you too!",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "eher",
@@ -915,7 +1029,8 @@
   "ex": "Das ist eher ein Problem für den Chef. — That's more of a problem for the boss.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "einerseits",
@@ -924,7 +1039,8 @@
   "ex": "Einerseits ist der Job interessant, andererseits schlecht bezahlt. — On the one hand the job is interesting, on the other badly paid.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "andererseits",
@@ -933,7 +1049,8 @@
   "ex": "Einerseits will ich sparen, andererseits brauche ich Urlaub. — On the one hand I want to save, on the other I need a holiday.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "heutzutage",
@@ -941,21 +1058,24 @@
   "c": "Adverb",
   "ex": "Heutzutage bezahlt man oft mit dem Handy. — Nowadays people often pay with their phone.",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.4
  },
  {
   "w": "immerhin",
   "e": "at least / after all",
   "c": "Adverb",
   "ex": "Es war anstrengend, aber immerhin hat es Spaß gemacht. — It was exhausting, but at least it was fun.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.9
  },
  {
   "w": "indem",
   "e": "by (doing something)",
   "c": "Conjunction",
   "ex": "Man lernt eine Sprache, indem man sie spricht. — You learn a language by speaking it.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.0
  },
  {
   "w": "insgesamt",
@@ -963,7 +1083,8 @@
   "c": "Adverb",
   "ex": "Insgesamt waren fünfzig Gäste da. — In total there were fifty guests.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.2
  },
  {
   "w": "inzwischen",
@@ -971,7 +1092,8 @@
   "c": "Adverb",
   "ex": "Inzwischen spricht sie sehr gut Deutsch. — By now she speaks German very well.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.9
  },
  {
   "w": "jedenfalls",
@@ -979,14 +1101,16 @@
   "c": "Adverb",
   "ex": "Ich jedenfalls glaube ihm nicht. — I, in any case, don't believe him.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.9
  },
  {
   "w": "kürzlich",
   "e": "recently",
   "c": "Adverb",
   "ex": "Ich habe kürzlich ein tolles Buch gelesen. — I recently read a great book.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.3
  },
  {
   "w": "sowieso",
@@ -995,7 +1119,8 @@
   "ex": "Ich fahre sowieso in die Stadt, ich kann dich mitnehmen. — I'm going to town anyway, I can take you along.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "vermutlich",
@@ -1003,14 +1128,16 @@
   "c": "Adverb",
   "ex": "Er kommt vermutlich etwas später. — He'll presumably come a bit later.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.9
  },
  {
   "w": "zunächst",
   "e": "first (of all) / initially",
   "c": "Adverb",
   "ex": "Zunächst müssen wir einen Plan machen. — First of all we have to make a plan.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.2
  },
  {
   "w": "zumindest",
@@ -1019,7 +1146,8 @@
   "ex": "Zumindest hat es nicht geregnet. — At least it didn't rain.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  },
  {
   "w": "herum",
@@ -1028,7 +1156,8 @@
   "ex": "Wir sind den ganzen Tag herumgelaufen. — We walked around all day.",
   "lvl": "B1",
   "n": "Often as a prefix: herumlaufen, herumliegen.",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.7
  },
  {
   "w": "gewöhnlich",
@@ -1036,7 +1165,8 @@
   "c": "Adverb",
   "ex": "Gewöhnlich stehe ich um sechs auf. — I usually get up at six.",
   "lvl": "B1",
-  "n": "Also 'normalerweise'."
+  "n": "Also 'normalerweise'.",
+  "fr": 4.1
  },
  {
   "w": "niemals",
@@ -1044,7 +1174,8 @@
   "c": "Adverb",
   "ex": "Das würde ich niemals tun. — I would never do that.",
   "lvl": "A2",
-  "n": "Stronger than plain 'nie'."
+  "n": "Stronger than plain 'nie'.",
+  "fr": 4.9
  },
  {
   "w": "öfters",
@@ -1052,7 +1183,8 @@
   "c": "Adverb",
   "ex": "Ich gehe öfters ins Kino. — I go to the cinema quite often.",
   "lvl": "B1",
-  "n": "Colloquial variant of 'öfter'."
+  "n": "Colloquial variant of 'öfter'.",
+  "fr": 4.1
  },
  {
   "w": "erstens",
@@ -1061,7 +1193,8 @@
   "ex": "Erstens habe ich keine Zeit, zweitens kein Geld. — Firstly I have no time, secondly no money.",
   "lvl": "B1",
   "n": "Series: erstens, zweitens, drittens.",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.2
  },
  {
   "w": "mittlerweile",
@@ -1070,7 +1203,8 @@
   "ex": "Mittlerweile spreche ich ganz gut Deutsch. — By now I speak German quite well.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "genügend",
@@ -1078,7 +1212,8 @@
   "c": "Number & Time",
   "ex": "Wir haben genügend Zeit. — We have enough time.",
   "lvl": "A2",
-  "n": "Interchangeable with 'genug'."
+  "n": "Interchangeable with 'genug'.",
+  "fr": 4.5
  },
  {
   "w": "verschiedene",
@@ -1087,7 +1222,8 @@
   "ex": "Es gibt verschiedene Möglichkeiten. — There are various options.",
   "lvl": "A1",
   "n": "Takes plural adjective endings.",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.0
  },
  {
   "w": "jeden Tag",
@@ -1095,7 +1231,8 @@
   "c": "Adverb",
   "ex": "Ich lerne jeden Tag Deutsch. — I study German every day.",
   "lvl": "A1",
-  "n": "Accusative without a preposition marks a stretch of time: jeden Tag, letzte Woche, nächstes Jahr."
+  "n": "Accusative without a preposition marks a stretch of time: jeden Tag, letzte Woche, nächstes Jahr.",
+  "fr": 5.5
  },
  {
   "w": "das Meiste",
@@ -1103,7 +1240,8 @@
   "c": "Pronoun",
   "ex": "Das Meiste habe ich schon erledigt. — I have already done most of it.",
   "lvl": "B1",
-  "n": "Also 'die meisten Leute'."
+  "n": "Also 'die meisten Leute'.",
+  "fr": 4.1
  },
  {
   "w": "der Einzige",
@@ -1111,14 +1249,16 @@
   "c": "Pronoun",
   "ex": "Er war der Einzige, der geholfen hat. — He was the only one who helped.",
   "lvl": "B1",
-  "n": "Adjectival noun: die Einzige, das Einzige."
+  "n": "Adjectival noun: die Einzige, das Einzige.",
+  "fr": 5.2
  },
  {
   "w": "kommend-",
   "e": "coming / next",
   "c": "Article",
   "ex": "Wir sehen uns in der kommenden Woche. — We will see each other in the coming week.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.7
  },
  {
   "w": "aufeinander",
@@ -1127,7 +1267,8 @@
   "ex": "In der Familie nehmen alle aufeinander Rücksicht. — Everyone in the family is considerate of each other.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "aufwärts",
@@ -1136,7 +1277,8 @@
   "ex": "Der Weg geht steil aufwärts. — The path goes steeply upwards.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.7
  },
  {
   "w": "ausgerechnet",
@@ -1145,7 +1287,8 @@
   "ex": "Ausgerechnet heute ist mein Auto kaputt. — Today of all days my car has broken down.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "ausschließlich",
@@ -1154,7 +1297,8 @@
   "ex": "Der Parkplatz ist ausschließlich für Gäste. — The car park is exclusively for guests.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "dahin",
@@ -1163,7 +1307,8 @@
   "ex": "Wie komme ich am besten dahin? — What's the best way to get there?",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "halbtags",
@@ -1172,7 +1317,8 @@
   "ex": "Seit der Geburt ihres Kindes arbeitet sie halbtags. — She has worked half-days since her child was born.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 2.8
  },
  {
   "w": "her",
@@ -1181,7 +1327,8 @@
   "ex": "Komm mal her! — Come here!",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "hierher",
@@ -1190,7 +1337,8 @@
   "ex": "Wie lange hast du hierher gebraucht? — How long did it take you to get here?",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "hierhin",
@@ -1199,7 +1347,8 @@
   "ex": "Stellen Sie den Stuhl bitte hierhin. — Please put the chair here.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.3
  },
  {
   "w": "höchstens",
@@ -1208,7 +1357,8 @@
   "ex": "Das dauert höchstens eine Stunde. — That takes an hour at most.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "jeweils",
@@ -1217,7 +1367,8 @@
   "ex": "Der Kurs findet jeweils am Montag statt. — The course takes place every Monday.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "möglichst",
@@ -1226,7 +1377,8 @@
   "ex": "Antworten Sie bitte möglichst schnell. — Please reply as quickly as possible.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "neulich",
@@ -1235,7 +1387,8 @@
   "ex": "Neulich habe ich deinen Bruder getroffen. — I met your brother the other day.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "raus",
@@ -1244,7 +1397,8 @@
   "ex": "Ich muss mal kurz raus. — I need to go out for a moment.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "umsonst",
@@ -1253,7 +1407,8 @@
   "ex": "Der Eintritt ist umsonst. — Admission is free.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "vorhin",
@@ -1262,7 +1417,8 @@
   "ex": "Vorhin hat jemand für dich angerufen. — Someone called for you a little while ago.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "worüber",
@@ -1271,7 +1427,8 @@
   "ex": "Worüber habt ihr gesprochen? — What did you talk about?",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.0
  },
  {
   "w": "solch-",
@@ -1280,7 +1437,8 @@
   "ex": "Solche Fragen höre ich oft. — I often hear such questions.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "was für ein",
@@ -1289,7 +1447,8 @@
   "ex": "Was für ein Auto hast du? — What kind of car do you have?",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 6.5
  },
  {
   "w": "wie viele?",
@@ -1298,7 +1457,8 @@
   "ex": "Wie viele Geschwister hast du? — How many siblings do you have?",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.8
  },
  {
   "w": "im Moment",
@@ -1307,7 +1467,8 @@
   "ex": "Im Moment habe ich keine Zeit. — I don't have time at the moment.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  },
  {
   "w": "jedes Mal",
@@ -1316,7 +1477,8 @@
   "ex": "Jedes Mal vergisst er seinen Schlüssel. — He forgets his key every time.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "zum Teil",
@@ -1325,6 +1487,7 @@
   "ex": "Das ist nur zum Teil richtig. — That is only partly right.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.6
  }
 ]

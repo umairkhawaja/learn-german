@@ -150,6 +150,7 @@ for (const f of FILES) {
   for (const x of db[f]) {
     for (const ex of [x.ex ?? []].flat())
       if (!ex.includes(" — ")) err(`${f}: "${x.w}" example has no English translation`);
+    if (f !== "chunks" && f !== "chunks.json" && !(x.fr > 0)) err(`${f}: "${x.w}" has no usage value — run scripts/add-frequency.py`);
     if (x.dnl && !["A1", "A2", "B1"].includes(x.dnl)) err(`${f}: "${x.w}" has course level "${x.dnl}"`);
     if (x.f && !/^die /.test(x.f)) err(`${f}: "${x.w}" feminine form is "${x.f}"`);
   }

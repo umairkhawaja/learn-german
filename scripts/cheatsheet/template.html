@@ -149,11 +149,15 @@ footer ul{margin:6px 0 0;padding-left:18px}
   nav.toc{position:fixed;left:0;top:var(--bar);bottom:0;width:min(300px,86vw);max-height:none;z-index:25;
     align-self:stretch;height:auto;-webkit-overflow-scrolling:touch;
     background:var(--surface);border-right:1px solid var(--rule);padding:12px 8px 40px;
-    transform:translateX(-102%);transition:transform .18s ease}
+    transform:translateX(-102%);transition:transform .18s ease;font-size:15px}
+  nav.toc a{min-height:42px;align-items:center;padding:4px 10px}
+  nav.toc .no{font-size:12px} .toc-sec{font-size:11.5px}
+  nav.toc a.active{font-weight:600}
+  body.toc-open::after{content:"";position:fixed;inset:var(--bar) 0 0;z-index:20;background:rgba(0,0,0,.55)}
   body.toc-open nav.toc{transform:none;box-shadow:0 10px 40px rgba(0,0,0,.35)}
-  /* the page underneath stays put while the drawer is open */
-  html:has(body.toc-open),body.toc-open{overflow:hidden}
-  .done{margin-left:0}
+  /* the backdrop swallows swipes, so the page underneath stays put (locking
+     overflow instead would un-stick the bar and hide the close button) */
+  body.toc-open::after{touch-action:none}
 
   /* ── Tables fit the screen: no sideways scrolling ──
      Cells wrap at word boundaries; a table that still overflows its
@@ -176,26 +180,66 @@ footer ul{margin:6px 0 0;padding-left:18px}
   table.stack .lng{display:inline}
 }
 @media (max-width:560px){
-  .bar-in{padding:8px 12px;gap:6px 8px} .layout{padding:0 12px 70px} .meta#hits{display:none}
+  /* Level chips on top, contents + search below. The bar sticks with the chips
+     tucked away, so only the search row takes space while you read. */
+  .bar{top:-50px}
+  .bar-in{padding:8px 12px;gap:8px} .layout{padding:0 12px 70px} .meta#hits{display:none}
+  .chips{order:-1}
   /* the app's header already names the page */
   .brand{display:none}
   /* 16px stops iOS zooming the page in when the search box is focused */
-  /* row 1: contents button + search; row 2: the level chips */
-  #q{font-size:16px;padding:7px 11px;flex:1 1 150px}
-  .chips{flex:1 1 100%}
-  .chip{padding:5px 10px}
+  #q{font-size:16px;min-height:42px;padding:7px 12px;flex:1 1 150px}
+  .chips{flex:1 1 100%;flex-wrap:nowrap;gap:6px}
+  .chips .chip{flex:1 1 auto}
+  .chip{min-height:42px;padding:5px 10px;font-size:14px}
+
+  /* topic heading: title and "sitzt" on one line, the hint below */
+  .bh{align-items:center;gap:2px 8px}
+  .bh h3{flex:1 1 0;font-size:19px;min-width:0}
+  .bh .no{display:none}
+  .bh .tags{order:5;flex:1 1 100%;font-size:14px}
+  .done{min-height:40px;font-size:13px;padding:4px 13px}
+  .cap{font-size:13px;letter-spacing:0;text-transform:none;color:var(--ink-2)}
+  h2.sec{font-size:13px}
   /* the sidebar ticks carry the same count; keep the bar to two rows */
   .meta#progress{display:none}
 
   .tbls{gap:14px}
   .t,.t.full{flex:1 1 100%}
   .t table{width:100%}
-  table{font-size:13px}
-  th,td{padding:5px 7px}
+  table{font-size:14.5px;line-height:1.5}
+  th,td{padding:7px 8px}
   .lng{display:none}
-  thead th{font-size:11.5px}
+  thead th{font-size:13px}
+  .en{font-size:13px}
+  /* cards: the first cell is the card's title, every other cell is labelled */
+  table.stack tbody th{font-size:15.5px;padding:9px 12px 7px}
+  table.stack td{padding:6px 12px}
+  table.stack tr{padding-bottom:6px;border-bottom:6px solid var(--paper)}
+  table.stack td[data-label]::before{font-size:12px;margin-bottom:1px}
+  /* numbered rules: "1 Jedes Nomen hat ein Genus" is one title line */
+  table.stack.num tbody th{flex:0 0 auto;border-bottom:0;padding-right:0;color:var(--ink-3)}
+  table.stack.num td:nth-child(2){flex:1 1 0;background:var(--surface-2);font-size:15.5px;font-weight:600;padding:9px 12px 7px 10px}
+  table.stack.num td:nth-child(2)::before{display:none}
+  /* irregular verbs: one verb per line under one shared header */
+  table.pair,table.pair tbody{display:block}
+  table.pair thead{display:block;position:static}
+  table.pair tr{display:grid;grid-template-columns:1fr 1fr 1.35fr;padding:0;border:0}
+  table.pair thead th:nth-child(n+4){display:none}
+  table.pair td{min-width:0;padding:7px 10px;border-right:0;border-bottom:1px solid var(--rule-2)!important}
+  table.pair td::before{display:none!important}
+  /* mistakes: wrong, right, why, without repeating the labels */
+  table.wires,table.wires tbody{display:block}
+  table.wires thead{display:none}
+  table.wires tr{display:block;position:relative;padding:9px 58px 9px 12px;border-bottom:1px solid var(--rule)}
+  table.wires td{display:block;padding:1px 0!important;border:0}
+  table.wires td::before{display:none!important}
+  table.wires td:first-child{position:absolute;right:12px;top:10px}
+  table.wires td.good{font-size:15.5px}
+  table.wires td.bad,table.wires td.w{font-size:14px}
   table.notes,table.notes tbody,table.notes tr,table.notes th,table.notes td{display:block;width:auto}
-  table.notes th{border:0;padding:6px 10px 0;white-space:normal}
+  table.notes th{border:0;padding:9px 12px 0;white-space:normal;font-size:13.5px}
+  table.notes td{padding:2px 12px 9px}
   table.notes tr{border-bottom:1px solid var(--rule-2)} table.notes tr:last-child{border-bottom:0}
 }
 @media print{
@@ -216,7 +260,7 @@ footer ul{margin:6px 0 0;padding-left:18px}
 <div class="bar" id="bar"><div class="bar-in">
   <button class="chip" id="tocbtn" type="button" aria-expanded="false">☰ Inhalt</button>
   <div class="brand">Spickzettel <span>DE</span></div>
-  <input id="q" type="search" placeholder="Suchen — dativ, ins kino, weil, wäre, praeposition, konjuktiv …  ( / )" autocomplete="off" spellcheck="false" aria-label="Suchen">
+  <input id="q" type="search" placeholder="Suchen: dativ, weil …" autocomplete="off" spellcheck="false" aria-label="Suchen">
   <div class="chips" role="group" aria-label="Niveau">
     <button class="chip lv" data-lvl="all" aria-pressed="true">Alle</button>
     <button class="chip lv" data-lvl="A1" aria-pressed="false">A1</button>
@@ -464,7 +508,11 @@ footer ul{margin:6px 0 0;padding-left:18px}
   }
 
   var timer;
-  q.addEventListener('input', function(){ clearTimeout(timer); timer = setTimeout(apply, 80); });
+  q.addEventListener('input', function(){ clearTimeout(timer); timer = setTimeout(function(){
+    apply();
+    // results start at the top, not wherever you had scrolled to
+    window.scrollTo({ top: 0, behavior: 'instant' });
+  }, 80); });
   q.addEventListener('keydown', function(e){
     if (e.key === 'Escape') { q.value = ''; apply(); q.blur(); }
     if (e.key === 'Enter') {
@@ -489,14 +537,21 @@ footer ul{margin:6px 0 0;padding-left:18px}
   // ── phone fit: a table that still overflows its frame becomes cards ──
   // Measured, not guessed, so it holds on any screen width. Runs after
   // every filter change too, because a hidden table measures as zero wide.
+  // So does one that fits only by squeezing sentences into slivers: three or
+  // more columns and a row of six lines or more.
+  function cramped(t){
+    var rows = t.tBodies[0].rows, line = parseFloat(getComputedStyle(t).lineHeight) || 20;
+    return rows.length && rows[0].cells.length > 2 &&
+      [].some.call(rows, function(r){ return !r.hidden && r.offsetHeight > line * 5.7; });
+  }
   var phone = window.matchMedia('(max-width:900px)');
   function fit(){
     [].forEach.call(document.querySelectorAll('table.stack'), function(t){ t.classList.remove('stack'); });
     if (!phone.matches) return;
     [].forEach.call(document.querySelectorAll('.scroll'), function(sc){
       var t = sc.querySelector('table');
-      if (!t || t.classList.contains('notes') || !sc.clientWidth) return;
-      if (sc.scrollWidth > sc.clientWidth + 1) t.classList.add('stack');
+      if (!t || /notes|pair|wires/.test(t.className) || !sc.clientWidth) return;
+      if (sc.scrollWidth > sc.clientWidth + 1 || cramped(t)) t.classList.add('stack');
     });
   }
   var fitTimer;
@@ -505,8 +560,10 @@ footer ul{margin:6px 0 0;padding-left:18px}
   // ── sidebar: drawer on narrow screens, scroll-spy everywhere ──
   function setBar(){ document.documentElement.style.setProperty('--bar', bar.offsetHeight + 'px'); }
   setBar(); window.addEventListener('resize', setBar);
-  function closeToc(){ document.body.classList.remove('toc-open'); tocbtn.setAttribute('aria-expanded', 'false'); }
+  function closeToc(){ setBar(); document.body.classList.remove('toc-open'); tocbtn.setAttribute('aria-expanded', 'false'); }
   tocbtn.addEventListener('click', function(){
+    // the bar may be partly scrolled away: hang the drawer from where it ends now
+    document.documentElement.style.setProperty('--bar', Math.round(bar.getBoundingClientRect().bottom) + 'px');
     var open = document.body.classList.toggle('toc-open'); tocbtn.setAttribute('aria-expanded', String(open));
   });
   document.getElementById('toc').addEventListener('click', function(e){ if (e.target.closest('a')) closeToc(); });
