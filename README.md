@@ -39,7 +39,12 @@ teal, wrong is red. German words are set in Barlow Semi Condensed so long compou
 Every entry has a level (`lvl`). Two optional fields come from the cross-check with the official
 word lists of *Die neue Linie 1* A1, A2 and B1: `dnl` is the first book that teaches the word, and
 `core: 1` marks what those lists print in bold as required exam vocabulary. `lvl` is the earliest
-level at which the course or the Goethe lists teach the word. Nouns for people carry the feminine
+level at which the course or the Goethe lists teach the word. `fr` is how often Germans use the
+word, all its forms counted together (Zipf scale: 6 = once per 1,000 words, 3 = once per million).
+Cards, Quiz and Words show the most useful words first: `usefulness` in `src/engine/quiz.js` adds
+`fr` to a bonus for exam words, course words and earlier levels. After adding words, run
+`pip install wordfreq && python3 scripts/add-frequency.py`. The counts come from
+[wordfreq](https://github.com/rspeer/wordfreq) by Robyn Speer (data CC BY-SA 4.0). Nouns for people carry the feminine
 in `f` instead of a second card. Not in the bank on purpose: English loanwords, words that are the
 same in English, country and language names, and one-off compounds. The full list with reasons is
 `scripts/data/removed-words.json`, and the validator fails if one of them returns.

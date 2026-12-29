@@ -5,6 +5,10 @@ from content import SECTIONS, WIRES
 CASES = {"Nominativ": "nom", "Akkusativ": "akk", "Dativ": "dat", "Genitiv": "gen"}
 
 def md(s):
+    # Keep an ending in one piece ("-ung", never "-" / "ung") and a separator
+    # dot at the end of its line, not at the start of the next one.
+    s = re.sub(r"(?<![\w)\]…])-(?=[\w(])", "\u2011", s).replace(" · ", "\u00a0· ")
+    s = re.sub(r"(?<=\d)–(?=\d)", "\u2060–\u2060", s)
     s = html.escape(s, quote=False)
     s = re.sub(r"\[([^\]]+)\]\((#[\w-]+)\)", r'<a href="\2">\1</a>', s)
     s = re.sub(r"\{(m|f|n|p|nom|akk|dat|gen):([^{}]+?)\}",
@@ -54,7 +58,11 @@ def table(t):
     out.append(f'<div class="{cls}">')
     if t["cap"]:
         out.append(f'<div class="cap">{md(t["cap"])}</div>')
-    out.append('<div class="scroll"><table>')
+    # Two phone hints: "num" = the first column only counts rows, "pair" = the
+    # same three columns printed twice side by side (the irregular verbs).
+    hint = "num" if t["rh"] and all(r[0].isdigit() for r in t["rows"]) else \
+        "pair" if len(head) == 6 and head[:3] == head[3:] else ""
+    out.append('<div class="scroll"><table%s>' % (f' class="{hint}"' if hint else ""))
     if any(h.strip() for h in head):
         out.append("<thead><tr>" + "".join(ths) + "</tr></thead>")
     out.append("<tbody>")

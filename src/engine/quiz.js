@@ -103,10 +103,14 @@ export function checkTyped(given, answer, accept = [answer]) {
 // nothing new is left, the batch is the resting words, soonest first.
 export const CHUNK_SIZE = 10;
 
-// Words the course and the exam lists mark as essential come before the rest.
-const priority = (it) => (it.core ? 0 : it.dnl ? 1 : 2);
-const coreFirst = (items) => items.map((it, i) => [priority(it), i, it])
-  .sort((a, b) => a[0] - b[0] || a[1] - b[1]).map((x) => x[2]);
+// How much a word is worth learning now. `fr` is how often Germans use it
+// (Zipf scale: one point is ten times as often; scripts/add-frequency.py).
+// Required exam words, course words and earlier levels get a head start, so
+// two equally common words come in the order the course needs them.
+const LEVEL_BONUS = { A1: 0.9, A2: 0.6, B1: 0.3 };
+export const usefulness = (it) => (it.fr || 0) + (it.core ? 0.6 : 0) + (it.dnl ? 0.4 : 0) + (LEVEL_BONUS[lvlOf(it)] || 0);
+export const mostUsefulFirst = (items, get = (x) => x) => items.map((x, i) => [usefulness(get(x)), i, x])
+  .sort((a, b) => b[0] - a[0] || a[1] - b[1]).map((x) => x[2]);
 
 export function splitPool(pool, progress, catId, now = Date.now()) {
   const due = [], fresh = [], resting = [];
@@ -114,7 +118,7 @@ export function splitPool(pool, progress, catId, now = Date.now()) {
     const p = progress[keyOf(catId, it)];
     (!isStarted(p) ? fresh : isResting(p, now) ? resting : due).push(it);
   }
-  return { due, fresh: coreFirst(fresh), resting };
+  return { due: mostUsefulFirst(due), fresh: mostUsefulFirst(fresh), resting };
 }
 
 export function pickChunk(pool, progress, catId, chunkSize = CHUNK_SIZE, now = Date.now()) {
@@ -131,7 +135,7 @@ export const isWeak = (p) => !!p && p.total >= 2 && p.correct / p.total < 0.7 &&
 // ── Single-category session, scoped to the working batch ───────
 export function pickSession(pool, progress, catId, focusWeak) {
   const weak = focusWeak ? pool.filter((it) => isWeak(progress[keyOf(catId, it)])) : [];
-  const candidates = weak.length ? weak : pickChunk(pool, progress, catId);
+  const candidates = weak.length ? mostUsefulFirst(weak).slice(0, SESSION_LEN * 2) : pickChunk(pool, progress, catId);
   return weightedSample(candidates.map((it) => {
     const p = progress[keyOf(catId, it)];
     return { it, w: 6 - (p?.mastery || 0) + (p?.total ? 0 : 3) };
@@ -189,11 +193,10 @@ function weightedSample(weighted, count) {
 //     round-robin (MIXED_CATEGORY_WEIGHTS), so each word type is
 //     represented however lopsided the data is — with nouns and verbs
 //     carrying the deck and grammar-type details only sprinkled in;
-//   • within a category it samples the *whole* level pool at random
-//     (ordered by SRS priority, shuffled inside each tier) instead of
-//     slicing the first N entries.
-// The result is a fixed-size deck — default 40 — covering the full
-// scope of the chosen level (or of every level, when "All" is active).
+//   • within a category it goes through the *whole* level pool by review
+//     state and then by usefulness, never by position in the file.
+// The result is a fixed-size deck — default 40 — of the words worth most
+// at the chosen level (or at every level, when "All" is active).
 export const MIXED_DECK_SIZE = 40;
 
 // The four word types the mixed deck ships with. Phrases and Other can
@@ -212,12 +215,12 @@ export const MIXED_CATEGORY_WEIGHTS = {
 
 export const mixedWeightOf = (catId) => MIXED_CATEGORY_WEIGHTS[catId] || 1;
 
-// Draw order: due for review, then new words with the essential ones first,
-// then words that are still resting (answering those early earns nothing).
-function drawTier(p, item, now) {
+// Draw order: due for review, then new words, then words that are still
+// resting (answering those early earns nothing). Inside each tier the most
+// useful words come first, so a deck always holds the words worth most.
+function drawTier(p, now) {
   if (isDue(p, now)) return 0;
-  if (isStarted(p)) return 4;
-  return 1 + priority(item);
+  return isStarted(p) ? 2 : 1;
 }
 
 // Everything practisable right now: unmastered, in the chosen level and
@@ -246,22 +249,22 @@ export function pickMixedDeck(
 ) {
   const now = Date.now();
 
-  // One priority queue per category (see drawTier), each tier shuffled so the
-  // draw spans the whole level rather than the head of the file. `refresh`
+  // One priority queue per category (see drawTier), each tier in order
+  // of usefulness rather than file order; the finished deck is shuffled. `refresh`
   // deals mastered words whose long interval has passed instead.
   const queues = [];
   for (const cat of categories) {
     if (!catIds.includes(cat.id)) continue;
-    const tiers = [[], [], [], [], []];
+    const tiers = [[], [], []];
     for (const it of db[cat.key] || []) {
       if (levelFilter !== "All" && lvlOf(it) !== levelFilter) continue;
       const p = progress[keyOf(cat.id, it)];
       if (refresh ? !needsRefresh(p, now) : isMastered(p)) continue;
-      const tier = drawTier(p, it, now);
+      const tier = drawTier(p, now);
       if (dueOnly && tier !== 0) continue;
       tiers[tier].push({ item: it, cat });
     }
-    const items = tiers.flatMap(shuffle);
+    const items = tiers.flatMap((t) => mostUsefulFirst(t, (x) => x.item));
     if (items.length) queues.push({ items, weight: mixedWeightOf(cat.id), cursor: 0 });
   }
   if (queues.length === 0) return [];

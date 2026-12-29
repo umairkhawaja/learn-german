@@ -5,7 +5,8 @@
   "c": "Greetings",
   "lvl": "A1",
   "n": "Used until about 11 a.m.",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "Guten Tag!",
@@ -13,7 +14,8 @@
   "c": "Greetings",
   "lvl": "A1",
   "n": "The standard polite greeting during the day.",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "Guten Abend!",
@@ -21,7 +23,8 @@
   "c": "Greetings",
   "lvl": "A1",
   "n": "From early evening onward.",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.3
  },
  {
   "w": "Gute Nacht!",
@@ -29,21 +32,24 @@
   "c": "Greetings",
   "lvl": "A1",
   "n": "Only when going to bed — not a general goodbye.",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "Wie geht es dir?",
   "e": "How are you?",
   "c": "Greetings",
   "lvl": "A1",
-  "n": "Informal; short form 'Wie geht's?'. Formal: 'Wie geht es Ihnen?'"
+  "n": "Informal; short form 'Wie geht's?'. Formal: 'Wie geht es Ihnen?'",
+  "fr": 6.0
  },
  {
   "w": "Mir geht es gut, danke.",
   "e": "I'm fine, thanks.",
   "c": "Greetings",
   "lvl": "A1",
-  "n": "A standard reply to 'Wie geht's?'"
+  "n": "A standard reply to 'Wie geht's?'",
+  "fr": 6.0
  },
  {
   "w": "Tschüss!",
@@ -51,7 +57,8 @@
   "c": "Greetings",
   "lvl": "A1",
   "n": "Informal; also spelled 'Tschüs'. Bavarians also say 'Servus!' and 'Pfiat di!'",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.0
  },
  {
   "w": "Auf Wiedersehen!",
@@ -60,7 +67,8 @@
   "lvl": "A1",
   "n": "More formal than 'Tschüss'.",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "Bis später!",
@@ -68,7 +76,8 @@
   "c": "Greetings",
   "lvl": "A1",
   "n": "Also: 'Bis bald!' = See you soon.",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.5
  },
  {
   "w": "Bis morgen!",
@@ -76,7 +85,8 @@
   "c": "Greetings",
   "lvl": "A1",
   "n": "Common when leaving work or class.",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "Bitte.",
@@ -85,14 +95,16 @@
   "lvl": "A1",
   "n": "One of German's most versatile words — context decides the meaning.",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.7
  },
  {
   "w": "Danke schön!",
   "e": "Thank you very much!",
   "c": "Politeness",
   "lvl": "A1",
-  "n": "Reply with 'Bitte schön!' or 'Gern geschehen.'"
+  "n": "Reply with 'Bitte schön!' or 'Gern geschehen.'",
+  "fr": 5.5
  },
  {
   "w": "Vielen Dank!",
@@ -100,14 +112,16 @@
   "c": "Politeness",
   "lvl": "A1",
   "n": "A slightly stronger thank-you.",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.3
  },
  {
   "w": "Gern geschehen.",
   "e": "You're welcome.",
   "c": "Politeness",
   "lvl": "A1",
-  "n": "Literally 'gladly done'. Also: 'Kein Problem.'"
+  "n": "Literally 'gladly done'. Also: 'Kein Problem.'",
+  "fr": 4.8
  },
  {
   "w": "Entschuldigung!",
@@ -116,28 +130,32 @@
   "lvl": "A1",
   "n": "Use to get attention or to apologise. Short form: 'Tschuldigung'.",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "Es tut mir leid.",
   "e": "I'm sorry.",
   "c": "Politeness",
   "lvl": "A1",
-  "n": "For genuine apologies, not just bumping into someone."
+  "n": "For genuine apologies, not just bumping into someone.",
+  "fr": 4.8
  },
  {
   "w": "Wie heißt du?",
   "e": "What's your name?",
   "c": "Introductions",
   "lvl": "A1",
-  "n": "Informal. Formal: 'Wie heißen Sie?'"
+  "n": "Informal. Formal: 'Wie heißen Sie?'",
+  "fr": 5.5
  },
  {
   "w": "Ich heiße ...",
   "e": "My name is ...",
   "c": "Introductions",
   "lvl": "A1",
-  "n": "Also: 'Mein Name ist ...' (more formal)."
+  "n": "Also: 'Mein Name ist ...' (more formal).",
+  "fr": 4.6
  },
  {
   "w": "Freut mich!",
@@ -145,63 +163,72 @@
   "c": "Introductions",
   "lvl": "A1",
   "n": "Short for 'Es freut mich, dich/Sie kennenzulernen.'",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "Woher kommst du?",
   "e": "Where are you from?",
   "c": "Introductions",
   "lvl": "A1",
-  "n": "Answer: 'Ich komme aus ...'"
+  "n": "Answer: 'Ich komme aus ...'",
+  "fr": 4.6
  },
  {
   "w": "Ich komme aus ...",
   "e": "I come from ...",
   "c": "Introductions",
   "lvl": "A1",
-  "n": "'aus' + dative: aus der Türkei, aus Pakistan, aus Indien."
+  "n": "'aus' + dative: aus der Türkei, aus Pakistan, aus Indien.",
+  "fr": 4.8
  },
  {
   "w": "Sprechen Sie Englisch?",
   "e": "Do you speak English?",
   "c": "Understanding",
   "lvl": "A1",
-  "n": "Polite formal form with 'Sie'."
+  "n": "Polite formal form with 'Sie'.",
+  "fr": 4.9
  },
  {
   "w": "Ich verstehe das nicht.",
   "e": "I don't understand that.",
   "c": "Understanding",
   "lvl": "A1",
-  "n": "Or simply: 'Ich verstehe nicht.'"
+  "n": "Or simply: 'Ich verstehe nicht.'",
+  "fr": 4.9
  },
  {
   "w": "Können Sie das wiederholen?",
   "e": "Can you repeat that?",
   "c": "Understanding",
   "lvl": "A1",
-  "n": "Add 'bitte' to soften: '… bitte wiederholen?'"
+  "n": "Add 'bitte' to soften: '… bitte wiederholen?'",
+  "fr": 4.3
  },
  {
   "w": "Können Sie langsamer sprechen?",
   "e": "Can you speak more slowly?",
   "c": "Understanding",
   "lvl": "A1",
-  "n": "'langsamer' = more slowly; a lifesaver for learners."
+  "n": "'langsamer' = more slowly; a lifesaver for learners.",
+  "fr": 4.1
  },
  {
   "w": "Wie sagt man das auf Deutsch?",
   "e": "How do you say that in German?",
   "c": "Understanding",
   "lvl": "A1",
-  "n": "'man' = one / you (impersonal)."
+  "n": "'man' = one / you (impersonal).",
+  "fr": 5.2
  },
  {
   "w": "Was bedeutet das?",
   "e": "What does that mean?",
   "c": "Understanding",
   "lvl": "A1",
-  "n": "Point at the word and ask this."
+  "n": "Point at the word and ask this.",
+  "fr": 5.1
  },
  {
   "w": "Wie bitte?",
@@ -209,70 +236,80 @@
   "c": "Understanding",
   "lvl": "A1",
   "n": "Polite way to ask someone to repeat themselves.",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.7
  },
  {
   "w": "Was kostet das?",
   "e": "How much does that cost?",
   "c": "Shopping",
   "lvl": "A1",
-  "n": "Also: 'Wie viel kostet das?'"
+  "n": "Also: 'Wie viel kostet das?'",
+  "fr": 4.7
  },
  {
   "w": "Ich möchte das, bitte.",
   "e": "I would like that, please.",
   "c": "Shopping",
   "lvl": "A1",
-  "n": "'ich möchte' = polite 'I would like'."
+  "n": "'ich möchte' = polite 'I would like'.",
+  "fr": 5.5
  },
  {
   "w": "Haben Sie ...?",
   "e": "Do you have ...?",
   "c": "Shopping",
   "lvl": "A1",
-  "n": "'Haben Sie das in Größe M?' = Do you have this in size M?"
+  "n": "'Haben Sie das in Größe M?' = Do you have this in size M?",
+  "fr": 6.5
  },
  {
   "w": "Ich nehme das.",
   "e": "I'll take it.",
   "c": "Shopping",
   "lvl": "A1",
-  "n": "Used at the till or when deciding to buy."
+  "n": "Used at the till or when deciding to buy.",
+  "fr": 4.7
  },
  {
   "w": "Kann ich mit Karte zahlen?",
   "e": "Can I pay by card?",
   "c": "Shopping",
   "lvl": "A2",
-  "n": "Many small German shops are still cash-only — worth asking!"
+  "n": "Many small German shops are still cash-only — worth asking!",
+  "fr": 4.9
  },
  {
   "w": "Ich schaue nur.",
   "e": "I'm just looking.",
   "c": "Shopping",
   "lvl": "A2",
-  "n": "Polite reply to 'Kann ich Ihnen helfen?'"
+  "n": "Polite reply to 'Kann ich Ihnen helfen?'",
+  "fr": 4.3
  },
  {
   "w": "Die Speisekarte, bitte.",
   "e": "The menu, please.",
   "c": "Restaurant",
   "lvl": "A1",
-  "n": "'die Speisekarte' = food menu; 'die Getränkekarte' = drinks menu."
+  "n": "'die Speisekarte' = food menu; 'die Getränkekarte' = drinks menu.",
+  "fr": 3.4
  },
  {
   "w": "Ich hätte gern einen Kaffee.",
   "e": "I'd like a coffee.",
   "c": "Restaurant",
   "lvl": "A2",
-  "n": "'ich hätte gern' = polite ordering phrase."
+  "n": "'ich hätte gern' = polite ordering phrase.",
+  "fr": 4.8
  },
  {
   "w": "Zahlen, bitte!",
   "e": "The bill, please!",
   "c": "Restaurant",
   "lvl": "A1",
-  "n": "Also: 'Die Rechnung, bitte.'"
+  "n": "Also: 'Die Rechnung, bitte.'",
+  "fr": 5.1
  },
  {
   "w": "Guten Appetit!",
@@ -280,7 +317,8 @@
   "c": "Restaurant",
   "lvl": "A1",
   "n": "Said before eating; reply 'Danke, gleichfalls!'",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.9
  },
  {
   "w": "Prost!",
@@ -289,49 +327,56 @@
   "lvl": "A1",
   "n": "Make eye contact when clinking glasses — it matters in Germany!",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 3.8
  },
  {
   "w": "Wo ist die Toilette?",
   "e": "Where is the toilet?",
   "c": "Directions",
   "lvl": "A1",
-  "n": "Essential survival phrase. Also: 'das WC'."
+  "n": "Essential survival phrase. Also: 'das WC'.",
+  "fr": 4.1
  },
  {
   "w": "Wo ist der Bahnhof?",
   "e": "Where is the train station?",
   "c": "Directions",
   "lvl": "A1",
-  "n": "'der Hauptbahnhof' (Hbf) = main station."
+  "n": "'der Hauptbahnhof' (Hbf) = main station.",
+  "fr": 4.7
  },
  {
   "w": "Wie komme ich zum Zentrum?",
   "e": "How do I get to the centre?",
   "c": "Directions",
   "lvl": "A2",
-  "n": "'zum' = zu dem (dative). 'zur' for feminine destinations."
+  "n": "'zum' = zu dem (dative). 'zur' for feminine destinations.",
+  "fr": 4.7
  },
  {
   "w": "Geradeaus, dann links.",
   "e": "Straight ahead, then left.",
   "c": "Directions",
   "lvl": "A1",
-  "n": "'rechts' = right; 'links' = left; 'geradeaus' = straight on."
+  "n": "'rechts' = right; 'links' = left; 'geradeaus' = straight on.",
+  "fr": 3.6
  },
  {
   "w": "Wie spät ist es?",
   "e": "What time is it?",
   "c": "Small Talk",
   "lvl": "A1",
-  "n": "Also: 'Wie viel Uhr ist es?'"
+  "n": "Also: 'Wie viel Uhr ist es?'",
+  "fr": 4.8
  },
  {
   "w": "Schönes Wochenende!",
   "e": "Have a nice weekend!",
   "c": "Small Talk",
   "lvl": "A2",
-  "n": "Said on Fridays; reply 'Danke, gleichfalls!'"
+  "n": "Said on Fridays; reply 'Danke, gleichfalls!'",
+  "fr": 4.6
  },
  {
   "w": "Viel Spaß!",
@@ -339,21 +384,24 @@
   "c": "Small Talk",
   "lvl": "A1",
   "n": "'Viel Glück!' = Good luck; 'Alles Gute!' = All the best.",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "Ich brauche einen Arzt.",
   "e": "I need a doctor.",
   "c": "Emergencies",
   "lvl": "A2",
-  "n": "Emergency number in Germany: 112."
+  "n": "Emergency number in Germany: 112.",
+  "fr": 4.8
  },
  {
   "w": "Ich fühle mich nicht gut.",
   "e": "I don't feel well.",
   "c": "Emergencies",
   "lvl": "A2",
-  "n": "'sich fühlen' = to feel (reflexive)."
+  "n": "'sich fühlen' = to feel (reflexive).",
+  "fr": 4.6
  },
  {
   "w": "Hilfe!",
@@ -362,14 +410,16 @@
   "lvl": "A2",
   "n": "Shout this in an emergency. 'Rufen Sie die Polizei!' = Call the police!",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "Wie geht es Ihnen?",
   "e": "How are you? (formal)",
   "c": "Introductions",
   "ex": "Guten Tag, Herr Reuter. Wie geht es Ihnen? — Hello, Mr Reuter. How are you?",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.7
  },
  {
   "w": "nicht so gut",
@@ -377,7 +427,8 @@
   "c": "Small Talk",
   "ex": "Wie geht’s? - Nicht so gut. — How are you? – Not so good.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.1
  },
  {
   "w": "Achtung!",
@@ -386,21 +437,24 @@
   "ex": "Achtung! 2 Bücher kosten nur 19,99 Euro. — Attention! 2 books for only 19.99 euros.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "etwas gern(e) machen",
   "e": "to like doing sth.",
   "c": "Small Talk",
   "ex": "Ich schwimme gern. — I like swimming.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.1
  },
  {
   "w": "wie spät?",
   "e": "what time?",
   "c": "Small Talk",
   "ex": "Wie spät ist es? — What time is it?",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.8
  },
  {
   "w": "wie lange?",
@@ -408,7 +462,8 @@
   "c": "Shopping",
   "ex": "Wie lange dauert der Film? — How long is the film?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "wie viel?",
@@ -416,41 +471,47 @@
   "c": "Shopping",
   "ex": "Wie viel kostet ein Kilo Fleisch? — How much is a kilo of meat?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.0
  },
  {
   "w": "viel los sein",
   "e": "to be busy",
   "c": "Small Talk",
   "ex": "Im Büro ist immer viel los. — There is always a lot going on at the office.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.3
  },
  {
   "w": "vom ... bis",
   "e": "from … to",
   "c": "Introductions",
   "ex": "Wir fahren drei Wochen, vom 2. bis zum 23. August. — We are travelling for three weeks, from 2 to 23 August.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 6.1
  },
  {
   "w": "Gute Reise!",
   "e": "Have a good trip!",
   "c": "Small Talk",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.9
  },
  {
   "w": "Frohes neues Jahr!",
   "e": "Happy New Year!",
   "c": "Small Talk",
   "ex": "Viele sagen auch „Frohes neues Jahr!“ — Many people also say “Frohes neues Jahr!”",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 3.6
  },
  {
   "w": "um die Ecke",
   "e": "around the corner",
   "c": "Small Talk",
   "ex": "Das ist gleich hier um die Ecke. — It's just around the corner.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.7
  },
  {
   "w": "zu Fuß (gehen)",
@@ -458,21 +519,24 @@
   "c": "Small Talk",
   "ex": "Ich gehe zu Fuß. — I'm going on foot.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.8
  },
  {
   "w": "Sehr geehrte Frau",
   "e": "Dear Ms",
   "c": "Small Talk",
   "ex": "Sehr geehrte Frau Neuner, — Dear Ms Neuner,",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 3.6
  },
  {
   "w": "Sehr geehrter Herr",
   "e": "Dear Mr",
   "c": "Small Talk",
   "ex": "Sehr geehrter Herr Vogler, — Dear Mr Vogler,",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 3.5
  },
  {
   "w": "Mit freundlichen Grüßen",
@@ -481,7 +545,8 @@
   "ex": "Ich beende den Brief mit „Mit freundlichen Grüßen“. — I end the letter with 'Kind regards'.",
   "lvl": "A1",
   "n": "No comma after the closing in German: 'Mit freundlichen Grüßen' on one line, your name on the next.",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.9
  },
  {
   "w": "Auf Wiederhören!",
@@ -490,7 +555,8 @@
   "ex": "Wir telefonieren morgen noch mal. Auf Wiederhören! — We'll talk on the phone again tomorrow. Goodbye!",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 2.3
  },
  {
   "w": "Gute Besserung!",
@@ -499,14 +565,16 @@
   "ex": "Ich wünsche dir gute Besserung! — I hope you get well soon!",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "hin und her",
   "e": "back and forth",
   "c": "Small Talk",
   "ex": "Bewegt euch hin und her! — Move back and forth!",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.3
  },
  {
   "w": "Einverstanden!",
@@ -515,21 +583,24 @@
   "ex": "Wir treffen uns im Kaufhaus, ok? – Einverstanden! — We'll meet at the department store, OK? – Agreed!",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "hin und zurück",
   "e": "there and back (return)",
   "c": "Small Talk",
   "ex": "Einmal Hamburg, hin und zurück, bitte. — A return ticket to Hamburg, please.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.4
  },
  {
   "w": "gern, lieber, am liebsten",
   "e": "gladly / to like to (comparison)",
   "c": "Small Talk",
   "ex": "Ich helfe Ihnen gern. — I'm happy to help you.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 5.1
  },
  {
   "w": "ein paar",
@@ -537,14 +608,16 @@
   "c": "Small Talk",
   "ex": "Wir fahren ein paar Tage ans Meer. — We're going to the seaside for a few days.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "an sein / aus sein",
   "e": "to be on / off",
   "c": "Small Talk",
   "ex": "Das Licht ist noch an. — The light is still on.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 6.3
  },
  {
   "w": "auf sein",
@@ -553,14 +626,16 @@
   "ex": "Das Fenster ist noch auf. — The window is still open.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 6.3
  },
  {
   "w": "weg sein",
   "e": "to be away / gone",
   "c": "Small Talk",
   "ex": "Herr Meier ist schon weg. — Mr Meier has already left.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 5.7
  },
  {
   "w": "zu sein",
@@ -569,21 +644,24 @@
   "ex": "Die Tür ist zu. — The door is closed.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 6.3
  },
  {
   "w": "verboten sein",
   "e": "to be forbidden",
   "c": "Small Talk",
   "ex": "Rauchen ist hier verboten. — Smoking is forbidden here.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.6
  },
  {
   "w": "dafür/dagegen sein",
   "e": "to be for / against",
   "c": "Understanding",
   "ex": "Ich bin dafür, aber Tom ist dagegen. — I am for it, but Tom is against it.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 5.7
  },
  {
   "w": "erkältet sein",
@@ -592,21 +670,24 @@
   "ex": "Ich bin erkältet und bleibe zu Hause. — I have a cold and am staying home.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.2
  },
  {
   "w": "erlaubt sein",
   "e": "to be allowed",
   "c": "Small Talk",
   "ex": "Parken ist hier erlaubt. — Parking is allowed here.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.7
  },
  {
   "w": "gültig sein",
   "e": "to be valid",
   "c": "Small Talk",
   "ex": "Das Ticket ist einen Monat gültig. — The ticket is valid for one month.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.0
  },
  {
   "w": "leidtun",
@@ -614,14 +695,16 @@
   "c": "Politeness",
   "ex": "Es tut mir leid. — I am sorry.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 2.3
  },
  {
   "w": "recht haben",
   "e": "to be right",
   "c": "Small Talk",
   "ex": "Du hast recht, das ist teuer. — You are right, that is expensive.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 5.6
  },
  {
   "w": "spazieren gehen",
@@ -629,28 +712,32 @@
   "c": "Small Talk",
   "ex": "Wir gehen im Park spazieren. — We are going for a walk in the park.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.0
  },
  {
   "w": "unterwegs sein",
   "e": "to be out / on the way",
   "c": "Directions",
   "ex": "Ich bin gerade unterwegs. — I am on my way right now.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 5.0
  },
  {
   "w": "verabredet sein",
   "e": "to have plans (to meet someone)",
   "c": "Small Talk",
   "ex": "Ich bin heute Abend mit Lisa verabredet. — I am meeting Lisa this evening.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.5
  },
  {
   "w": "Viel Glück!",
   "e": "Good luck!",
   "c": "Politeness",
   "lvl": "A2",
-  "n": "Before an exam, a job interview, etc."
+  "n": "Before an exam, a job interview, etc.",
+  "fr": 5.2
  },
  {
   "w": "Herzlichen Glückwunsch!",
@@ -658,21 +745,24 @@
   "c": "Politeness",
   "ex": "Herzlichen Glückwunsch zum Geburtstag! — Happy birthday!",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.3
  },
  {
   "w": "Keine Ahnung.",
   "e": "No idea.",
   "c": "Small Talk",
   "lvl": "A2",
-  "n": "Casual answer when you don't know something."
+  "n": "Casual answer when you don't know something.",
+  "fr": 5.0
  },
  {
   "w": "Das macht nichts.",
   "e": "That doesn't matter. / No problem.",
   "c": "Small Talk",
   "lvl": "A2",
-  "n": "Reply when someone apologizes."
+  "n": "Reply when someone apologizes.",
+  "fr": 5.9
  },
  {
   "w": "In Ordnung.",
@@ -682,56 +772,64 @@
   "lvl": "A1",
   "n": "Signals agreement.",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "Einen Moment, bitte.",
   "e": "One moment, please.",
   "c": "Politeness",
   "lvl": "A2",
-  "n": "On the phone or at a counter."
+  "n": "On the phone or at a counter.",
+  "fr": 5.1
  },
  {
   "w": "Die Rechnung, bitte!",
   "e": "The bill, please!",
   "c": "Restaurant",
   "lvl": "A2",
-  "n": "Also: 'Wir möchten zahlen, bitte.'"
+  "n": "Also: 'Wir möchten zahlen, bitte.'",
+  "fr": 4.6
  },
  {
   "w": "Ich möchte einen Termin vereinbaren.",
   "e": "I would like to make an appointment.",
   "c": "Politeness",
   "lvl": "A2",
-  "n": "At the doctor's, hairdresser's, or an office."
+  "n": "At the doctor's, hairdresser's, or an office.",
+  "fr": 3.8
  },
  {
   "w": "Wo tut es weh?",
   "e": "Where does it hurt?",
   "c": "Emergencies",
   "lvl": "A2",
-  "n": "Doctor's standard question. Answer: 'Mein Hals tut weh.'"
+  "n": "Doctor's standard question. Answer: 'Mein Hals tut weh.'",
+  "fr": 4.5
  },
  {
   "w": "Ich hätte gern ein Zimmer für zwei Nächte.",
   "e": "I'd like a room for two nights.",
   "c": "Small Talk",
   "lvl": "A2",
-  "n": "Hotel booking phrase; 'hätte gern' = polite would-like."
+  "n": "Hotel booking phrase; 'hätte gern' = polite would-like.",
+  "fr": 4.1
  },
  {
   "w": "Was darf es sein?",
   "e": "What can I get you?",
   "c": "Shopping",
   "lvl": "A2",
-  "n": "Typical question at the bakery or butcher's counter."
+  "n": "Typical question at the bakery or butcher's counter.",
+  "fr": 5.5
  },
  {
   "w": "Sonst noch etwas?",
   "e": "Anything else?",
   "c": "Shopping",
   "lvl": "A2",
-  "n": "Standard follow-up at market stalls; answer: 'Nein, danke, das ist alles.'"
+  "n": "Standard follow-up at market stalls; answer: 'Nein, danke, das ist alles.'",
+  "fr": 5.4
  },
  {
   "w": "Meiner Meinung nach ...",
@@ -739,14 +837,16 @@
   "c": "Opinion & Discussion",
   "ex": "Meiner Meinung nach ist das eine gute Idee. — In my opinion that is a good idea.",
   "lvl": "B1",
-  "n": "B1 exam gold: the verb comes straight after it."
+  "n": "B1 exam gold: the verb comes straight after it.",
+  "fr": 5.1
  },
  {
   "w": "Ich bin der Meinung, dass ...",
   "e": "I am of the opinion that ...",
   "c": "Opinion & Discussion",
   "lvl": "B1",
-  "n": "Introduces an opinion in discussions and essays."
+  "n": "Introduces an opinion in discussions and essays.",
+  "fr": 5.1
  },
  {
   "w": "Ich schlage vor, dass ...",
@@ -754,21 +854,24 @@
   "c": "Opinion & Discussion",
   "ex": "Ich schlage vor, dass wir uns am Freitag treffen. — I suggest that we meet on Friday.",
   "lvl": "B1",
-  "n": "For making suggestions."
+  "n": "For making suggestions.",
+  "fr": 3.9
  },
  {
   "w": "Das kommt nicht in Frage!",
   "e": "That's out of the question!",
   "c": "Opinion & Discussion",
   "lvl": "B1",
-  "n": "Strong refusal."
+  "n": "Strong refusal.",
+  "fr": 5.6
  },
  {
   "w": "Es lohnt sich.",
   "e": "It's worth it.",
   "c": "Idioms & Connectors",
   "lvl": "B1",
-  "n": "'Der Film lohnt sich wirklich!' = The film is really worth seeing."
+  "n": "'Der Film lohnt sich wirklich!' = The film is really worth seeing.",
+  "fr": 4.6
  },
  {
   "w": "auf jeden Fall",
@@ -777,7 +880,8 @@
   "ex": "Kommst du mit? – Auf jeden Fall! — Are you coming? – Definitely!",
   "lvl": "B1",
   "n": "Opposite: auf keinen Fall.",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 5.5
  },
  {
   "w": "auf keinen Fall",
@@ -787,7 +891,8 @@
   "lvl": "B1",
   "n": "A strong refusal.",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.5
  },
  {
   "w": "vor allem",
@@ -795,7 +900,8 @@
   "c": "Idioms & Connectors",
   "ex": "Ich mag deutsche Städte, vor allem München. — I like German cities, above all Munich.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "unter anderem",
@@ -803,49 +909,56 @@
   "c": "Idioms & Connectors",
   "ex": "Wir haben unter anderem über Politik gesprochen. — Among other things, we talked about politics.",
   "lvl": "B1",
-  "n": "Abbreviated 'u. a.'"
+  "n": "Abbreviated 'u. a.'",
+  "fr": 5.1
  },
  {
   "w": "in der Regel",
   "e": "as a rule / usually",
   "c": "Idioms & Connectors",
   "ex": "In der Regel arbeite ich bis 17 Uhr. — As a rule I work until 5 p.m.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.0
  },
  {
   "w": "im Vergleich zu",
   "e": "compared to",
   "c": "Idioms & Connectors",
   "ex": "Im Vergleich zu Berlin ist München teuer. — Compared to Berlin, Munich is expensive.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.0
  },
  {
   "w": "im Gegensatz zu",
   "e": "in contrast to",
   "c": "Idioms & Connectors",
   "ex": "Im Gegensatz zu mir mag er keinen Sport. — Unlike me, he doesn't like sport.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.8
  },
  {
   "w": "sich Gedanken machen",
   "e": "to think about / to worry",
   "c": "Idioms & Connectors",
   "ex": "Mach dir keine Gedanken! — Don't worry!",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.0
  },
  {
   "w": "Ich mache mir Sorgen um ...",
   "e": "I'm worried about ...",
   "c": "Opinion & Discussion",
   "ex": "Ich mache mir Sorgen um meine Prüfung. — I'm worried about my exam.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.0
  },
  {
   "w": "Könnten Sie mir bitte helfen?",
   "e": "Could you please help me?",
   "c": "Politeness",
   "lvl": "B1",
-  "n": "Konjunktiv II politeness — more polite than 'Können Sie ...?'"
+  "n": "Konjunktiv II politeness — more polite than 'Können Sie ...?'",
+  "fr": 5.2
  },
  {
   "w": "Wie wäre es mit ...?",
@@ -853,21 +966,24 @@
   "c": "Opinion & Discussion",
   "ex": "Wie wäre es mit einem Spaziergang? — How about a walk?",
   "lvl": "B1",
-  "n": "For making suggestions."
+  "n": "For making suggestions.",
+  "fr": 5.8
  },
  {
   "w": "Ich habe vor, ... zu ...",
   "e": "I plan to ...",
   "c": "Opinion & Discussion",
   "ex": "Ich habe vor, im Sommer nach Italien zu fahren. — I plan to go to Italy in the summer.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 6.3
  },
  {
   "w": "Im Großen und Ganzen ...",
   "e": "On the whole ...",
   "c": "Idioms & Connectors",
   "ex": "Im Großen und Ganzen bin ich zufrieden. — On the whole I'm satisfied.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.4
  },
  {
   "w": "Ich bin dran.",
@@ -875,7 +991,8 @@
   "c": "Small Talk",
   "ex": "Du bist dran! — It's your turn!",
   "lvl": "A2",
-  "n": "Common at the counter, in queues and in games."
+  "n": "Common at the counter, in queues and in games.",
+  "fr": 4.9
  },
  {
   "w": "Verzeihung!",
@@ -883,14 +1000,16 @@
   "c": "Politeness",
   "lvl": "A2",
   "n": "Slightly more formal than Entschuldigung; you hear it from older speakers.",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.5
  },
  {
   "w": "Ich muss gehen.",
   "e": "I have to go.",
   "c": "Small Talk",
   "ex": "Tut mir leid, ich muss gehen. — Sorry, I have to go.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.7
  },
  {
   "w": "Mir geht's nicht gut.",
@@ -898,7 +1017,8 @@
   "c": "Small Talk",
   "ex": "Wie geht's? – Mir geht's nicht so gut. — How are you? – I'm not doing so well.",
   "lvl": "A1",
-  "n": "Note the dative: MIR geht es gut."
+  "n": "Note the dative: MIR geht es gut.",
+  "fr": 5.7
  },
  {
   "w": "Wollen wir …?",
@@ -906,56 +1026,64 @@
   "c": "Small Talk",
   "ex": "Wollen wir einen Kaffee trinken? — Shall we get a coffee?",
   "lvl": "A2",
-  "n": "The standard way to suggest something."
+  "n": "The standard way to suggest something.",
+  "fr": 5.7
  },
  {
   "w": "Wie interessant!",
   "e": "How interesting!",
   "c": "Small Talk",
   "lvl": "A1",
-  "n": "An easy reaction that keeps a conversation going."
+  "n": "An easy reaction that keeps a conversation going.",
+  "fr": 4.8
  },
  {
   "w": "Wie lästig!",
   "e": "How annoying!",
   "c": "Small Talk",
   "ex": "Der Zug fällt schon wieder aus? Wie lästig! — The train is cancelled again? How annoying!",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.5
  },
  {
   "w": "Wie schade!",
   "e": "What a pity!",
   "c": "Small Talk",
   "ex": "Du kannst nicht kommen? Wie schade! — You can't come? What a pity!",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.8
  },
  {
   "w": "Wie schön!",
   "e": "How lovely!",
   "c": "Small Talk",
   "ex": "Ihr heiratet? Wie schön! — You're getting married? How lovely!",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.5
  },
  {
   "w": "Möchtest du ins Kino gehen?",
   "e": "Would you like to go to the cinema?",
   "c": "Small Talk",
   "lvl": "A1",
-  "n": "The polite invitation pattern: Möchtest du + activity + infinitive?"
+  "n": "The polite invitation pattern: Möchtest du + activity + infinitive?",
+  "fr": 4.5
  },
  {
   "w": "Danke, aber da kann ich nicht. Machen wir es an einem anderen Tag?",
   "e": "Thanks, but I can't then. Shall we do it another day?",
   "c": "Politeness",
   "lvl": "A2",
-  "n": "A soft refusal that keeps the door open — very German in tone."
+  "n": "A soft refusal that keeps the door open — very German in tone.",
+  "fr": 5.6
  },
  {
   "w": "Welche Größe?",
   "e": "What size?",
   "c": "Shopping",
   "ex": "Welche Größe haben Sie? – Größe 42, bitte. — What size are you? – Size 42, please.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.9
  },
  {
   "w": "Es passt nicht.",
@@ -963,21 +1091,24 @@
   "c": "Shopping",
   "ex": "Die Hose passt mir nicht. — The trousers don't fit me.",
   "lvl": "A2",
-  "n": "'passen' takes the dative."
+  "n": "'passen' takes the dative.",
+  "fr": 5.0
  },
  {
   "w": "Diese Farbe steht dir gut.",
   "e": "That colour suits you.",
   "c": "Shopping",
   "lvl": "A2",
-  "n": "'stehen' + Dativ = to suit someone. Das Kleid steht dir gut."
+  "n": "'stehen' + Dativ = to suit someone. Das Kleid steht dir gut.",
+  "fr": 4.7
  },
  {
   "w": "im Sonderangebot kaufen",
   "e": "to buy on special offer",
   "c": "Shopping",
   "ex": "Ich habe den Kaffee im Sonderangebot gekauft. — I bought the coffee on special offer.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.0
  },
  {
   "w": "Geld ausgeben",
@@ -985,21 +1116,24 @@
   "c": "Shopping",
   "ex": "Ich gebe zu viel Geld für Bücher aus. — I spend too much money on books.",
   "lvl": "A2",
-  "n": "Separable: ausgeben."
+  "n": "Separable: ausgeben.",
+  "fr": 4.1
  },
  {
   "w": "Geld zurückbekommen",
   "e": "to get money back",
   "c": "Shopping",
   "ex": "Kann ich mein Geld zurückbekommen? — Can I get my money back?",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.1
  },
  {
   "w": "Wie viel kostet das?",
   "e": "How much does that cost?",
   "c": "Shopping",
   "lvl": "A1",
-  "n": "Was kostet das? works just as well."
+  "n": "Was kostet das? works just as well.",
+  "fr": 4.7
  },
  {
   "w": "Hunger haben",
@@ -1007,7 +1141,8 @@
   "c": "Restaurant",
   "ex": "Ich habe Hunger. — I'm hungry.",
   "lvl": "A1",
-  "n": "German 'has' hunger rather than 'being' hungry."
+  "n": "German 'has' hunger rather than 'being' hungry.",
+  "fr": 4.5
  },
  {
   "w": "Durst haben",
@@ -1015,28 +1150,32 @@
   "c": "Restaurant",
   "ex": "Hast du Durst? — Are you thirsty?",
   "lvl": "A1",
-  "n": "Also 'durstig sein'."
+  "n": "Also 'durstig sein'.",
+  "fr": 3.7
  },
  {
   "w": "zu Mittag essen",
   "e": "to have lunch",
   "c": "Restaurant",
   "ex": "Wir essen um zwölf zu Mittag. — We have lunch at twelve.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.3
  },
  {
   "w": "zu Abend essen",
   "e": "to have dinner",
   "c": "Restaurant",
   "ex": "Wann essen wir zu Abend? — When are we having dinner?",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.3
  },
  {
   "w": "eine Diät machen",
   "e": "to go on a diet",
   "c": "Small Talk",
   "ex": "Ich mache gerade eine Diät. — I'm on a diet at the moment.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.9
  },
  {
   "w": "Kopfschmerzen haben",
@@ -1044,28 +1183,32 @@
   "c": "Emergencies",
   "ex": "Ich habe Kopfschmerzen. — I have a headache.",
   "lvl": "A1",
-  "n": "Same pattern: Bauchschmerzen, Zahnschmerzen, Rückenschmerzen."
+  "n": "Same pattern: Bauchschmerzen, Zahnschmerzen, Rückenschmerzen.",
+  "fr": 4.0
  },
  {
   "w": "Magenschmerzen haben",
   "e": "to have stomach ache",
   "c": "Emergencies",
   "ex": "Seit gestern habe ich Magenschmerzen. — I've had stomach ache since yesterday.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 2.9
  },
  {
   "w": "Zahnschmerzen haben",
   "e": "to have toothache",
   "c": "Emergencies",
   "ex": "Ich habe Zahnschmerzen und brauche einen Termin. — I have toothache and need an appointment.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 2.9
  },
  {
   "w": "Fieber haben",
   "e": "to have a fever",
   "c": "Emergencies",
   "ex": "Das Kind hat Fieber. — The child has a fever.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.1
  },
  {
   "w": "eine Erkältung haben",
@@ -1073,14 +1216,16 @@
   "c": "Emergencies",
   "ex": "Ich habe eine Erkältung. — I have a cold.",
   "lvl": "A2",
-  "n": "Also 'erkältet sein'."
+  "n": "Also 'erkältet sein'.",
+  "fr": 3.7
  },
  {
   "w": "die Grippe haben",
   "e": "to have the flu",
   "c": "Emergencies",
   "ex": "Sie hat die Grippe und bleibt zu Hause. — She has the flu and is staying home.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.7
  },
  {
   "w": "eine Allergie gegen etwas haben",
@@ -1088,7 +1233,8 @@
   "c": "Emergencies",
   "ex": "Ich habe eine Allergie gegen Nüsse. — I'm allergic to nuts.",
   "lvl": "A2",
-  "n": "Also 'allergisch gegen + Akk sein'."
+  "n": "Also 'allergisch gegen + Akk sein'.",
+  "fr": 3.5
  },
  {
   "w": "sich das Bein brechen",
@@ -1096,42 +1242,48 @@
   "c": "Emergencies",
   "ex": "Er hat sich das Bein gebrochen. — He broke his leg.",
   "lvl": "A2",
-  "n": "German uses sich + dative, not a possessive."
+  "n": "German uses sich + dative, not a possessive.",
+  "fr": 4.3
  },
  {
   "w": "ins Fitnessstudio gehen",
   "e": "to go to the gym",
   "c": "Small Talk",
   "ex": "Ich gehe dreimal pro Woche ins Fitnessstudio. — I go to the gym three times a week.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.6
  },
  {
   "w": "tief einatmen",
   "e": "to take a deep breath",
   "c": "Small Talk",
   "ex": "Um sich zu beruhigen, soll man tief einatmen. — To calm down you should take a deep breath.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.3
  },
  {
   "w": "eine Brille tragen",
   "e": "to wear glasses",
   "c": "Small Talk",
   "ex": "Ich trage seit meiner Kindheit eine Brille. — I've worn glasses since childhood.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.2
  },
  {
   "w": "eine Glatze haben",
   "e": "to be bald",
   "c": "Small Talk",
   "ex": "Mein Onkel hat eine Glatze. — My uncle is bald.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.5
  },
  {
   "w": "den Bus nehmen",
   "e": "to take the bus",
   "c": "Directions",
   "ex": "Nimm den Bus 54 bis zum Marienplatz. — Take bus 54 to Marienplatz.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.7
  },
  {
   "w": "mit dem Bus fahren",
@@ -1139,70 +1291,80 @@
   "c": "Directions",
   "ex": "Ich fahre jeden Tag mit dem Bus. — I go by bus every day.",
   "lvl": "A1",
-  "n": "'mit' + Dativ for all means of transport."
+  "n": "'mit' + Dativ for all means of transport.",
+  "fr": 4.7
  },
  {
   "w": "die Straße überqueren",
   "e": "to cross the road",
   "c": "Directions",
   "ex": "Überqueren Sie die Straße an der Ampel. — Cross the road at the traffic lights.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.7
  },
  {
   "w": "immer geradeaus",
   "e": "straight ahead",
   "c": "Directions",
   "ex": "Gehen Sie immer geradeaus, dann rechts. — Keep going straight ahead, then right.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 3.6
  },
  {
   "w": "eine Wanderung machen",
   "e": "to go for a hike",
   "c": "Small Talk",
   "ex": "Am Sonntag machen wir eine Wanderung in den Bergen. — On Sunday we're going on a hike in the mountains.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.9
  },
  {
   "w": "den Tisch decken",
   "e": "to set the table",
   "c": "Small Talk",
   "ex": "Kannst du bitte den Tisch decken? — Can you set the table, please?",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.3
  },
  {
   "w": "den Tisch abräumen",
   "e": "to clear the table",
   "c": "Small Talk",
   "ex": "Nach dem Essen räume ich den Tisch ab. — I clear the table after the meal.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 2.9
  },
  {
   "w": "den Müll wegbringen",
   "e": "to take out the rubbish",
   "c": "Small Talk",
   "ex": "Bringst du bitte den Müll weg? — Will you take the rubbish out, please?",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 2.6
  },
  {
   "w": "das Haus aufräumen",
   "e": "to tidy the house",
   "c": "Small Talk",
   "ex": "Samstags räume ich das Haus auf. — I tidy the house on Saturdays.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 3.7
  },
  {
   "w": "Wäsche waschen",
   "e": "to do the laundry",
   "c": "Small Talk",
   "ex": "Ich muss noch Wäsche waschen. — I still need to do the laundry.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.0
  },
  {
   "w": "die Gartenarbeit machen",
   "e": "to do the gardening",
   "c": "Small Talk",
   "ex": "Mein Vater macht am Wochenende Gartenarbeit. — My father does the gardening at the weekend.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.1
  },
  {
   "w": "sich die Zähne putzen",
@@ -1210,28 +1372,32 @@
   "c": "Small Talk",
   "ex": "Ich putze mir zweimal am Tag die Zähne. — I brush my teeth twice a day.",
   "lvl": "A1",
-  "n": "Dative reflexive: mir."
+  "n": "Dative reflexive: mir.",
+  "fr": 4.0
  },
  {
   "w": "sich die Haare kämmen",
   "e": "to comb one's hair",
   "c": "Small Talk",
   "ex": "Kämm dir bitte die Haare. — Comb your hair, please.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.0
  },
  {
   "w": "sich das Gesicht waschen",
   "e": "to wash one's face",
   "c": "Small Talk",
   "ex": "Ich wasche mir morgens das Gesicht mit kaltem Wasser. — I wash my face with cold water in the morning.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.2
  },
  {
   "w": "Fotos machen",
   "e": "to take photos",
   "c": "Small Talk",
   "ex": "Darf ich hier Fotos machen? — May I take photos here?",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.9
  },
  {
   "w": "Klavier spielen",
@@ -1239,42 +1405,48 @@
   "c": "Small Talk",
   "ex": "Ich spiele seit zehn Jahren Klavier. — I have played the piano for ten years.",
   "lvl": "A1",
-  "n": "Instruments take no article after spielen: Gitarre, Geige, Schlagzeug, Flöte, Trompete spielen."
+  "n": "Instruments take no article after spielen: Gitarre, Geige, Schlagzeug, Flöte, Trompete spielen.",
+  "fr": 4.2
  },
  {
   "w": "auf ein Konzert gehen",
   "e": "to go to a concert",
   "c": "Small Talk",
   "ex": "Wir gehen am Freitag auf ein Konzert. — We're going to a concert on Friday.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.6
  },
  {
   "w": "ins Theater gehen",
   "e": "to go to the theatre",
   "c": "Small Talk",
   "ex": "Meine Eltern gehen oft ins Theater. — My parents often go to the theatre.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.7
  },
  {
   "w": "Musik über Kopfhörer hören",
   "e": "to listen to music on headphones",
   "c": "Small Talk",
   "ex": "Unterwegs höre ich Musik über Kopfhörer. — I listen to music on headphones when I'm out and about.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.9
  },
  {
   "w": "ein Tor schießen",
   "e": "to score a goal",
   "c": "Small Talk",
   "ex": "Er hat in der letzten Minute ein Tor geschossen. — He scored a goal in the last minute.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.4
  },
  {
   "w": "eine Medaille gewinnen",
   "e": "to win a medal",
   "c": "Small Talk",
   "ex": "Sie hat bei den Meisterschaften eine Medaille gewonnen. — She won a medal at the championships.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.0
  },
  {
   "w": "Schlittschuh laufen",
@@ -1282,7 +1454,8 @@
   "c": "Small Talk",
   "ex": "Im Winter laufen wir Schlittschuh. — In winter we go ice skating.",
   "lvl": "A2",
-  "n": "Like Ski fahren and Rad fahren: two words, no article."
+  "n": "Like Ski fahren and Rad fahren: two words, no article.",
+  "fr": 2.7
  },
  {
   "w": "befördert werden",
@@ -1290,7 +1463,8 @@
   "c": "Opinion & Discussion",
   "ex": "Sie ist letztes Jahr befördert worden. — She was promoted last year.",
   "lvl": "B1",
-  "n": "Passive perfect: worden, not geworden."
+  "n": "Passive perfect: worden, not geworden.",
+  "fr": 4.0
  },
  {
   "w": "entlassen werden",
@@ -1298,21 +1472,24 @@
   "c": "Opinion & Discussion",
   "lvl": "B1",
   "n": "Passive: werden + Partizip II.",
-  "ex": "Viele Kollegen wurden entlassen. — Many colleagues were let go."
+  "ex": "Viele Kollegen wurden entlassen. — Many colleagues were let go.",
+  "fr": 4.4
  },
  {
   "w": "in Rente gehen",
   "e": "to retire",
   "c": "Opinion & Discussion",
   "ex": "Mein Vater geht nächstes Jahr in Rente. — My father retires next year.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.4
  },
  {
   "w": "eine Stelle suchen",
   "e": "to look for a job",
   "c": "Opinion & Discussion",
   "ex": "Ich suche eine Stelle als Ingenieur. — I'm looking for a job as an engineer.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 5.2
  },
  {
   "w": "Fragen stellen",
@@ -1320,14 +1497,16 @@
   "c": "Understanding",
   "ex": "Bitte stellen Sie Fragen, wenn etwas unklar ist. — Please ask questions if anything is unclear.",
   "lvl": "A2",
-  "n": "'eine Frage stellen', never 'Fragen machen'."
+  "n": "'eine Frage stellen', never 'Fragen machen'.",
+  "fr": 5.4
  },
  {
   "w": "an Gott glauben",
   "e": "to believe in God",
   "c": "Opinion & Discussion",
   "lvl": "B1",
-  "n": "'glauben an + Akkusativ' — a fixed preposition worth learning as a chunk."
+  "n": "'glauben an + Akkusativ' — a fixed preposition worth learning as a chunk.",
+  "fr": 5.1
  },
  {
   "w": "Ich interessiere mich für …",
@@ -1335,7 +1514,8 @@
   "c": "Opinion & Discussion",
   "ex": "Ich interessiere mich für Musik, besonders für Rockmusik. — I'm interested in music, especially rock music.",
   "lvl": "A2",
-  "n": "Always 'für + Akkusativ'."
+  "n": "Always 'für + Akkusativ'.",
+  "fr": 3.5
  },
  {
   "w": "Ich träume davon, …",
@@ -1343,7 +1523,8 @@
   "c": "Opinion & Discussion",
   "ex": "Ich träume davon, am Meer zu leben. — I dream of living by the sea.",
   "lvl": "B1",
-  "n": "The da-word announces the zu-clause."
+  "n": "The da-word announces the zu-clause.",
+  "fr": 4.4
  },
  {
   "w": "Um gesund zu bleiben, soll man …",
@@ -1351,7 +1532,8 @@
   "c": "Opinion & Discussion",
   "ex": "Um gesund zu bleiben, soll man regelmäßig Sport treiben und genug schlafen. — To stay healthy, you should exercise regularly and sleep enough.",
   "lvl": "B1",
-  "n": "A ready-made B1 opening."
+  "n": "A ready-made B1 opening.",
+  "fr": 4.6
  },
  {
   "w": "Ich bevorzuge …, weil …",
@@ -1359,21 +1541,24 @@
   "c": "Opinion & Discussion",
   "ex": "Ich bevorzuge Komödien, weil sie mich zum Lachen bringen. — I prefer comedies because they make me laugh.",
   "lvl": "B1",
-  "n": "Remember: weil sends the verb to the end."
+  "n": "Remember: weil sends the verb to the end.",
+  "fr": 3.5
  },
  {
   "w": "Der Film hat mir gut gefallen.",
   "e": "I liked the film.",
   "c": "Opinion & Discussion",
   "lvl": "A2",
-  "n": "'gefallen' takes the dative — the film pleases ME. Never 'Ich habe den Film gefallen.'"
+  "n": "'gefallen' takes the dative — the film pleases ME. Never 'Ich habe den Film gefallen.'",
+  "fr": 5.0
  },
  {
   "w": "Wir müssen die Umwelt schützen.",
   "e": "We have to protect the environment.",
   "c": "Opinion & Discussion",
   "lvl": "B1",
-  "n": "A reliable B1 opinion sentence — pairs well with 'den Müll trennen' and 'Energie sparen'."
+  "n": "A reliable B1 opinion sentence — pairs well with 'den Müll trennen' and 'Energie sparen'.",
+  "fr": 4.6
  },
  {
   "w": "den Müll trennen",
@@ -1381,7 +1566,8 @@
   "c": "Opinion & Discussion",
   "ex": "In Deutschland muss man den Müll trennen. — In Germany you have to separate your rubbish.",
   "lvl": "B1",
-  "n": "Papier, Bio, Restmüll and the Gelber Sack."
+  "n": "Papier, Bio, Restmüll and the Gelber Sack.",
+  "fr": 4.3
  },
  {
   "w": "sparsam mit etwas umgehen",
@@ -1389,7 +1575,8 @@
   "c": "Opinion & Discussion",
   "ex": "Man soll sparsam mit Wasser und Strom umgehen. — You should use water and electricity sparingly.",
   "lvl": "B1",
-  "n": "'umgehen mit + Dativ', separable."
+  "n": "'umgehen mit + Dativ', separable.",
+  "fr": 3.5
  },
  {
   "w": "Es ist notwendig, … zu …",
@@ -1397,14 +1584,16 @@
   "c": "Opinion & Discussion",
   "ex": "Es ist notwendig, einen Regenschirm mitzunehmen. — It is necessary to take an umbrella.",
   "lvl": "B1",
-  "n": "Note the zu inside the separable verb."
+  "n": "Note the zu inside the separable verb.",
+  "fr": 4.7
  },
  {
   "w": "Ich habe es satt.",
   "e": "I'm fed up with it.",
   "c": "Idioms & Connectors",
   "ex": "Ich habe es satt, jeden Tag Prüfungen zu schreiben. — I'm fed up with sitting exams every day.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.1
  },
  {
   "w": "in der Zwischenzeit",
@@ -1412,7 +1601,8 @@
   "c": "Idioms & Connectors",
   "ex": "In der Zwischenzeit kannst du schon anfangen. — In the meantime you can already start.",
   "lvl": "B1",
-  "n": "Also: mittlerweile, inzwischen."
+  "n": "Also: mittlerweile, inzwischen.",
+  "fr": 3.9
  },
  {
   "w": "ab und zu",
@@ -1422,13 +1612,15 @@
   "lvl": "A2",
   "n": "Counts as position 1.",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 6.0
  },
  {
   "w": "eine Menge",
   "e": "a lot of",
   "c": "Idioms & Connectors",
   "ex": "Ich habe eine Menge zu tun. — I have a lot to do.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 5.1
  }
 ]

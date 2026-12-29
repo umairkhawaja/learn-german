@@ -61,7 +61,7 @@ export function QuizView({ cat, activeCat, setActiveCat, progress, write, levelF
       </div>
       <Segmented soft scroll label="Question type" value={modeDef.id} onChange={setMode} options={cat.modes.map((m) => ({ value: m.id, label: m.label }))} />
       <div className="row" style={{ marginTop: 10, justifyContent: "space-between", flexWrap: "nowrap" }}>
-        <span className="note">{due.length} due, {fresh.length.toLocaleString()} new{resting.length > 0 && `, ${resting.length} resting`}</span>
+        <span className="note">{due.length} due, {fresh.length.toLocaleString()} new, most useful first{resting.length > 0 && `, ${resting.length} resting`}</span>
         {(weakCount > 0 || focusWeak) && (
           <button type="button" className="chip" aria-pressed={focusWeak} onClick={() => setFocusWeak(!focusWeak)}>Weak words ({weakCount})</button>
         )}

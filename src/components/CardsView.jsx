@@ -1,8 +1,7 @@
 // ── Cards: the default practice mode ──────────────────────────
 // A flashcard deck drawn across nouns, verbs, adjectives and grammar at once
-// (engine/quiz.pickMixedDeck): due words first, then new ones with the
-// essential words ahead, so a deck spans the level instead of walking one data
-// file from the top. Cards write into the shared progress map under each
+// (engine/quiz.pickMixedDeck): due words first, then new ones, each with the
+// most used and most important words ahead (engine/quiz.usefulness). Cards write into the shared progress map under each
 // word's own category id, so practice here counts in Quiz, Words and Progress.
 //
 // A card marked "Again" comes back later in the same deck until it is known

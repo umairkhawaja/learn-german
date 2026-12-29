@@ -34,7 +34,8 @@
   },
   "n": "Irregular: e→i (du sprichst, er spricht). 'sprechen mit jemandem über etwas (Akk)'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.7
  },
  {
   "w": "denken",
@@ -71,7 +72,8 @@
   },
   "n": "Mixed verb (dachte, gedacht). 'denken an + Akk' = to think of / about.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.8
  },
  {
   "w": "beginnen",
@@ -108,7 +110,8 @@
   },
   "n": "Irregular (begann, begonnen). 'beginnen mit + Dativ' or 'beginnen zu + infinitive'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "machen",
@@ -145,7 +148,8 @@
   },
   "n": "The all-purpose verb for 'do/make'. Countless idioms: 'Das macht nichts' (it doesn't matter), 'Mach schnell!' (hurry up).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.4
  },
  {
   "w": "bleiben",
@@ -183,7 +187,8 @@
   "n": "Irregular (blieb, geblieben); takes 'sein' in the Perfekt even though there's no movement.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.8
  },
  {
   "w": "nennen",
@@ -220,7 +225,8 @@
   },
   "n": "Mixed verb (nannte, genannt). 'jemanden/etwas X nennen' = to call / name.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.5
  },
  {
   "w": "gehen",
@@ -257,7 +263,8 @@
   },
   "n": "Irregular (ging, gegangen); 'sein' in the Perfekt.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.3
  },
  {
   "w": "laufen",
@@ -294,7 +301,8 @@
   },
   "n": "Irregular: a→äu (du läufst); 'sein' in the Perfekt. Means 'to run/walk' or 'to work/run' (machines).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "lassen",
@@ -331,7 +339,8 @@
   },
   "n": "Irregular: a→ä (du lässt). Also 'etwas machen lassen' = to have something done.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 6.1
  },
  {
   "w": "heißen",
@@ -368,7 +377,8 @@
   },
   "n": "Irregular (hieß, geheißen). Means 'to be called / named'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.7
  },
  {
   "w": "stellen",
@@ -405,7 +415,8 @@
   },
   "n": "'stellen' = to put upright (vs 'legen' = to lay flat). 'eine Frage stellen' = to ask a question. Pairs with the position verb 'stehen'.",
   "lvl": "A1",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.8
  },
  {
   "w": "fragen",
@@ -442,7 +453,8 @@
   },
   "n": "'fragen nach + Dativ' = to ask about/for. Takes the Akkusativ for the person: jemanden fragen.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.7
  },
  {
   "w": "verstehen",
@@ -479,7 +491,8 @@
   },
   "n": "Irregular (verstand, verstanden). 'ver-' is inseparable, so there's no -ge- in the participle.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "leben",
@@ -516,7 +529,8 @@
   },
   "n": "'leben' = to be alive / live (in a general sense); 'wohnen' = to reside at a specific address.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.9
  },
  {
   "w": "arbeiten",
@@ -554,7 +568,8 @@
   "n": "'arbeiten bei + Dativ' (an employer), 'arbeiten als' (a role), 'arbeiten an + Dativ' (a project). Stem ends in -t, so +e: du arbeitest.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.6
  },
  {
   "w": "fallen",
@@ -592,7 +607,8 @@
   "n": "Irregular: a→ä (du fällst); 'sein' in the Perfekt (change of position).",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.6
  },
  {
   "w": "mögen",
@@ -629,7 +645,8 @@
   },
   "n": "Irregular modal (mochte, gemocht). 'mögen' = to like; 'möchten' is its polite subjunctive (would like).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.5
  },
  {
   "w": "tun",
@@ -666,7 +683,8 @@
   },
   "n": "Irregular (tat, getan). Often colloquial for 'machen'; 'jemandem leidtun/wehtun'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.9
  },
  {
   "w": "können",
@@ -703,7 +721,8 @@
   },
   "n": "Irregular modal (ich kann, du kannst; konnte, gekonnt). With another verb the Perfekt uses a double infinitive: 'hat ... können'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.7
  },
  {
   "w": "halten",
@@ -741,7 +760,8 @@
   "n": "Irregular: a→ä (du hältst). Means 'to hold' or 'to stop'. 'halten von + Dativ' = to think of.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.8
  },
  {
   "w": "spielen",
@@ -778,7 +798,8 @@
   },
   "n": "Used for games, sports, instruments and acting: 'Fußball/Klavier/Theater spielen'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.8
  },
  {
   "w": "sagen",
@@ -815,7 +836,8 @@
   },
   "n": "'jemandem etwas sagen' (Dativ + Akk). 'sagen zu' = to say to/about. Very common: 'Wie sagt man...?' = How do you say...?",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.2
  },
  {
   "w": "legen",
@@ -852,7 +874,8 @@
   },
   "n": "'legen' = to lay flat (vs 'stellen' = to stand up). 'sich legen' = to lie down. Pairs with 'liegen' (to be lying).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "folgen",
@@ -888,7 +911,8 @@
    "sie": "sind gefolgt"
   },
   "n": "Takes the Dativ: 'jemandem folgen'. Uses 'sein' in the Perfekt (movement).",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.5
  },
  {
   "w": "stehen",
@@ -925,7 +949,8 @@
   },
   "n": "Irregular (stand, gestanden). In the south of Germany and Austria the Perfekt can take 'sein'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.0
  },
  {
   "w": "haben",
@@ -961,7 +986,8 @@
    "sie": "haben gehabt"
   },
   "n": "Irregular (du hast, er hat; hatte, gehabt). The key auxiliary for the Perfekt of most verbs.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 7.0
  },
  {
   "w": "lernen",
@@ -998,7 +1024,8 @@
   },
   "n": "'lernen' = to learn / study (school subjects, skills); 'studieren' = to study at university.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "brauchen",
@@ -1036,7 +1063,8 @@
   "n": "Takes the Akkusativ. Colloquially also 'brauchen + zu + infinitive' (Du brauchst nicht zu kommen = you don't need to come).",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.7
  },
  {
   "w": "liegen",
@@ -1073,7 +1101,8 @@
   },
   "n": "Irregular (lag, gelegen). Position verb: 'liegen' (to lie) vs 'legen' (to lay / put).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.8
  },
  {
   "w": "wissen",
@@ -1111,7 +1140,8 @@
   "n": "Irregular (ich weiß, du weißt; wusste, gewusst). 'wissen' = to know a fact; 'kennen' = to be familiar with.",
   "lvl": "A1",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 6.1
  },
  {
   "w": "werden",
@@ -1149,7 +1179,8 @@
   "n": "Irregular (du wirst, er wird; wurde, geworden); 'sein' in the Perfekt. Also forms the future and the passive.",
   "lvl": "A1",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 7.0
  },
  {
   "w": "glauben",
@@ -1187,7 +1218,8 @@
   "n": "'jemandem glauben' (believe a person, Dativ); 'glauben an + Akk' = to believe in.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.7
  },
  {
   "w": "lesen",
@@ -1224,7 +1256,8 @@
   },
   "n": "Irregular: e→ie (du liest, er liest; las, gelesen).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "führen",
@@ -1261,7 +1294,8 @@
   },
   "n": "'führen zu + Dativ' = to lead to. Also 'ein Gespräch führen' = to hold a conversation.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.7
  },
  {
   "w": "setzen",
@@ -1299,7 +1333,8 @@
   "n": "'sich setzen' = to sit down (the action); 'sitzen' = to be sitting (the state). 'setzen' = to set/place.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.6
  },
  {
   "w": "hören",
@@ -1336,7 +1371,8 @@
   },
   "n": "'hören' = to hear/listen; 'zuhören' (+ Dativ) = to listen attentively. 'hören von' = to hear from/about.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.8
  },
  {
   "w": "sein",
@@ -1373,7 +1409,8 @@
   },
   "n": "Highly irregular (ich bin, du bist, er ist; war, gewesen); its own Perfekt takes 'sein'. The most important verb to learn.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 7.4
  },
  {
   "w": "müssen",
@@ -1410,7 +1447,8 @@
   },
   "n": "Irregular modal (ich muss, du musst; musste). Double infinitive in the Perfekt: 'hat ... müssen'. 'nicht müssen' = don't have to.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.4
  },
  {
   "w": "sehen",
@@ -1447,7 +1485,8 @@
   },
   "n": "Irregular: e→ie (du siehst, er sieht; sah, gesehen).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.2
  },
  {
   "w": "wollen",
@@ -1484,7 +1523,8 @@
   },
   "n": "Irregular modal (ich will, du willst; wollte). Double infinitive in the Perfekt. Expresses intention.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.3
  },
  {
   "w": "kaufen",
@@ -1521,7 +1561,8 @@
   },
   "n": "Buy a specific item; for grocery shopping use 'einkaufen'. 'sich (Dativ) etwas kaufen' = to buy oneself something.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "sollen",
@@ -1558,7 +1599,8 @@
   },
   "n": "Modal (sollte, gesollt). Expresses obligation or 'is supposed to'. Double infinitive in the Perfekt.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.3
  },
  {
   "w": "finden",
@@ -1595,7 +1637,8 @@
   },
   "n": "Irregular (fand, gefunden). Also 'to think / find': 'Ich finde das gut.'",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.1
  },
  {
   "w": "dürfen",
@@ -1633,7 +1676,8 @@
   "n": "Irregular modal (ich darf, du darfst; durfte). Expresses permission. 'nicht dürfen' = must not.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.8
  },
  {
   "w": "bringen",
@@ -1671,7 +1715,8 @@
   "n": "Mixed verb (brachte, gebracht). 'jemandem etwas bringen' (Dativ + Akk). 'bringen' = to bring/take to where the listener is.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.8
  },
  {
   "w": "geben",
@@ -1708,7 +1753,8 @@
   },
   "n": "Irregular: e→i (du gibst, er gibt; gab, gegeben). 'es gibt + Akk' = there is / are.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.3
  },
  {
   "w": "nehmen",
@@ -1745,7 +1791,8 @@
   },
   "n": "Irregular: e→i with a stem change (du nimmst, er nimmt; nahm, genommen).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.9
  },
  {
   "w": "schreiben",
@@ -1782,7 +1829,8 @@
   },
   "n": "Irregular (schrieb, geschrieben). 'schreiben an + Akk' = to write to.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "kommen",
@@ -1819,7 +1867,8 @@
   },
   "n": "Irregular (kam, gekommen); 'sein' in the Perfekt.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 6.3
  },
  {
   "w": "zeigen",
@@ -1856,7 +1905,8 @@
   },
   "n": "'jemandem etwas zeigen' (Dativ + Akk). 'zeigen auf + Akk' = to point at.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.8
  },
  {
   "w": "studieren",
@@ -1893,7 +1943,8 @@
   },
   "n": "Means specifically to study at university / a subject. For learning/revising use 'lernen'. -ieren verbs have no ge- in the participle: studiert.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "reagieren",
@@ -1930,7 +1981,8 @@
   },
   "n": "'reagieren auf + Akk' = to react to. -ieren verb: participle 'reagiert' (no ge-).",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.8
  },
  {
   "w": "essen",
@@ -1968,7 +2020,8 @@
   "n": "Irregular: e→i (du isst, er isst; aß, gegessen). Note the participle 'gegessen'.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.5
  },
  {
   "w": "bilden",
@@ -2005,7 +2058,8 @@
   },
   "n": "Means 'to form/build/educate'. 'sich bilden' = to form / to educate oneself. Stem in -d: du bildest.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "erhalten",
@@ -2042,7 +2096,8 @@
   },
   "n": "Irregular: a→ä (du erhältst). 'er-' inseparable (no -ge-). A formal alternative to 'bekommen'.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.5
  },
  {
   "w": "umziehen",
@@ -2080,7 +2135,8 @@
   "n": "Separable, irregular; 'sein' in the Perfekt when it means 'to move house'. 'sich umziehen' (reflexive) = to change clothes.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.0
  },
  {
   "w": "antworten",
@@ -2118,7 +2174,8 @@
   "n": "Takes the Dativ for the person: 'jemandem antworten'; 'antworten auf + Akk' for the thing. Not separable (ant- is part of the stem). For 'to answer a question' use 'beantworten' + Akk.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "treffen",
@@ -2155,7 +2212,8 @@
   },
   "n": "Irregular: e→i (du triffst, er trifft; traf, getroffen). 'sich treffen mit' = to meet up with.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "fahren",
@@ -2192,7 +2250,8 @@
   },
   "n": "Irregular: a→ä (du fährst). 'sein' when moving somewhere, 'haben' when you drive a vehicle (Ich habe das Auto gefahren).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "aufhören",
@@ -2231,7 +2290,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "wohnen",
@@ -2268,7 +2328,8 @@
   },
   "n": "'wohnen' = to reside at an address ('wohnen in/bei'); 'leben' = to live in the broader sense.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.1
  },
  {
   "w": "gewinnen",
@@ -2305,7 +2366,8 @@
   },
   "n": "Irregular (gewann, gewonnen). Opposite of 'verlieren'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "erscheinen",
@@ -2341,7 +2403,8 @@
    "sie": "sind erschienen"
   },
   "n": "Irregular (erschien, erschienen); 'sein' in the Perfekt. 'er-' inseparable. Means 'to appear / be published'.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.2
  },
  {
   "w": "anrufen",
@@ -2380,7 +2443,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "schwimmen",
@@ -2417,7 +2481,8 @@
   },
   "n": "Irregular (schwamm, geschwommen); usually 'sein' in the Perfekt (movement).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.5
  },
  {
   "w": "sterben",
@@ -2455,7 +2520,8 @@
   "n": "Irregular: e→i (du stirbst, er stirbt); 'sein' in the Perfekt. 'sterben an + Dativ' = to die of.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "verlieren",
@@ -2493,7 +2559,8 @@
   "n": "Irregular (verlor, verloren). 'ver-' inseparable. Opposite of 'gewinnen' / 'finden'.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.4
  },
  {
   "w": "bedeuten",
@@ -2531,7 +2598,8 @@
   "n": "Means 'to mean / signify'. 'Was bedeutet...?' is the standard way to ask for a definition.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "handeln",
@@ -2569,7 +2637,8 @@
   "n": "'handeln' = to act; 'handeln von' = to be about; 'es handelt sich um + Akk' = it's a matter of. 'handeln mit' = to trade in.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "erklären",
@@ -2607,7 +2676,8 @@
   "n": "'jemandem etwas erklären' (Dativ + Akk). 'er-' is inseparable, so no ge-: erklärt.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.4
  },
  {
   "w": "kennen",
@@ -2644,7 +2714,8 @@
   },
   "n": "Mixed verb (kannte, gekannt). 'kennen' = to know / be familiar with (people, places); 'wissen' = to know facts.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.6
  },
  {
   "w": "einkaufen",
@@ -2682,7 +2753,8 @@
   "n": "Separable. 'einkaufen' = to do (grocery) shopping; 'kaufen' = to buy a specific thing.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.4
  },
  {
   "w": "hoffen",
@@ -2720,7 +2792,8 @@
   "n": "'hoffen auf + Akk' = to hope for. 'Ich hoffe, dass...' introduces a clause.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "schicken",
@@ -2757,7 +2830,8 @@
   },
   "n": "'jemandem etwas schicken' (Dativ + Akk). Synonyms: 'senden', 'verschicken'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "zahlen",
@@ -2794,7 +2868,8 @@
   },
   "n": "'zahlen' = to pay; 'bezahlen' = to pay for (something/someone), often with an object. 'Zahlen, bitte!' = The bill, please!",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.3
  },
  {
   "w": "tanzen",
@@ -2831,7 +2906,8 @@
   },
   "n": "Regular. 'tanzen mit' = to dance with.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "aufstehen",
@@ -2869,7 +2945,8 @@
   "n": "Separable, irregular; takes 'sein' in the Perfekt (change of position).",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.3
  },
  {
   "w": "helfen",
@@ -2906,7 +2983,8 @@
   },
   "n": "Irregular: e→i (du hilfst, er hilft; half, geholfen). Takes the Dativ: 'jemandem helfen'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.5
  },
  {
   "w": "schlafen",
@@ -2943,7 +3021,8 @@
   },
   "n": "Irregular: a→ä (du schläfst, er schläft; schlief, geschlafen).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.1
  },
  {
   "w": "anfangen",
@@ -2981,7 +3060,8 @@
   "n": "Separable, irregular: a→ä (du fängst an). 'anfangen mit + Dativ' or 'anfangen zu + infinitive'.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.9
  },
  {
   "w": "verlassen",
@@ -3018,7 +3098,8 @@
   },
   "n": "Irregular: a→ä (du verlässt). 'ver-' inseparable. 'verlassen' = to leave (a place/person); 'sich verlassen auf + Akk' = to rely on.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.1
  },
  {
   "w": "vergessen",
@@ -3055,7 +3136,8 @@
   },
   "n": "Irregular: e→i (du vergisst, er vergisst). 'ver-' inseparable (no -ge-).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "entstehen",
@@ -3092,7 +3174,8 @@
   },
   "n": "Irregular (entstand, entstanden); 'sein' in the Perfekt. 'ent-' inseparable. Means 'to arise / come into being'.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.3
  },
  {
   "w": "wählen",
@@ -3130,7 +3213,8 @@
   "n": "Means 'to choose / select' and also 'to vote / elect' and 'to dial' (a number).",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "bestehen",
@@ -3168,7 +3252,8 @@
   "n": "Irregular (bestand, bestanden). 'bestehen' = to pass (an exam); 'bestehen aus' = to consist of; 'bestehen auf + Dativ' = to insist on.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.5
  },
  {
   "w": "aufmachen",
@@ -3206,7 +3291,8 @@
   "n": "Separable; colloquial alternative to 'öffnen'. Opposite: 'zumachen'.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.1
  },
  {
   "w": "versuchen",
@@ -3244,7 +3330,8 @@
   "n": "'versuchen zu + infinitive' = to try to. 'ver-' inseparable: versucht.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.6
  },
  {
   "w": "gehören",
@@ -3282,7 +3369,8 @@
   "n": "Takes the Dativ: 'etwas gehört mir' = something belongs to me. 'gehören zu' = to be part of.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.7
  },
  {
   "w": "trinken",
@@ -3319,7 +3407,8 @@
   },
   "n": "Irregular (trank, getrunken).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.0
  },
  {
   "w": "suchen",
@@ -3356,7 +3445,8 @@
   },
   "n": "Takes the Akkusativ directly (no preposition): 'etwas suchen' = to look for something. 'suchen nach' is also possible.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.7
  },
  {
   "w": "reisen",
@@ -3393,7 +3483,8 @@
   },
   "n": "Uses 'sein' in the Perfekt (movement). 'reisen nach' (a country/city).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.9
  },
  {
   "w": "vorhaben",
@@ -3431,7 +3522,8 @@
   "n": "Separable, conjugates like 'haben' (du hast vor). Means 'to plan / have planned'.",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.2
  },
  {
   "w": "zuhören",
@@ -3470,7 +3562,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "fernsehen",
@@ -3509,7 +3602,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "passieren",
@@ -3546,7 +3640,8 @@
   },
   "n": "Uses 'sein' in the Perfekt. Impersonal: 'es passiert'. -ieren verb: passiert (no ge-).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "erzählen",
@@ -3583,7 +3678,8 @@
   },
   "n": "'jemandem etwas erzählen' (Dativ + Akk); 'erzählen von/über' = to tell about. 'erzählen' = to recount; 'sagen' = to state.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "lächeln",
@@ -3621,7 +3717,8 @@
   "n": "Verbs in -eln drop the e: ich lächle, du lächelst. 'lächeln' = to smile; 'lachen' = to laugh.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "vorstellen",
@@ -3660,7 +3757,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "benutzen",
@@ -3698,7 +3796,8 @@
   "n": "Takes the Akkusativ. Synonyms: 'nutzen', 'verwenden'.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  },
  {
   "w": "kochen",
@@ -3735,7 +3834,8 @@
   },
   "n": "'kochen' = to cook; also 'to boil' (Das Wasser kocht).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "holen",
@@ -3772,7 +3872,8 @@
   },
   "n": "'holen' = to (go and) fetch; 'abholen' = to pick someone/something up. 'sich (Dativ) etwas holen' = to get oneself something.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "dauern",
@@ -3809,7 +3910,8 @@
   },
   "n": "Impersonal, about duration: 'Es dauert lange' = it takes a long time.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.0
  },
  {
   "w": "kosten",
@@ -3847,7 +3949,8 @@
   "n": "'Was/Wie viel kostet...?' = How much is...? Stem in -t: es kostet, gekostet.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.4
  },
  {
   "w": "schließen",
@@ -3885,7 +3988,8 @@
   "n": "Irregular (schloss, geschlossen). Means 'to close' or 'to conclude'.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "öffnen",
@@ -3923,7 +4027,8 @@
   "n": "Means 'to open'; colloquial alternative 'aufmachen'. Opposite: 'schließen' / 'zumachen'.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "tragen",
@@ -3960,7 +4065,8 @@
   },
   "n": "Irregular: a→ä (du trägst, er trägt). Means 'to carry' or 'to wear'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.4
  },
  {
   "w": "waschen",
@@ -3997,7 +4103,8 @@
   },
   "n": "Irregular: a→ä (du wäschst, er wäscht). 'sich waschen' = to wash oneself.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.5
  },
  {
   "w": "putzen",
@@ -4034,7 +4141,8 @@
   },
   "n": "'putzen' = to clean / polish; 'sich die Zähne putzen' = to brush one's teeth.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.2
  },
  {
   "w": "enden",
@@ -4072,7 +4180,8 @@
   "n": "'enden' = to come to an end (intransitive); 'beenden' = to end something (transitive). Stem in -d: es endet.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "warten",
@@ -4109,7 +4218,8 @@
   },
   "n": "'warten auf + Akk' = to wait for. Stem in -t: du wartest.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.3
  },
  {
   "w": "wiederholen",
@@ -4146,7 +4256,8 @@
   },
   "n": "Here 'wieder-' is INSEPARABLE (no split, no ge-): wiederholt. Means 'to repeat / revise'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "bezahlen",
@@ -4184,7 +4295,8 @@
   "n": "'bezahlen' usually takes an object (bezahlen + Akk); 'zahlen' can stand alone. 'be-' inseparable: bezahlt.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  },
  {
   "w": "mitkommen",
@@ -4222,7 +4334,8 @@
   "n": "Separable, irregular; 'sein' in the Perfekt (movement).",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.4
  },
  {
   "w": "anbieten",
@@ -4261,7 +4374,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "bitten",
@@ -4298,7 +4412,8 @@
   },
   "n": "Irregular (bat, gebeten). 'bitten um + Akk' = to ask for. Don't confuse with 'bieten' (to offer).",
   "lvl": "A1",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.3
  },
  {
   "w": "empfehlen",
@@ -4335,7 +4450,8 @@
   },
   "n": "Irregular: e→ie (du empfiehlst, er empfiehlt). 'jemandem etwas empfehlen' (Dativ + Akk).",
   "lvl": "A1",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.0
  },
  {
   "w": "entscheiden",
@@ -4372,7 +4488,8 @@
   },
   "n": "Irregular (entschied, entschieden). 'sich entscheiden für + Akk' = to decide on. 'ent-' inseparable.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.3
  },
  {
   "w": "erkennen",
@@ -4410,7 +4527,8 @@
   "n": "Mixed verb (erkannte, erkannt). 'er-' inseparable. Means 'to recognise'.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "erwarten",
@@ -4448,7 +4566,8 @@
   "n": "'erwarten' = to expect (Akk). 'be-/er-' inseparable: erwartet. Note 'warten auf' = to wait for (≠ expect).",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "fehlen",
@@ -4486,7 +4605,8 @@
   "n": "'jemandem fehlen' (Dativ) = to be missing to someone → 'Du fehlst mir' = I miss you. 'Was fehlt Ihnen?' = What's wrong (with you)?",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "interessieren",
@@ -4524,7 +4644,8 @@
   "n": "'sich interessieren für + Akk' = to be interested in. -ieren verb: interessiert.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  },
  {
   "w": "merken",
@@ -4562,7 +4683,8 @@
   "n": "'merken' = to notice; 'sich (Dativ) etwas merken' = to memorise / keep in mind.",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "schaffen",
@@ -4599,7 +4721,8 @@
   },
   "n": "Here regular: 'schaffen' = to manage / accomplish (schaffte, geschafft). A separate strong verb 'schaffen' (schuf, geschaffen) means 'to create'.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.5
  },
  {
   "w": "verbringen",
@@ -4636,7 +4759,8 @@
   },
   "n": "Mixed verb (verbrachte, verbracht). 'Zeit verbringen' = to spend time (use 'ausgeben' only for money).",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.8
  },
  {
   "w": "vergleichen",
@@ -4673,7 +4797,8 @@
   },
   "n": "Irregular (verglich, verglichen). 'vergleichen mit + Dativ' = to compare with.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.8
  },
  {
   "w": "versprechen",
@@ -4711,7 +4836,8 @@
   "n": "Irregular: e→i (du versprichst). 'jemandem etwas versprechen'. 'ver-' inseparable.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "vorschlagen",
@@ -4750,7 +4876,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "buchstabieren",
@@ -4787,7 +4914,8 @@
   },
   "n": "Means 'to spell out letter by letter'. -ieren verb: buchstabiert.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.0
  },
  {
   "w": "kontrollieren",
@@ -4824,7 +4952,8 @@
   },
   "n": "Means 'to check / inspect / control'. -ieren verb: kontrolliert. Synonym: 'prüfen'.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.7
  },
  {
   "w": "lauten",
@@ -4860,7 +4989,8 @@
    "sie": "haben gelautet"
   },
   "n": "Used for the exact wording of texts, names, rules: 'Wie lautet...?' = What does ... say / how does it go? Stem in -t: es lautet.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.8
  },
  {
   "w": "entschuldigen",
@@ -4897,7 +5027,8 @@
   },
   "n": "'sich entschuldigen für + Akk' = to apologise for; 'sich bei jemandem entschuldigen' = to apologise to someone. 'ent-' inseparable.",
   "lvl": "A1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.5
  },
  {
   "w": "wandern",
@@ -4934,7 +5065,8 @@
   },
   "n": "Verbs in -ern: ich wandere, du wanderst. Uses 'sein' in the Perfekt (movement).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.5
  },
  {
   "w": "fotografieren",
@@ -4971,7 +5103,8 @@
   },
   "n": "Means 'to photograph / take photos'. -ieren verb: fotografiert (no ge-).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.3
  },
  {
   "w": "feiern",
@@ -5008,7 +5141,8 @@
   },
   "n": "Verbs in -ern: ich feiere, du feierst. 'eine Party feiern' = to have a party.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.1
  },
  {
   "w": "aussehen",
@@ -5047,7 +5181,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "stimmen",
@@ -5084,7 +5219,8 @@
   },
   "n": "'stimmen' = to be correct/true. 'Stimmt!' = True! 'stimmen für/gegen' = to vote for/against. 'Stimmt so' = keep the change.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.5
  },
  {
   "w": "möchten",
@@ -5121,7 +5257,8 @@
   },
   "n": "Polite form of mögen (= would like), used like a modal: Ich möchte + infinitive. It has no past of its own: use wollte (Präteritum) and habe ... gewollt (Perfekt).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.9
  },
  {
   "w": "schmecken",
@@ -5158,7 +5295,8 @@
   },
   "n": "Like 'gefallen', often takes the Dativ: 'Es schmeckt mir' = I like the taste. 'schmecken nach' = to taste of.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "bestellen",
@@ -5196,7 +5334,8 @@
   "n": "Means 'to order' (food, goods). 'be-' inseparable: bestellt.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "wünschen",
@@ -5233,7 +5372,8 @@
   },
   "n": "'jemandem etwas wünschen' (Dativ + Akk); 'sich (Dativ) etwas wünschen' = to wish for something.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.3
  },
  {
   "w": "frühstücken",
@@ -5270,7 +5410,8 @@
   },
   "n": "A single verb meaning 'to have breakfast' (not separable). Participle: gefrühstückt.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.8
  },
  {
   "w": "bekommen",
@@ -5307,7 +5448,8 @@
   },
   "n": "Irregular (bekam, bekommen). be- is inseparable, so the participle has no extra ge-. False friend: bekommen = to receive, NOT to become (= werden).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.7
  },
  {
   "w": "präsentieren",
@@ -5345,7 +5487,8 @@
   "n": "Means 'to present / show'. -ieren verb: präsentiert.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "klettern",
@@ -5381,7 +5524,8 @@
    "sie": "sind geklettert"
   },
   "n": "Verbs in -ern: ich klettere. Uses 'sein' in the Perfekt (movement).",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.2
  },
  {
   "w": "hingehen",
@@ -5419,7 +5563,8 @@
   "n": "Separable; 'sein' in the Perfekt. 'hin' marks motion away from the speaker toward a place.",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.9
  },
  {
   "w": "schneiden",
@@ -5456,7 +5601,8 @@
   },
   "n": "Irregular (schnitt, geschnitten). 'sich schneiden' = to cut oneself.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.9
  },
  {
   "w": "lieben",
@@ -5493,7 +5639,8 @@
   },
   "n": "Stronger than 'mögen' (to like). Takes the Akkusativ.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.3
  },
  {
   "w": "mitnehmen",
@@ -5531,7 +5678,8 @@
   "n": "Separable, irregular: e→i (du nimmst mit). 'jemanden/etwas mitnehmen' = to take along.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.5
  },
  {
   "w": "üben",
@@ -5568,7 +5716,8 @@
   },
   "n": "Means 'to practise'. Related: 'die Übung' = exercise.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "bauen",
@@ -5605,7 +5754,8 @@
   },
   "n": "Regular. 'auf jemanden bauen' = to count on someone.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.2
  },
  {
   "w": "besuchen",
@@ -5643,7 +5793,8 @@
   "n": "Means 'to visit' (people or places); 'einen Kurs besuchen' = to attend a course. 'be-' inseparable: besucht.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  },
  {
   "w": "unterrichten",
@@ -5681,7 +5832,8 @@
   "n": "Here 'unter-' is INSEPARABLE (to teach): unterrichtet, no ge-, no split.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "organisieren",
@@ -5718,7 +5870,8 @@
   },
   "n": "Means 'to organise / arrange'. -ieren verb: organisiert.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.8
  },
  {
   "w": "klingeln",
@@ -5756,7 +5909,8 @@
   "n": "Verbs in -eln: es klingelt, geklingelt. Impersonal 'Es klingelt' = the bell is ringing.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "besprechen",
@@ -5794,7 +5948,8 @@
   "n": "Irregular stem from 'sprechen' but inseparable here (be-): bespricht, besprach, besprochen. Means 'to discuss'.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "schauen",
@@ -5831,7 +5986,8 @@
   },
   "n": "Means 'to look' (common in the south); standard synonym 'sehen/gucken'. 'schauen auf + Akk' = to look at.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.3
  },
  {
   "w": "mitgehen",
@@ -5868,7 +6024,8 @@
   },
   "n": "Separable; 'sein' in the Perfekt (movement).",
   "sep": true,
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.5
  },
  {
   "w": "planen",
@@ -5905,7 +6062,8 @@
   },
   "n": "Regular. Related: 'vorhaben' = to have planned, 'der Plan'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.0
  },
  {
   "w": "passen",
@@ -5942,7 +6100,8 @@
   },
   "n": "Takes the Dativ: 'Das passt mir' = that suits me. 'passen zu' = to go with/match; 'aufpassen' = to pay attention.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "einladen",
@@ -5981,7 +6140,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "aufschreiben",
@@ -6019,7 +6179,8 @@
   "n": "Separable, irregular (schrieb auf, aufgeschrieben). Means 'to write down / note down'.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.7
  },
  {
   "w": "aufräumen",
@@ -6057,7 +6218,8 @@
   "n": "Separable. 'aufräumen' = to tidy up / clear away.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.0
  },
  {
   "w": "mitbringen",
@@ -6095,7 +6257,8 @@
   "n": "Separable, mixed verb (brachte mit, mitgebracht). 'jemandem etwas mitbringen'.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.3
  },
  {
   "w": "meinen",
@@ -6131,7 +6294,8 @@
    "sie": "haben gemeint"
   },
   "n": "Means 'to think / be of the opinion' and 'to mean'. 'Ich meine,...' = I think,...; 'Wie meinst du das?' = What do you mean?",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 5.4
  },
  {
   "w": "backen",
@@ -6169,7 +6333,8 @@
   "n": "Strong participle: gebacken (NOT 'gebackt'). Present 'backt' (older: bäckt); preterite usually 'backte'.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "zurückkommen",
@@ -6206,7 +6371,8 @@
   },
   "n": "Separable; 'sein' in the Perfekt (movement).",
   "sep": true,
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.8
  },
  {
   "w": "kennenlernen",
@@ -6244,7 +6410,8 @@
   "n": "Separable: 'kennen' splits off (Ich lerne ihn kennen). Means 'to get to know / meet for the first time'. Participle: kennengelernt.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.5
  },
  {
   "w": "ankommen",
@@ -6283,7 +6450,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "klingen",
@@ -6320,7 +6488,8 @@
   },
   "n": "Irregular (klang, geklungen). 'klingen nach' = to sound like. Used for how things sound/seem.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.1
  },
  {
   "w": "reservieren",
@@ -6357,7 +6526,8 @@
   },
   "n": "Means 'to reserve / book'. -ieren verb: reserviert. Synonym: 'buchen'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.0
  },
  {
   "w": "annehmen",
@@ -6395,7 +6565,8 @@
   "n": "Separable, irregular: e→i (du nimmst an). Means 'to accept' or 'to assume'.",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.8
  },
  {
   "w": "absagen",
@@ -6433,7 +6604,8 @@
   "n": "Separable. Opposite of 'zusagen'. 'absagen' = to cancel / call off.",
   "sep": true,
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.2
  },
  {
   "w": "reinkommen",
@@ -6470,7 +6642,8 @@
   },
   "n": "Separable, colloquial for 'hereinkommen'. 'sein' in the Perfekt.",
   "sep": true,
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.5
  },
  {
   "w": "gefallen",
@@ -6507,7 +6680,8 @@
   },
   "n": "Irregular: a→ä (es gefällt). Takes the Dativ: 'etwas gefällt mir' = I like it (lit. it pleases me). The participle is just 'gefallen' (no extra ge-).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.3
  },
  {
   "w": "funktionieren",
@@ -6544,7 +6718,8 @@
   },
   "n": "Used for machines/systems working (not people). For 'to work (a job)' use 'arbeiten'. -ieren verb: funktioniert.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.1
  },
  {
   "w": "vorbeikommen",
@@ -6582,7 +6757,8 @@
   "n": "Separable; 'sein' in the Perfekt. 'vorbeikommen bei + Dativ' = to drop by someone's.",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.6
  },
  {
   "w": "ansehen",
@@ -6620,7 +6796,8 @@
   "n": "Separable, irregular: e→ie (du siehst an). 'sich (Dativ) etwas ansehen' = to watch / look at.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.9
  },
  {
   "w": "losfahren",
@@ -6657,7 +6834,8 @@
   },
   "n": "Separable, irregular: a→ä (du fährst los); 'sein' in the Perfekt. Means 'to set off / drive off'.",
   "sep": true,
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.4
  },
  {
   "w": "riechen",
@@ -6694,7 +6872,8 @@
   },
   "n": "Irregular (roch, gerochen). 'riechen nach + Dativ' = to smell of.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.5
  },
  {
   "w": "grüßen",
@@ -6731,7 +6910,8 @@
   },
   "n": "Means 'to greet'. 'Grüß dich!' / 'Grüß Gott!' (southern) are greetings. 'jemanden von jemandem grüßen' = to pass on regards.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "senden",
@@ -6769,7 +6949,8 @@
   "n": "Regular here (sendete, gesendet); a mixed form (sandte, gesandt) is used in formal 'to send' (mail). Also 'to broadcast'.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "melden",
@@ -6806,7 +6987,8 @@
   },
   "n": "'sich melden' = to get in touch / report in / raise one's hand. 'melden' = to report (Akk). Stem in -d: du meldest.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.1
  },
  {
   "w": "nutzen",
@@ -6844,7 +7026,8 @@
   "n": "Means 'to use / make use of' (Akk); also 'jemandem nutzen' (Dativ) = to be of use to someone. Variant: 'nützen'.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.4
  },
  {
   "w": "telefonieren",
@@ -6881,7 +7064,8 @@
   },
   "n": "'telefonieren mit + Dativ' = to talk on the phone with. For dialling someone use 'anrufen'. -ieren verb: telefoniert.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.2
  },
  {
   "w": "registrieren",
@@ -6917,7 +7101,8 @@
    "sie": "haben registriert"
   },
   "n": "'sich registrieren' = to register (oneself). -ieren verb: registriert. Synonym: 'sich anmelden'.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.4
  },
  {
   "w": "verschicken",
@@ -6954,7 +7139,8 @@
   },
   "n": "Means 'to send off / dispatch' (often several things). 'ver-' inseparable: verschickt.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.1
  },
  {
   "w": "ablehnen",
@@ -6993,7 +7179,8 @@
   "sep": true,
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "heiraten",
@@ -7031,7 +7218,8 @@
   "n": "'jemanden heiraten' = to marry someone (Akk, no preposition). 'verheiratet' = married. Stem in -t: du heiratest.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "stattfinden",
@@ -7069,7 +7257,8 @@
   "n": "Separable, irregular: 'statt' splits off (es findet statt). Means 'to take place'. Participle: stattgefunden.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.5
  },
  {
   "w": "wiederkommen",
@@ -7107,7 +7296,8 @@
   "n": "Separable, irregular; 'sein' in the Perfekt. 'wieder' splits off: 'Ich komme wieder.'",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.5
  },
  {
   "w": "aussprechen",
@@ -7145,7 +7335,8 @@
   "n": "Separable, irregular: e→i (du sprichst aus). Means 'to pronounce'.",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.5
  },
  {
   "w": "schenken",
@@ -7182,7 +7373,8 @@
   },
   "n": "'jemandem etwas schenken' (Dativ + Akk) = to give as a present (vs 'geben' = to hand over).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "danken",
@@ -7218,7 +7410,8 @@
    "sie": "haben gedankt"
   },
   "n": "Takes the Dativ: 'jemandem danken'. 'danken für + Akk' = to thank for. More casual: 'sich bedanken'.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 5.7
  },
  {
   "w": "drucken",
@@ -7255,7 +7448,8 @@
   },
   "n": "'drucken' = to print (≠ 'drücken' = to press). 'ausdrucken' = to print out.",
   "lvl": "A1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.4
  },
  {
   "w": "herunterladen",
@@ -7293,7 +7487,8 @@
   "n": "Separable, irregular: a→ä (du lädst herunter). Same meaning as 'downloaden'.",
   "sep": true,
   "lvl": "A2",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 3.7
  },
  {
   "w": "drücken",
@@ -7329,7 +7524,8 @@
    "sie": "haben gedrückt"
   },
   "n": "'drücken' = to press/squeeze (≠ 'drucken' = to print). 'drücken auf + Akk' = to press on. 'die Daumen drücken' = to keep fingers crossed.",
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.9
  },
  {
   "w": "eingeben",
@@ -7367,7 +7563,8 @@
   "n": "Separable, irregular: e→i (du gibst ein). Means 'to enter / input'.",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.8
  },
  {
   "w": "erstellen",
@@ -7405,7 +7602,8 @@
   "n": "Means 'to create / draw up'. 'er-' inseparable: erstellt.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "markieren",
@@ -7443,7 +7641,8 @@
   "n": "Means 'to mark / highlight / select'. -ieren verb: markiert.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "hochladen",
@@ -7480,7 +7679,8 @@
   },
   "n": "Separable, irregular: a→ä (du lädst hoch). Opposite of 'herunterladen'.",
   "sep": true,
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.1
  },
  {
   "w": "auswählen",
@@ -7519,7 +7719,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "hinzufügen",
@@ -7556,7 +7757,8 @@
   },
   "n": "Separable. 'etwas (Dativ) etwas (Akk) hinzufügen' = to add something to something.",
   "sep": true,
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.3
  },
  {
   "w": "begrüßen",
@@ -7593,7 +7795,8 @@
   },
   "n": "Means 'to welcome / greet' (a bit more formal than 'grüßen'). 'be-' inseparable: begrüßt.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "informieren",
@@ -7630,7 +7833,8 @@
   },
   "n": "'jemanden über etwas (Akk) informieren'; 'sich informieren über' = to find out about. -ieren verb: informiert.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.9
  },
  {
   "w": "leiten",
@@ -7667,7 +7871,8 @@
   },
   "n": "Means 'to lead / run / manage'. Stem in -t: du leitest. 'weiterleiten' = to forward.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.8
  },
  {
   "w": "ausdrucken",
@@ -7705,7 +7910,8 @@
   "n": "Separable. 'ausdrucken' = to print out (don't confuse with 'ausdrücken' = to express / squeeze).",
   "sep": true,
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 3.9
  },
  {
   "w": "reden",
@@ -7742,7 +7948,8 @@
   },
   "n": "'reden über/von' = to talk about. Close to 'sprechen', a touch more casual. Stem in -d: du redest.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.5
  },
  {
   "w": "vorbereiten",
@@ -7780,7 +7987,8 @@
   "n": "Separable. 'sich auf etwas (Akk) vorbereiten' = to prepare for something.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "rauchen",
@@ -7817,7 +8025,8 @@
   },
   "n": "Regular. 'Rauchen verboten' = No smoking. 'der Raucher' / 'der Nichtraucher'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "spülen",
@@ -7854,7 +8063,8 @@
   },
   "n": "Means 'to rinse / wash up'. 'die Spülmaschine' = dishwasher. 'abspülen' is also common.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.9
  },
  {
   "w": "fertigmachen",
@@ -7892,7 +8102,8 @@
   "n": "Separable: 'fertig' splits off (macht ... fertig). 'sich fertigmachen' = to get ready. Participle: fertiggemacht.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 2.8
  },
  {
   "w": "stecken",
@@ -7928,7 +8139,8 @@
    "sie": "haben gesteckt"
   },
   "n": "Means 'to put/stick into'. Also intransitive 'to be stuck' (Der Schlüssel steckt im Schloss). Regular.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.0
  },
  {
   "w": "beantworten",
@@ -7966,7 +8178,8 @@
   "n": "'beantworten' takes a direct object (eine Frage beantworten); 'antworten' takes the Dativ person. 'be-' inseparable.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "einräumen",
@@ -8003,7 +8216,8 @@
   },
   "n": "Separable. Means 'to put away / stock'; opposite of 'ausräumen'.",
   "sep": true,
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.9
  },
  {
   "w": "einschalten",
@@ -8041,7 +8255,8 @@
   "n": "Separable. Means 'to switch on'; opposite of 'ausschalten' (and 'anmachen').",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.2
  },
  {
   "w": "rausbringen",
@@ -8078,7 +8293,8 @@
   },
   "n": "Separable, mixed (brachte raus, rausgebracht). Colloquial for 'herausbringen'.",
   "sep": true,
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.3
  },
  {
   "w": "bügeln",
@@ -8115,7 +8331,8 @@
   },
   "n": "Verbs in -eln: ich bügle, du bügelst. Means 'to iron'.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.5
  },
  {
   "w": "staubsaugen",
@@ -8152,7 +8369,8 @@
   },
   "n": "From 'der Staub' (dust) + 'saugen' (to suck). Usually treated as one word: gestaubsaugt.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 2.7
  },
  {
   "w": "aufhängen",
@@ -8190,7 +8408,8 @@
   "n": "Separable (regular). Means 'to hang up'.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.0
  },
  {
   "w": "decken",
@@ -8227,7 +8446,8 @@
   },
   "n": "'den Tisch decken' = to set the table. Also 'to cover'. Regular.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.7
  },
  {
   "w": "wischen",
@@ -8264,7 +8484,8 @@
   },
   "n": "Means 'to wipe / mop'. On a phone: 'wischen' = to swipe. Regular.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.8
  },
  {
   "w": "ausräumen",
@@ -8302,7 +8523,8 @@
   "n": "Separable. Means 'to empty / clear out'; opposite of 'einräumen'.",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.4
  },
  {
   "w": "stören",
@@ -8340,7 +8562,8 @@
   "n": "Means 'to disturb / bother' (Akk). 'Stört es dich, wenn...?' = Does it bother you if...?",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "sitzen",
@@ -8377,7 +8600,8 @@
   },
   "n": "Irregular position verb (saß, gesessen). 'sitzen' = to be sitting (state); 'sich setzen' = to sit down (action). In the south the Perfekt can take 'sein'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.3
  },
  {
   "w": "lachen",
@@ -8415,7 +8639,8 @@
   "n": "'lachen über + Akk' = to laugh about/at. 'lachen' = to laugh; 'lächeln' = to smile.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "verdienen",
@@ -8452,7 +8677,8 @@
   },
   "n": "Means 'to earn (money)' and 'to deserve'. 'ver-' inseparable: verdient.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "zurückrufen",
@@ -8490,7 +8716,8 @@
   "n": "Separable, irregular (rief zurück, zurückgerufen). Means 'to call back'.",
   "sep": true,
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 3.2
  },
  {
   "w": "beachten",
@@ -8528,7 +8755,8 @@
   "n": "Means 'to pay attention to / observe / heed' (Akk). 'be-' inseparable. Note 'achten auf' = to watch out for.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "teilnehmen",
@@ -8567,7 +8795,8 @@
   "sep": true,
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "nachfragen",
@@ -8605,7 +8834,8 @@
   "n": "Separable. Means 'to ask / inquire', often to follow up.",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.0
  },
  {
   "w": "eröffnen",
@@ -8642,7 +8872,8 @@
   },
   "n": "Means 'to open' (a business/account/event) — more formal than 'öffnen'. 'er-' inseparable: eröffnet.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.9
  },
  {
   "w": "buchen",
@@ -8680,7 +8911,8 @@
   "n": "Means 'to book' (travel, tickets). Synonym: 'reservieren'.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "ergänzen",
@@ -8717,7 +8949,8 @@
   },
   "n": "Means 'to complete / fill in / add to'. 'er-' inseparable: ergänzt.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "stürzen",
@@ -8755,7 +8988,8 @@
   "n": "Means 'to fall / crash' (harder than 'fallen'); takes 'sein' when falling. 'sich stürzen auf' = to pounce on.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "bewegen",
@@ -8793,7 +9027,8 @@
   "n": "Regular for physical movement (bewegte, bewegt); 'sich bewegen' = to move (oneself). A rare strong form (bewog, bewogen) means 'to induce'.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "reparieren",
@@ -8830,7 +9065,8 @@
   },
   "n": "Means 'to repair / fix'. -ieren verb: repariert.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.2
  },
  {
   "w": "notieren",
@@ -8867,7 +9103,8 @@
   },
   "n": "Means 'to note down'; often reflexive 'sich (Dativ) etwas notieren'. -ieren verb: notiert.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.1
  },
  {
   "w": "gratulieren",
@@ -8904,7 +9141,8 @@
   },
   "n": "Takes the Dativ: 'jemandem gratulieren'. 'gratulieren zu + Dativ' = to congratulate on. -ieren verb.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.1
  },
  {
   "w": "weiterfahren",
@@ -8941,7 +9179,8 @@
   },
   "n": "Separable, irregular: a→ä (du fährst weiter); 'sein' in the Perfekt. 'weiter-' = to continue.",
   "sep": true,
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.4
  },
  {
   "w": "aufpassen",
@@ -8980,7 +9219,8 @@
   "sep": true,
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "atmen",
@@ -9018,7 +9258,8 @@
   "n": "Means 'to breathe'. Stem ends in -m after a consonant, so +e: du atmest, er atmet.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "verschreiben",
@@ -9056,7 +9297,8 @@
   "n": "Irregular stem from 'schreiben' but inseparable (ver-): verschrieb, verschrieben. 'jemandem etwas verschreiben' = to prescribe.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.9
  },
  {
   "w": "anschauen",
@@ -9094,7 +9336,8 @@
   "n": "Separable. 'sich etwas anschauen' = to look at / watch (= ansehen, more common in the south).",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "klappen",
@@ -9132,7 +9375,8 @@
   "n": "Colloquial: 'klappen' = to work out / go smoothly (impersonal: es klappt). Also literally 'to fold/flap'.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "abnehmen",
@@ -9171,7 +9415,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "achten",
@@ -9209,7 +9454,8 @@
   "n": "'achten auf + Akk' = to pay attention to / watch out for. 'achten' (alone) = to respect. Stem in -t: du achtest.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "beugen",
@@ -9245,7 +9491,8 @@
    "sie": "haben gebeugt"
   },
   "n": "Means 'to bend'; 'sich beugen' = to bend over/down. Regular.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.0
  },
  {
   "w": "heben",
@@ -9283,7 +9530,8 @@
   "n": "Irregular (hob, gehoben). Means 'to lift / raise'. 'aufheben' = to pick up.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "entspannen",
@@ -9320,7 +9568,8 @@
   },
   "n": "'sich entspannen' = to relax. 'ent-' inseparable: entspannt.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.6
  },
  {
   "w": "anprobieren",
@@ -9358,7 +9607,8 @@
   "n": "Separable. Means 'to try on' (clothes).",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.0
  },
  {
   "w": "probieren",
@@ -9395,7 +9645,8 @@
   },
   "n": "Means 'to try / taste / try on'. 'anprobieren' = to try on (clothes); 'ausprobieren' = to test out. -ieren verb: probiert.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "abfahren",
@@ -9434,7 +9685,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 3.8
  },
  {
   "w": "einsteigen",
@@ -9471,7 +9723,8 @@
   },
   "n": "Separable, irregular (stieg ein, eingestiegen); 'sein' in the Perfekt. Means 'to get in / board'.",
   "sep": true,
-  "lvl": "A1"
+  "lvl": "A1",
+  "fr": 4.1
  },
  {
   "w": "umsteigen",
@@ -9509,7 +9762,8 @@
   "n": "Separable, irregular; 'sein' in the Perfekt. Means 'to change' (trains/buses); compare 'einsteigen' / 'aussteigen'.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.7
  },
  {
   "w": "aussteigen",
@@ -9548,7 +9802,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.0
  },
  {
   "w": "fliegen",
@@ -9585,7 +9840,8 @@
   },
   "n": "Irregular (flog, geflogen); 'sein' in the Perfekt (movement).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.0
  },
  {
   "w": "baden",
@@ -9622,7 +9878,8 @@
   },
   "n": "Means 'to bathe / have a bath / swim'. Stem in -d: du badest, gebadet.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.9
  },
  {
   "w": "hängen",
@@ -9660,7 +9917,8 @@
   "n": "Two patterns: intransitive 'to be hanging' is strong (hing, gehangen); transitive 'to hang up' is weak (hängte, gehängt). 'aufhängen' = to hang up.",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "losgehen",
@@ -9698,7 +9956,8 @@
   "n": "Separable; 'sein' in the Perfekt. Means 'to start / get going / set off'.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.9
  },
  {
   "w": "regnen",
@@ -9735,7 +9994,8 @@
   },
   "n": "Impersonal weather verb, always 'es regnet'. Participle: geregnet.",
   "lvl": "A1",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.2
  },
  {
   "w": "schneien",
@@ -9773,7 +10033,8 @@
   "n": "Impersonal weather verb, always 'es schneit'. Participle: geschneit.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 3.6
  },
  {
   "w": "scheinen",
@@ -9811,7 +10072,8 @@
   "n": "Irregular (schien, geschienen). Means 'to shine' or 'to seem' ('Es scheint, dass...').",
   "lvl": "A1",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.4
  },
  {
   "w": "brechen",
@@ -9849,7 +10111,8 @@
   "n": "Irregular: e→i (du brichst, er bricht; brach, gebrochen). 'haben' when you break something; 'sein' when something breaks (Das Glas ist gebrochen).",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "übersetzen",
@@ -9887,7 +10150,8 @@
   "n": "Meaning 'to translate', 'über-' is INSEPARABLE: übersetzt (no ge-, no split). A separable 'übersetzen' (to ferry across) exists but is rare.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "mieten",
@@ -9924,7 +10188,8 @@
   },
   "n": "'mieten' = to rent (as the tenant); 'vermieten' = to rent out (as the landlord). Stem in -t: du mietest.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.4
  },
  {
   "w": "vermissen",
@@ -9961,7 +10226,8 @@
   },
   "n": "'vermissen' = to miss someone/something that's absent (Akk). For missing a bus/train use 'verpassen'. 'ver-' inseparable.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.8
  },
  {
   "w": "abgeben",
@@ -10000,7 +10266,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "abholen",
@@ -10039,7 +10306,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "abschließen",
@@ -10076,7 +10344,8 @@
   },
   "n": "Separable, irregular (schloss ab, abgeschlossen). Means 'to lock' or 'to finish / complete'.",
   "sep": true,
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.8
  },
  {
   "w": "ändern",
@@ -10114,7 +10383,8 @@
   "n": "Verbs in -ern: ich ändere, du änderst. 'sich ändern' = to change (intransitive). Compare 'wechseln' = to swap/switch.",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "anmachen",
@@ -10153,7 +10423,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 3.7
  },
  {
   "w": "sich anmelden",
@@ -10193,7 +10464,8 @@
   "lvl": "A1",
   "refl": true,
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "sich ärgern",
@@ -10232,7 +10504,8 @@
   "lvl": "A2",
   "refl": true,
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "ausfüllen",
@@ -10271,7 +10544,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.0
  },
  {
   "w": "ausgeben",
@@ -10310,7 +10584,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "ausgehen",
@@ -10347,7 +10622,8 @@
   },
   "n": "Separable, irregular; 'sein' in the Perfekt. Means 'to go out' (socially) or 'to go off / run out'.",
   "sep": true,
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.6
  },
  {
   "w": "ausmachen",
@@ -10386,7 +10662,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "auspacken",
@@ -10423,7 +10700,8 @@
   },
   "n": "Separable. Opposite of 'einpacken'. Means 'to unpack / unwrap'.",
   "sep": true,
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 3.7
  },
  {
   "w": "sich ausruhen",
@@ -10461,7 +10739,8 @@
   "n": "Separable and reflexive. 'sich ausruhen' = to rest / relax.",
   "sep": true,
   "lvl": "A2",
-  "refl": true
+  "refl": true,
+  "fr": 3.7
  },
  {
   "w": "austragen",
@@ -10499,7 +10778,8 @@
   "n": "Separable, irregular: a→ä (du trägst aus). Means 'to deliver' (door to door).",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.1
  },
  {
   "w": "basteln",
@@ -10536,7 +10816,8 @@
   },
   "n": "Means 'to do (handi)crafts / make things by hand'. Verbs in -eln: ich bastle, du bastelst.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.1
  },
  {
   "w": "sich bedanken",
@@ -10574,7 +10855,8 @@
   "n": "Reflexive: 'sich bei jemandem für etwas bedanken' = to thank someone for something. More formal feel than 'danken'. 'be-' inseparable.",
   "lvl": "A2",
   "refl": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.2
  },
  {
   "w": "sich beeilen",
@@ -10612,7 +10894,8 @@
   "n": "Reflexive: 'sich beeilen' = to hurry. 'be-' inseparable: beeilt.",
   "lvl": "A2",
   "refl": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.4
  },
  {
   "w": "beenden",
@@ -10650,7 +10933,8 @@
   "n": "'beenden' = to end / finish something (transitive, takes Akk); 'enden' = to come to an end (intransitive). 'be-' inseparable; stem in -d: beendet.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "begründen",
@@ -10688,7 +10972,8 @@
   "n": "Means 'to justify / give reasons for'. 'be-' inseparable; stem in -d: begründet.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "beraten",
@@ -10726,7 +11011,8 @@
   "n": "Irregular: a→ä (du berätst). 'be-' inseparable. 'jemanden beraten' = to advise someone.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "berichten",
@@ -10764,7 +11050,8 @@
   "n": "'berichten über/von' = to report on/about. 'be-' inseparable; stem in -t: berichtet.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "beschreiben",
@@ -10802,7 +11089,8 @@
   "n": "Irregular (beschrieb, beschrieben). 'be-' inseparable. Means 'to describe'.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "sich beschweren",
@@ -10841,7 +11129,8 @@
   "lvl": "A2",
   "refl": true,
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "besichtigen",
@@ -10879,7 +11168,8 @@
   "n": "Means 'to view / tour / look around' (sights, property). 'be-' inseparable: besichtigt.",
   "lvl": "A1",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 3.9
  },
  {
   "w": "bestätigen",
@@ -10917,7 +11207,8 @@
   "n": "Means 'to confirm'. 'be-' inseparable: bestätigt.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "sich bewerben",
@@ -10956,7 +11247,8 @@
   "lvl": "A1",
   "refl": true,
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "braten",
@@ -10994,7 +11286,8 @@
   "n": "Irregular: a→ä (du brätst). Means 'to fry / roast'.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 3.9
  },
  {
   "w": "diskutieren",
@@ -11031,7 +11324,8 @@
   },
   "n": "'diskutieren über + Akk' = to discuss/debate. -ieren verb: diskutiert.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.8
  },
  {
   "w": "sich duschen",
@@ -11068,7 +11362,8 @@
   },
   "n": "Often reflexive: 'sich duschen' = to (have a) shower. Also used plainly: 'Ich dusche.'",
   "lvl": "A1",
-  "refl": true
+  "refl": true,
+  "fr": 4.1
  },
  {
   "w": "einpacken",
@@ -11107,7 +11402,8 @@
   "sep": true,
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.8
  },
  {
   "w": "sich eintragen",
@@ -11146,7 +11442,8 @@
   "sep": true,
   "lvl": "A2",
   "refl": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.3
  },
  {
   "w": "einziehen",
@@ -11185,7 +11482,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "sich erinnern",
@@ -11222,7 +11520,8 @@
   },
   "n": "Reflexive: 'sich erinnern an + Akk' = to remember. 'er-' inseparable. Verbs in -ern: ich erinnere mich.",
   "lvl": "A2",
-  "refl": true
+  "refl": true,
+  "fr": 5.1
  },
  {
   "w": "erlauben",
@@ -11260,7 +11559,8 @@
   "n": "'jemandem etwas erlauben' (Dativ + Akk). Opposite: 'verbieten'. 'er-' inseparable: erlaubt.",
   "lvl": "A1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "erreichen",
@@ -11298,7 +11598,8 @@
   "n": "Means 'to reach / achieve / get hold of'. 'er-' inseparable: erreicht.",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.4
  },
  {
   "w": "sich freuen",
@@ -11336,7 +11637,8 @@
   "n": "Reflexive: 'sich freuen auf + Akk' = to look forward to (future); 'sich freuen über + Akk' = to be glad about (now/past).",
   "lvl": "A1",
   "refl": true,
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.0
  },
  {
   "w": "sich fühlen",
@@ -11375,7 +11677,8 @@
   "lvl": "A1",
   "refl": true,
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "herstellen",
@@ -11414,7 +11717,8 @@
   "sep": true,
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "husten",
@@ -11451,7 +11755,8 @@
   },
   "n": "Means 'to cough'. Stem in -t: du hustest, gehustet.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.9
  },
  {
   "w": "kriegen",
@@ -11489,7 +11794,8 @@
   "n": "Colloquial synonym of 'bekommen' (to get/receive). Regular: kriegte, gekriegt.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  },
  {
   "w": "sich kümmern",
@@ -11528,7 +11834,8 @@
   "lvl": "A1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "kündigen",
@@ -11566,7 +11873,8 @@
   "n": "Means 'to give notice / hand in notice / cancel (a contract)'. 'jemandem kündigen' (Dativ) = to fire someone.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "leihen",
@@ -11603,7 +11911,8 @@
   },
   "n": "Irregular (lieh, geliehen). 'jemandem etwas leihen' = to lend; 'sich (Dativ) etwas leihen' = to borrow.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.1
  },
  {
   "w": "liefern",
@@ -11640,7 +11949,8 @@
   },
   "n": "Means 'to deliver / supply'. Verbs in -ern: ich liefere, du lieferst.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.0
  },
  {
   "w": "lügen",
@@ -11678,7 +11988,8 @@
   "n": "Irregular (log, gelogen). 'lügen' = to (tell a) lie; 'jemanden anlügen' = to lie to someone.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "malen",
@@ -11715,7 +12026,8 @@
   },
   "n": "'malen' = to paint (a picture/artistically); 'zeichnen' = to draw (with lines). 'anmalen/streichen' = to paint walls.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "packen",
@@ -11752,7 +12064,8 @@
   },
   "n": "Means 'to pack' / 'to grab'. 'einpacken' = to wrap up; 'auspacken' = to unpack. Colloquial 'Ich packe das' = I can handle it.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "prüfen",
@@ -11790,7 +12103,8 @@
   "n": "Means 'to check / test / examine'. Related: 'die Prüfung' = exam. Synonym: 'kontrollieren'.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "raten",
@@ -11827,7 +12141,8 @@
   },
   "n": "Irregular: a→ä (du rätst). Means 'to guess' or 'to advise' ('jemandem raten' + Dativ).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.8
  },
  {
   "w": "rechnen",
@@ -11865,7 +12180,8 @@
   "n": "Means 'to calculate / do maths'; 'rechnen mit + Dativ' = to count on / reckon with. Stem in -n: du rechnest.",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "reiten",
@@ -11902,7 +12218,8 @@
   },
   "n": "Irregular (ritt, geritten); usually 'sein' in the Perfekt (movement).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.4
  },
  {
   "w": "renovieren",
@@ -11939,7 +12256,8 @@
   },
   "n": "Means 'to renovate / redecorate'. -ieren verb: renoviert.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.0
  },
  {
   "w": "rufen",
@@ -11975,7 +12293,8 @@
    "sie": "haben gerufen"
   },
   "n": "Irregular (rief, gerufen). 'rufen' = to call / shout; 'anrufen' = to phone.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 5.1
  },
  {
   "w": "singen",
@@ -12012,7 +12331,8 @@
   },
   "n": "Irregular (sang, gesungen).",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.9
  },
  {
   "w": "sparen",
@@ -12050,7 +12370,8 @@
   "n": "'sparen für/auf + Akk' = to save up for. 'sparen an + Dativ' = to economise on.",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "teilen",
@@ -12087,7 +12408,8 @@
   },
   "n": "Means 'to share / divide'. 'teilen durch' = to divide by; on social media 'teilen' = to share. 'sich (Dativ) etwas teilen' = to share between.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.3
  },
  {
   "w": "übernachten",
@@ -12125,7 +12447,8 @@
   "n": "Here 'über-' is INSEPARABLE (to stay overnight): übernachtet, no ge-, no split.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 3.9
  },
  {
   "w": "überweisen",
@@ -12162,7 +12485,8 @@
   },
   "n": "Irregular (überwies, überwiesen). Here 'über-' is inseparable (no -ge-). Means 'to transfer (money)' or 'to refer (a patient)'.",
   "lvl": "A1",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.0
  },
  {
   "w": "sich unterhalten",
@@ -12201,7 +12525,8 @@
   "lvl": "A2",
   "refl": true,
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "unternehmen",
@@ -12239,7 +12564,8 @@
   "n": "Irregular: e→i (du unternimmst). 'unter-' inseparable here. 'etwas unternehmen' = to do / undertake something.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.4
  },
  {
   "w": "unterschreiben",
@@ -12276,7 +12602,8 @@
   },
   "n": "Irregular (unterschrieb, unterschrieben). 'unter-' inseparable. Means 'to sign'.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.5
  },
  {
   "w": "untersuchen",
@@ -12314,7 +12641,8 @@
   "n": "Here 'unter-' is INSEPARABLE (to examine/investigate): untersucht, no ge-, no split.",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "vereinbaren",
@@ -12351,7 +12679,8 @@
   },
   "n": "Means 'to arrange / agree on'. Inseparable: vereinbart.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.4
  },
  {
   "w": "verkaufen",
@@ -12388,7 +12717,8 @@
   },
   "n": "Opposite of 'kaufen'. 'jemandem etwas verkaufen' (Dativ + Akk). 'ver-' inseparable: verkauft.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "sich verlieben",
@@ -12427,7 +12757,8 @@
   "lvl": "A2",
   "refl": true,
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "vermieten",
@@ -12465,7 +12796,8 @@
   "n": "'vermieten' = to rent out (landlord's side); 'mieten' = to rent (tenant's side). 'ver-' inseparable; stem in -t: vermietet.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.0
  },
  {
   "w": "verpassen",
@@ -12503,7 +12835,8 @@
   "n": "'verpassen' = to miss (a bus, deadline, chance) by being late; 'vermissen' = to miss (feel the absence of) someone. 'ver-' inseparable.",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "verreisen",
@@ -12541,7 +12874,8 @@
   "n": "Means 'to go away / travel (off somewhere)'. Uses 'sein' in the Perfekt. 'ver-' inseparable: verreist.",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.5
  },
  {
   "w": "verschieben",
@@ -12577,7 +12911,8 @@
    "sie": "haben verschoben"
   },
   "n": "Irregular (verschob, verschoben). 'ver-' inseparable. Means 'to postpone' or 'to move / shift'.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.5
  },
  {
   "w": "wechseln",
@@ -12614,7 +12949,8 @@
   },
   "n": "Means 'to change / switch / exchange (money)'. Verbs in -eln: ich wechsle. Compare 'ändern' = to alter; 'tauschen' = to swap.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.9
  },
  {
   "w": "wecken",
@@ -12650,7 +12986,8 @@
    "sie": "haben geweckt"
   },
   "n": "'wecken' = to wake someone up (transitive, Akk); 'aufwachen' = to wake up (oneself). 'der Wecker' = alarm clock.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.4
  },
  {
   "w": "wehtun",
@@ -12688,7 +13025,8 @@
   "n": "Separable, irregular (tat weh, wehgetan). 'jemandem wehtun' = to hurt someone (Dativ); 'sich wehtun' = to hurt oneself.",
   "sep": true,
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.4
  },
  {
   "w": "weinen",
@@ -12724,7 +13062,8 @@
    "sie": "haben geweint"
   },
   "n": "Means 'to cry / weep'. 'weinen über/um' = to cry about/over.",
-  "lvl": "A2"
+  "lvl": "A2",
+  "fr": 4.7
  },
  {
   "w": "zeichnen",
@@ -12761,7 +13100,8 @@
   },
   "n": "'zeichnen' = to draw (lines/sketch); 'malen' = to paint. Stem in -n: du zeichnest, gezeichnet.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.7
  },
  {
   "w": "schimpfen",
@@ -12799,7 +13139,8 @@
   "n": "'schimpfen mit + Dativ' = to tell off; 'schimpfen über/auf + Akk' = to grumble about. Regular.",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.9
  },
  {
   "w": "träumen",
@@ -12837,7 +13178,8 @@
   "n": "'träumen von + Dativ' = to dream of/about. Regular.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "zumachen",
@@ -12876,7 +13218,8 @@
   "sep": true,
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.5
  },
  {
   "w": "aufwachen",
@@ -12914,7 +13257,8 @@
   "n": "Separable, with sein. You wake up yourself; 'wecken' = to wake someone else. Opposite: einschlafen.",
   "lvl": "A2",
   "sep": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.1
  },
  {
   "w": "ausschalten",
@@ -12952,7 +13296,8 @@
   "n": "Separable. Opposite: einschalten / anmachen. Colloquial synonym: ausmachen.",
   "lvl": "A2",
   "sep": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.0
  },
  {
   "w": "ausziehen",
@@ -12991,7 +13336,8 @@
   "lvl": "A1",
   "sep": true,
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "abbiegen",
@@ -13028,7 +13374,8 @@
   },
   "n": "Separable, with sein. 'links/rechts abbiegen' = to turn left/right.",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 3.7
  },
  {
   "w": "korrigieren",
@@ -13066,7 +13413,8 @@
   "n": "Verbs in -ieren form the Partizip II without ge-: korrigiert.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "landen",
@@ -13103,7 +13451,8 @@
   },
   "n": "With sein. Opposite: starten / abfliegen.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.9
  },
  {
   "w": "mitmachen",
@@ -13141,7 +13490,8 @@
   "n": "Separable. 'bei etwas mitmachen' = to join in. More formal: teilnehmen an + Dativ.",
   "lvl": "A1",
   "sep": true,
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.4
  },
  {
   "w": "reichen",
@@ -13179,7 +13529,8 @@
   "n": "'Das reicht!' = that's enough. Also 'jemandem etwas reichen' = to pass someone something.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "steigen",
@@ -13215,7 +13566,8 @@
    "sie": "sind gestiegen"
   },
   "n": "With sein. Prices, temperatures etc. 'steigen'. Compounds: einsteigen, aussteigen, umsteigen.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.2
  },
  {
   "w": "sich trennen",
@@ -13254,7 +13606,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "überlegen",
@@ -13292,7 +13645,8 @@
   "n": "Inseparable (über-). Often with dative reflexive: 'Ich überlege es mir.' = I'll think it over.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "verbieten",
@@ -13330,7 +13684,8 @@
   "n": "'jemandem etwas verbieten'. Opposite: erlauben. 'Rauchen verboten!' = No smoking!",
   "lvl": "A2",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "zelten",
@@ -13366,7 +13721,8 @@
    "sie": "haben gezeltet"
   },
   "n": "From 'das Zelt' (tent). 'campen' is also common.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.8
  },
  {
   "w": "zurückgeben",
@@ -13403,7 +13759,8 @@
   },
   "n": "Separable. 'jemandem etwas zurückgeben'. In a shop: umtauschen = to exchange.",
   "lvl": "A2",
-  "sep": true
+  "sep": true,
+  "fr": 4.0
  },
  {
   "w": "ausprobieren",
@@ -13441,7 +13798,8 @@
   "n": "Separable. 'etwas ausprobieren' = to test/try something out; 'probieren' = to taste/try.",
   "lvl": "A1",
   "sep": true,
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.4
  },
  {
   "w": "angeben",
@@ -13479,7 +13837,8 @@
   "n": "Separable. On forms: 'Namen und Adresse angeben'. Colloquial: 'Er gibt an.' = He's showing off.",
   "lvl": "A1",
   "sep": true,
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.6
  },
  {
   "w": "anwenden",
@@ -13518,7 +13877,8 @@
   "lvl": "B1",
   "sep": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "aufgeben",
@@ -13557,7 +13917,8 @@
   "lvl": "B1",
   "sep": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "auffallen",
@@ -13594,7 +13955,8 @@
   },
   "n": "Separable, with sein and dative: 'Mir ist aufgefallen, dass ...' = I noticed that ...",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 4.4
  },
  {
   "w": "ausdrücken",
@@ -13632,7 +13994,8 @@
   "n": "Separable. 'seine Meinung/Gefühle ausdrücken'. 'sich ausdrücken' = to express oneself.",
   "lvl": "A2",
   "sep": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.4
  },
  {
   "w": "ausfallen",
@@ -13669,7 +14032,8 @@
   },
   "n": "Separable, with sein. 'Der Unterricht fällt aus.' = Class is cancelled. Also machines: 'Der Strom ist ausgefallen.'",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 4.2
  },
  {
   "w": "aushalten",
@@ -13706,7 +14070,8 @@
   },
   "n": "Separable. 'Ich halte das nicht mehr aus!' = I can't stand it anymore!",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 4.0
  },
  {
   "w": "sich auskennen",
@@ -13745,7 +14110,8 @@
   "lvl": "B1",
   "sep": true,
   "refl": true,
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 3.3
  },
  {
   "w": "aussuchen",
@@ -13783,7 +14149,8 @@
   "n": "Separable, often with dative reflexive: 'Such dir etwas aus!' = Pick something for yourself! Synonym: auswählen.",
   "lvl": "A2",
   "sep": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.3
  },
  {
   "w": "beantragen",
@@ -13821,7 +14188,8 @@
   "n": "Inseparable. Official contexts: 'ein Visum/einen Pass beantragen'. Noun: der Antrag.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "bearbeiten",
@@ -13858,7 +14226,8 @@
   },
   "n": "Inseparable. 'einen Antrag bearbeiten' (process), 'ein Foto bearbeiten' (edit).",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.5
  },
  {
   "w": "bedienen",
@@ -13896,7 +14265,8 @@
   "n": "Inseparable. Waiter 'bedient' guests; you 'bedienen' a machine. 'sich bedienen' = to help oneself.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "sich befinden",
@@ -13935,7 +14305,8 @@
   "lvl": "A1",
   "refl": true,
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "begegnen",
@@ -13973,7 +14344,8 @@
   "n": "Inseparable, with sein and dative: 'Ich bin ihm begegnet.' More formal/chance than 'treffen'.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "begleiten",
@@ -14011,7 +14383,8 @@
   "n": "Inseparable. 'jemanden nach Hause begleiten' = to walk someone home.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "behalten",
@@ -14048,7 +14421,8 @@
   },
   "n": "Inseparable. 'Das Wechselgeld können Sie behalten.' = Keep the change. Also 'etwas im Kopf behalten' = to remember.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.8
  },
  {
   "w": "behandeln",
@@ -14086,7 +14460,8 @@
   "n": "Inseparable. Doctor 'behandelt' patients; also 'jemanden gut/schlecht behandeln' and 'ein Thema behandeln'.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "behaupten",
@@ -14122,7 +14497,8 @@
    "sie": "haben behauptet"
   },
   "n": "Inseparable. 'Er behauptet, dass ...' — a claim without proof.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.9
  },
  {
   "w": "beobachten",
@@ -14160,7 +14536,8 @@
   "n": "Inseparable. Longer and more attentive than 'sehen'.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "sich beruhigen",
@@ -14199,7 +14576,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "sich beschäftigen",
@@ -14237,7 +14615,8 @@
   "n": "Reflexive: 'sich mit etwas beschäftigen' = to spend time on / deal with something. 'beschäftigt sein' = to be busy.",
   "lvl": "A2",
   "refl": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.9
  },
  {
   "w": "besitzen",
@@ -14273,7 +14652,8 @@
    "sie": "haben besessen"
   },
   "n": "Inseparable. More formal than 'haben'. Noun: der Besitzer = owner.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.0
  },
  {
   "w": "bestimmen",
@@ -14310,7 +14690,8 @@
   },
   "n": "Inseparable. 'Wer bestimmt hier?' = Who's in charge here? Adverb 'bestimmt' = certainly.",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 5.5
  },
  {
   "w": "betonen",
@@ -14347,7 +14728,8 @@
   },
   "n": "Inseparable. Both pronunciation ('das Wort wird auf der ersten Silbe betont') and emphasis in argument.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.7
  },
  {
   "w": "betreffen",
@@ -14383,7 +14765,8 @@
    "sie": "haben betroffen"
   },
   "n": "Inseparable. 'Was mich betrifft, ...' = As far as I'm concerned ... 'betroffen sein' = to be affected.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.9
  },
  {
   "w": "betreuen",
@@ -14420,7 +14803,8 @@
   },
   "n": "Inseparable. Children, patients, customers or projects. Noun: der Betreuer, die Betreuung.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.3
  },
  {
   "w": "beurteilen",
@@ -14456,7 +14840,8 @@
    "sie": "haben beurteilt"
   },
   "n": "Inseparable. 'etwas/jemanden beurteilen' = to form a judgement. Noun: das Urteil.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.3
  },
  {
   "w": "beweisen",
@@ -14492,7 +14877,8 @@
    "sie": "haben bewiesen"
   },
   "n": "Inseparable. Noun: der Beweis = proof/evidence.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.9
  },
  {
   "w": "bieten",
@@ -14530,7 +14916,8 @@
   "n": "'Die Firma bietet gute Chancen.' Compare anbieten (to offer sth to sb concretely).",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.4
  },
  {
   "w": "einführen",
@@ -14567,7 +14954,8 @@
   },
   "n": "Separable. 'eine neue Regel einführen' = to introduce a rule; also to import goods.",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 4.6
  },
  {
   "w": "sich einigen",
@@ -14606,7 +14994,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  },
  {
   "w": "einrichten",
@@ -14644,7 +15033,8 @@
   "n": "Separable. 'eine Wohnung einrichten' = to furnish; 'ein Konto einrichten' = to set up an account.",
   "lvl": "A2",
   "sep": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.6
  },
  {
   "w": "einsetzen",
@@ -14683,7 +15073,8 @@
   "lvl": "B1",
   "sep": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "entdecken",
@@ -14720,7 +15111,8 @@
   },
   "n": "Inseparable. Noun: die Entdeckung.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.0
  },
  {
   "w": "sich entschließen",
@@ -14759,7 +15151,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "enttäuschen",
@@ -14795,7 +15188,8 @@
    "sie": "haben enttäuscht"
   },
   "n": "Inseparable. 'enttäuscht sein von' = to be disappointed by. Noun: die Enttäuschung.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.5
  },
  {
   "w": "sich entwickeln",
@@ -14834,7 +15228,8 @@
   "lvl": "A1",
   "refl": true,
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  },
  {
   "w": "erfahren",
@@ -14871,7 +15266,8 @@
   },
   "n": "Inseparable. 'etwas von jemandem erfahren' = to find out from someone. Adjective 'erfahren' = experienced.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.1
  },
  {
   "w": "erfinden",
@@ -14908,7 +15304,8 @@
   },
   "n": "Inseparable. Noun: die Erfindung, der Erfinder. Also 'eine Geschichte erfinden' = to make up a story.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.5
  },
  {
   "w": "erfüllen",
@@ -14946,7 +15343,8 @@
   "n": "Inseparable. 'einen Wunsch/eine Bedingung erfüllen'. 'sich erfüllen' = to come true.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "erhöhen",
@@ -14984,7 +15382,8 @@
   "n": "Inseparable. 'die Miete/Preise erhöhen'. Opposite: senken. 'sich erhöhen' = to go up.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "sich erholen",
@@ -15021,7 +15420,8 @@
   },
   "n": "Reflexive: 'sich von etwas erholen' = to recover from. Noun: die Erholung.",
   "lvl": "B1",
-  "refl": true
+  "refl": true,
+  "fr": 4.1
  },
  {
   "w": "erledigen",
@@ -15058,7 +15458,8 @@
   },
   "n": "Inseparable. 'Einkäufe/Aufgaben erledigen'. 'Erledigt!' = Done!",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.6
  },
  {
   "w": "ernähren",
@@ -15096,7 +15497,8 @@
   "n": "Inseparable. 'sich gesund ernähren' = to eat healthily. Noun: die Ernährung.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "erwähnen",
@@ -15132,7 +15534,8 @@
    "sie": "haben erwähnt"
   },
   "n": "Inseparable. 'Wie bereits erwähnt ...' = As already mentioned ...",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.0
  },
  {
   "w": "erziehen",
@@ -15169,7 +15572,8 @@
   },
   "n": "Inseparable. 'Kinder erziehen'. 'gut erzogen' = well brought up. Noun: die Erziehung.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.1
  },
  {
   "w": "fangen",
@@ -15205,7 +15609,8 @@
    "sie": "haben gefangen"
   },
   "n": "Irregular: a→ä. 'einen Ball/Fisch fangen'. Compound: anfangen (to begin).",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.0
  },
  {
   "w": "feststellen",
@@ -15244,7 +15649,8 @@
   "lvl": "B1",
   "sep": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "fordern",
@@ -15282,7 +15688,8 @@
   "n": "'mehr Geld/Rechte fordern'. Stronger than 'bitten'. Noun: die Forderung. Don't confuse with fördern (to support).",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  },
  {
   "w": "fördern",
@@ -15320,7 +15727,8 @@
   "n": "'Talente/Projekte fördern'. Noun: die Förderung (grant/subsidy). Don't confuse with fordern (to demand).",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "fortsetzen",
@@ -15357,7 +15765,8 @@
   },
   "n": "Separable. 'ein Gespräch/eine Reise fortsetzen'. Noun: die Fortsetzung (sequel).",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 4.2
  },
  {
   "w": "gelingen",
@@ -15395,7 +15804,8 @@
   "n": "Inseparable, with sein + dative: 'Der Kuchen ist mir gelungen.' = My cake turned out well. Opposite: misslingen.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "gelten",
@@ -15433,7 +15843,8 @@
   "n": "Irregular: e→i. 'Das Ticket gilt einen Monat.' 'gelten als' = to be considered as.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.5
  },
  {
   "w": "genießen",
@@ -15471,7 +15882,8 @@
   "n": "Inseparable. 'das Leben/die Sonne genießen'. Noun: der Genuss.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "geschehen",
@@ -15508,7 +15920,8 @@
   },
   "n": "Inseparable, with sein; used in 3rd person. More formal than 'passieren'. 'Gern geschehen!' = You're welcome!",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.0
  },
  {
   "w": "gestalten",
@@ -15545,7 +15958,8 @@
   },
   "n": "'ein Plakat/den Alltag gestalten' = to design a poster / organise one's day. Noun: die Gestaltung.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.9
  },
  {
   "w": "sich gewöhnen",
@@ -15584,7 +15998,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "gießen",
@@ -15621,7 +16036,8 @@
   },
   "n": "'Blumen gießen' = to water flowers; 'Kaffee in die Tasse gießen' = to pour. 'Es gießt.' = It's pouring (rain).",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.3
  },
  {
   "w": "gründen",
@@ -15658,7 +16074,8 @@
   },
   "n": "'eine Firma/Familie gründen'. Noun: die Gründung, der Gründer.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.3
  },
  {
   "w": "hinweisen",
@@ -15695,7 +16112,8 @@
   },
   "n": "Separable: 'auf etwas (Akk) hinweisen'. Noun: der Hinweis = hint/notice.",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 4.5
  },
  {
   "w": "klären",
@@ -15732,7 +16150,8 @@
   },
   "n": "'eine Frage klären' = to settle a question. 'sich klären' = to resolve itself. Noun: die Klärung.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.6
  },
  {
   "w": "sich konzentrieren",
@@ -15770,7 +16189,8 @@
   "n": "Reflexive: 'sich auf etwas (Akk) konzentrieren'. -ieren verb: no ge- in Partizip II.",
   "lvl": "A2",
   "refl": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.5
  },
  {
   "w": "kritisieren",
@@ -15807,7 +16227,8 @@
   },
   "n": "-ieren verb: no ge- in Partizip II. Noun: die Kritik.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.7
  },
  {
   "w": "sich lohnen",
@@ -15846,7 +16267,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "lösen",
@@ -15884,7 +16306,8 @@
   "n": "'ein Problem lösen' = to solve; 'eine Fahrkarte lösen' = to buy a ticket. Noun: die Lösung.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "mitteilen",
@@ -15923,7 +16346,8 @@
   "lvl": "B1",
   "sep": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "nachdenken",
@@ -15962,7 +16386,8 @@
   "lvl": "B1",
   "sep": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "pflegen",
@@ -15999,7 +16424,8 @@
   },
   "n": "'kranke Menschen pflegen'; also 'Kontakte pflegen'. Nouns: die Pflege, der Pfleger.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.6
  },
  {
   "w": "reduzieren",
@@ -16035,7 +16461,8 @@
    "sie": "haben reduziert"
   },
   "n": "-ieren verb. 'reduzierte Ware' = discounted goods. Synonym: verringern.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.7
  },
  {
   "w": "regeln",
@@ -16073,7 +16500,8 @@
   "n": "'etwas regeln' = to sort something out. 'geregelte Arbeitszeiten' = regular working hours. Noun: die Regel.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "retten",
@@ -16111,7 +16539,8 @@
   "n": "'jemandem das Leben retten' = to save someone's life. Noun: die Rettung.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "senken",
@@ -16147,7 +16576,8 @@
    "sie": "haben gesenkt"
   },
   "n": "'Preise/Kosten senken'. Opposite: erhöhen. Compare sinken (to fall, intransitive).",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.4
  },
  {
   "w": "sinken",
@@ -16185,7 +16615,8 @@
   "n": "With sein, intransitive: 'Die Preise sinken.' Compare senken (to lower something).",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "sorgen",
@@ -16222,7 +16653,8 @@
   },
   "n": "'für jemanden sorgen' = to take care of; 'für Ordnung sorgen' = to ensure order. 'sich sorgen um' = to worry about.",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 5.3
  },
  {
   "w": "streiken",
@@ -16258,7 +16690,8 @@
    "sie": "haben gestreikt"
   },
   "n": "Noun: der Streik. Colloquial: 'Mein Computer streikt.' = My computer is acting up.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.7
  },
  {
   "w": "streiten",
@@ -16296,7 +16729,8 @@
   "n": "Often reflexive: 'sich mit jemandem über etwas streiten'. Noun: der Streit.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "überraschen",
@@ -16334,7 +16768,8 @@
   "n": "Inseparable (über-). 'überrascht sein' = to be surprised. Noun: die Überraschung.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "überzeugen",
@@ -16372,7 +16807,8 @@
   "n": "Inseparable. 'jemanden von etwas überzeugen'. 'Ich bin überzeugt, dass ...' = I'm convinced that ...",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "unterbrechen",
@@ -16410,7 +16846,8 @@
   "n": "Inseparable. 'Unterbrich mich bitte nicht!' Noun: die Unterbrechung.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "unterscheiden",
@@ -16446,7 +16883,8 @@
    "sie": "haben unterschieden"
   },
   "n": "Inseparable. 'sich unterscheiden von' = to differ from. Noun: der Unterschied.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.9
  },
  {
   "w": "unterstützen",
@@ -16484,7 +16922,8 @@
   "n": "Inseparable. Noun: die Unterstützung.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "verbessern",
@@ -16522,7 +16961,8 @@
   "n": "Inseparable. 'sich verbessern' = to get better. Noun: die Verbesserung.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "verbinden",
@@ -16559,7 +16999,8 @@
   },
   "n": "Inseparable. On the phone: 'Ich verbinde Sie.' = I'll put you through. Noun: die Verbindung.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.1
  },
  {
   "w": "verhandeln",
@@ -16596,7 +17037,8 @@
   },
   "n": "Inseparable. 'über den Preis/Vertrag verhandeln'. Noun: die Verhandlung.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.3
  },
  {
   "w": "verhindern",
@@ -16634,7 +17076,8 @@
   "n": "Inseparable. 'einen Unfall verhindern'. 'verhindert sein' = to be unable to attend.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "verlangen",
@@ -16672,7 +17115,8 @@
   "n": "Inseparable. 'Der Chef verlangt viel.' Also price: 'Wie viel verlangen Sie dafür?'",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "verletzen",
@@ -16710,7 +17154,8 @@
   "n": "Inseparable. 'sich verletzen' = to hurt oneself. Also feelings: 'Deine Worte verletzen mich.' Noun: die Verletzung.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "vermeiden",
@@ -16748,7 +17193,8 @@
   "n": "Inseparable. 'Fehler/Stress vermeiden'.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "vermuten",
@@ -16785,7 +17231,8 @@
   },
   "n": "Inseparable. 'Ich vermute, dass ...' = I suppose that ... Adverb: vermutlich = presumably.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.7
  },
  {
   "w": "veröffentlichen",
@@ -16822,7 +17269,8 @@
   },
   "n": "Inseparable. Noun: die Veröffentlichung.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.1
  },
  {
   "w": "verschwinden",
@@ -16859,7 +17307,8 @@
   },
   "n": "Inseparable, with sein. 'Meine Schlüssel sind verschwunden.'",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.9
  },
  {
   "w": "versichern",
@@ -16896,7 +17345,8 @@
   },
   "n": "Inseparable. 'gut versichert sein' = to be well insured. Noun: die Versicherung.",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.5
  },
  {
   "w": "versorgen",
@@ -16934,7 +17384,8 @@
   "n": "Inseparable. 'jemanden mit etwas versorgen' = to supply someone with something. Noun: die Versorgung.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "verteilen",
@@ -16971,7 +17422,8 @@
   },
   "n": "Inseparable. 'Flyer verteilen' = to hand out flyers.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.8
  },
  {
   "w": "vertreten",
@@ -17009,7 +17461,8 @@
   "n": "Inseparable. 'eine Kollegin vertreten' = to cover for a colleague; 'eine Meinung vertreten' = to hold an opinion. Noun: der Vertreter, die Vertretung.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "verursachen",
@@ -17046,7 +17499,8 @@
   },
   "n": "Inseparable. 'einen Unfall/Kosten verursachen'. Noun: die Ursache.",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.7
  },
  {
   "w": "verwenden",
@@ -17083,7 +17537,8 @@
   },
   "n": "Inseparable. Synonym: benutzen. Noun: die Verwendung.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.2
  },
  {
   "w": "verzichten",
@@ -17120,7 +17575,8 @@
   },
   "n": "Inseparable: 'auf etwas (Akk) verzichten' = to do without something.",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.8
  },
  {
   "w": "vorkommen",
@@ -17158,7 +17614,8 @@
   "n": "Separable, with sein. 'Das kommt vor.' = That happens. 'Es kommt mir komisch vor.' = It seems strange to me.",
   "lvl": "A2",
   "sep": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.4
  },
  {
   "w": "wachsen",
@@ -17194,7 +17651,8 @@
    "sie": "sind gewachsen"
   },
   "n": "Irregular: a→ä, with sein. 'Die Kinder wachsen schnell.' Noun: das Wachstum.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.0
  },
  {
   "w": "warnen",
@@ -17230,7 +17688,8 @@
    "sie": "haben gewarnt"
   },
   "n": "'jemanden vor etwas (Dat) warnen'. Noun: die Warnung.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.7
  },
  {
   "w": "wegwerfen",
@@ -17269,7 +17728,8 @@
   "lvl": "A2",
   "sep": true,
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 3.8
  },
  {
   "w": "werfen",
@@ -17306,7 +17766,8 @@
   },
   "n": "Irregular: e→i. 'einen Blick auf etwas werfen' = to take a look at something.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.1
  },
  {
   "w": "wiegen",
@@ -17344,7 +17805,8 @@
   "n": "'Wie viel wiegst du?' Noun: das Gewicht, die Waage (scales).",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "wirken",
@@ -17382,7 +17844,8 @@
   "n": "'Die Tablette wirkt schnell.' = takes effect. 'Er wirkt müde.' = He seems tired. Noun: die Wirkung.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "sich wundern",
@@ -17421,7 +17884,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "zerstören",
@@ -17457,7 +17921,8 @@
    "sie": "haben zerstört"
   },
   "n": "Inseparable (zer- = apart). Noun: die Zerstörung.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.9
  },
  {
   "w": "zugeben",
@@ -17494,7 +17959,8 @@
   },
   "n": "Separable. 'einen Fehler zugeben' = to admit a mistake. 'Zugegeben, ...' = Admittedly, ...",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 4.4
  },
  {
   "w": "zusammenfassen",
@@ -17533,7 +17999,8 @@
   "lvl": "B1",
   "sep": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "zweifeln",
@@ -17571,7 +18038,8 @@
   "n": "'an etwas (Dat) zweifeln'. Noun: der Zweifel. 'ohne Zweifel' = without doubt.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "abschreiben",
@@ -17608,7 +18076,8 @@
   },
   "n": "Separable, irregular (schrieb ab, abgeschrieben). In school it means to copy someone else's answers.",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 3.7
  },
  {
   "w": "anhalten",
@@ -17645,7 +18114,8 @@
   },
   "n": "Separable, irregular with a→ä (du hältst an). 'Halt bitte hier an!' = stop here.",
   "lvl": "A2",
-  "sep": true
+  "sep": true,
+  "fr": 4.2
  },
  {
   "w": "anschalten",
@@ -17682,7 +18152,8 @@
   },
   "n": "Separable. Opposite: ausschalten. Also einschalten for devices.",
   "lvl": "A2",
-  "sep": true
+  "sep": true,
+  "fr": 3.2
  },
  {
   "w": "angeln",
@@ -17718,7 +18189,8 @@
    "sie": "haben geangelt"
   },
   "n": "Verbs in -eln drop the e in the ich-form: ich angle.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.8
  },
  {
   "w": "aufladen",
@@ -17756,7 +18228,8 @@
   "n": "Separable, irregular a→ä. Used for phones and batteries: das Handy aufladen.",
   "lvl": "A2",
   "sep": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.7
  },
  {
   "w": "aufwärmen",
@@ -17793,7 +18266,8 @@
   },
   "n": "Separable. Also reflexive for athletes: sich aufwärmen.",
   "lvl": "A2",
-  "sep": true
+  "sep": true,
+  "fr": 3.6
  },
  {
   "w": "beißen",
@@ -17829,7 +18303,8 @@
    "sie": "haben gebissen"
   },
   "n": "Irregular (biss, gebissen). Stems in -ß take just -t in the du-form.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.4
  },
  {
   "w": "berühren",
@@ -17865,7 +18340,8 @@
    "sie": "haben berührt"
   },
   "n": "Inseparable be- prefix, so no ge- in the participle. Also figurative: 'Das hat mich berührt.'",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.5
  },
  {
   "w": "durchfallen",
@@ -17902,7 +18378,8 @@
   },
   "n": "Separable here, and takes sein. 'durch die Prüfung fallen' = to fail the exam.",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 3.3
  },
  {
   "w": "einfrieren",
@@ -17939,7 +18416,8 @@
   },
   "n": "Separable, irregular. Takes haben when you freeze something, sein when something freezes.",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 3.6
  },
  {
   "w": "ermutigen",
@@ -17975,7 +18453,8 @@
    "sie": "haben ermutigt"
   },
   "n": "Inseparable er- prefix — no ge-. 'jemanden zu etwas ermutigen'.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.8
  },
  {
   "w": "hassen",
@@ -18012,7 +18491,8 @@
   },
   "n": "Stems in -ss take just -t in the du-form: du hasst.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.8
  },
  {
   "w": "hineingehen",
@@ -18049,7 +18529,8 @@
   },
   "n": "Separable, takes sein. In speech people usually just say 'reingehen'.",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 2.8
  },
  {
   "w": "hinfallen",
@@ -18086,7 +18567,8 @@
   },
   "n": "Separable, sein, a→ä. For people falling down; 'fallen' alone works for objects.",
   "lvl": "A2",
-  "sep": true
+  "sep": true,
+  "fr": 3.0
  },
  {
   "w": "kaputtmachen",
@@ -18125,7 +18607,8 @@
   "lvl": "B1",
   "sep": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.1
  },
  {
   "w": "küssen",
@@ -18163,7 +18646,8 @@
   "n": "Stems in -ss take -t in the du-form. Reciprocal: sich küssen.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "nähen",
@@ -18200,7 +18684,8 @@
   },
   "n": "Regular. die Nähmaschine = sewing machine.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.6
  },
  {
   "w": "pflanzen",
@@ -18237,7 +18722,8 @@
   },
   "n": "Stems in -z take just -t in the du-form: du pflanzt.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.7
  },
  {
   "w": "sammeln",
@@ -18274,7 +18760,8 @@
   },
   "n": "Verbs in -eln drop the e: ich sammle. die Sammlung = the collection.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.9
  },
  {
   "w": "saubermachen",
@@ -18311,7 +18798,8 @@
   },
   "n": "Separable. Also written 'sauber machen'. Synonym: putzen.",
   "lvl": "A2",
-  "sep": true
+  "sep": true,
+  "fr": 2.7
  },
  {
   "w": "schieben",
@@ -18347,7 +18835,8 @@
    "sie": "haben geschoben"
   },
   "n": "Irregular (schob, geschoben). Doors in Germany say 'ziehen' (pull) or 'drücken'/'schieben' (push).",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.6
  },
  {
   "w": "schreien",
@@ -18384,7 +18873,8 @@
   },
   "n": "Irregular (schrie, geschrien). Note the missing e in the participle.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.6
  },
  {
   "w": "segeln",
@@ -18421,7 +18911,8 @@
   },
   "n": "Verbs in -eln drop the e: ich segle. Takes sein as a movement verb.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.0
  },
  {
   "w": "speichern",
@@ -18459,7 +18950,8 @@
   "n": "The standard computing word. der Speicher = memory / storage.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "vergrößern",
@@ -18495,7 +18987,8 @@
    "sie": "haben vergrößert"
   },
   "n": "Inseparable ver- prefix — no ge-. Opposite: verkleinern.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.2
  },
  {
   "w": "vermehren",
@@ -18531,7 +19024,8 @@
    "sie": "haben vermehrt"
   },
   "n": "Inseparable. Often reflexive: 'sich vermehren' = to multiply/reproduce.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.3
  },
  {
   "w": "vermindern",
@@ -18567,7 +19061,8 @@
    "sie": "haben vermindert"
   },
   "n": "Inseparable. More common everyday word: reduzieren or verringern.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.8
  },
  {
   "w": "weitermachen",
@@ -18606,7 +19101,8 @@
   "lvl": "A2",
   "sep": true,
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.0
  },
  {
   "w": "zerreißen",
@@ -18642,7 +19138,8 @@
    "sie": "haben zerrissen"
   },
   "n": "Inseparable zer- prefix — no ge-. Irregular (zerriss, zerrissen).",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.9
  },
  {
   "w": "ziehen",
@@ -18679,7 +19176,8 @@
   },
   "n": "Irregular (zog, gezogen). With sein it means 'to move house': 'Ich bin nach München gezogen.'",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 5.5
  },
  {
   "w": "zurückfahren",
@@ -18717,7 +19215,8 @@
   "n": "Separable, sein, a→ä.",
   "lvl": "A1",
   "sep": true,
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.3
  },
  {
   "w": "zurückgehen",
@@ -18755,7 +19254,8 @@
   "n": "Separable, sein. Also figurative: 'Die Zahlen gehen zurück' = the numbers are falling.",
   "lvl": "A1",
   "sep": true,
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.0
  },
  {
   "w": "zurückkehren",
@@ -18792,7 +19292,8 @@
   },
   "n": "Separable, regular, takes sein. More formal than zurückkommen.",
   "lvl": "B1",
-  "sep": true
+  "sep": true,
+  "fr": 4.3
  },
  {
   "w": "sich bewegen",
@@ -18831,7 +19332,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "sich interessieren",
@@ -18870,7 +19372,8 @@
   "lvl": "A2",
   "refl": true,
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "sich nähern",
@@ -18907,7 +19410,8 @@
   },
   "n": "Reflexive, takes the Dativ: 'sich einer Sache nähern'.",
   "lvl": "B1",
-  "refl": true
+  "refl": true,
+  "fr": 3.9
  },
  {
   "w": "sich setzen",
@@ -18946,7 +19450,8 @@
   "lvl": "A1",
   "refl": true,
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.3
  },
  {
   "w": "sich hinlegen",
@@ -18985,7 +19490,8 @@
   "lvl": "A2",
   "sep": true,
   "refl": true,
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.8
  },
  {
   "w": "sich verletzen",
@@ -19024,7 +19530,8 @@
   "lvl": "A2",
   "refl": true,
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "sich ausziehen",
@@ -19064,7 +19571,8 @@
   "sep": true,
   "refl": true,
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "sich umziehen",
@@ -19103,7 +19611,8 @@
   "lvl": "A1",
   "sep": true,
   "refl": true,
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.0
  },
  {
   "w": "sich verlaufen",
@@ -19140,7 +19649,8 @@
   },
   "n": "Inseparable ver- so no ge- in the participle. On foot; in a car it is 'sich verfahren'.",
   "lvl": "B1",
-  "refl": true
+  "refl": true,
+  "fr": 4.2
  },
  {
   "w": "sich verfahren",
@@ -19177,7 +19687,8 @@
   },
   "n": "Inseparable ver- — no ge-. The driving counterpart of sich verlaufen.",
   "lvl": "B1",
-  "refl": true
+  "refl": true,
+  "fr": 4.3
  },
  {
   "w": "sich umarmen",
@@ -19214,7 +19725,8 @@
   },
   "n": "Inseparable um- here — no ge-. Reciprocal: 'sie umarmen sich' = they hug each other.",
   "lvl": "B1",
-  "refl": true
+  "refl": true,
+  "fr": 3.8
  },
  {
   "w": "befürchten",
@@ -19251,7 +19763,8 @@
    "sie": "haben befürchtet"
   },
   "n": "Inseparable (be-), so no ge- in the Partizip. Often 'Ich befürchte, dass …' = I'm afraid that …",
-  "lvl": "B2"
+  "lvl": "B2",
+  "fr": 4.4
  },
  {
   "w": "bemerken",
@@ -19288,7 +19801,8 @@
    "sie": "haben bemerkt"
   },
   "n": "Inseparable (be-). Noun: die Bemerkung = remark.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.7
  },
  {
   "w": "benötigen",
@@ -19327,7 +19841,8 @@
   "n": "Formal synonym of 'brauchen', common in official letters.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "berücksichtigen",
@@ -19364,7 +19879,8 @@
    "sie": "haben berücksichtigt"
   },
   "n": "Inseparable (be-). Very common in work and official German.",
-  "lvl": "B2"
+  "lvl": "B2",
+  "fr": 4.6
  },
  {
   "w": "bevorzugen",
@@ -19401,7 +19917,8 @@
    "sie": "haben bevorzugt"
   },
   "n": "Inseparable (be-, vor is part of the stem here). Everyday alternative: 'lieber mögen'.",
-  "lvl": "B2"
+  "lvl": "B2",
+  "fr": 4.5
  },
  {
   "w": "bewältigen",
@@ -19438,7 +19955,8 @@
    "sie": "haben bewältigt"
   },
   "n": "Inseparable (be-).",
-  "lvl": "B2"
+  "lvl": "B2",
+  "fr": 4.1
  },
  {
   "w": "bewerten",
@@ -19475,7 +19993,8 @@
    "sie": "haben bewertet"
   },
   "n": "Inseparable (be-). Noun: die Bewertung = rating / review.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.6
  },
  {
   "w": "einschätzen",
@@ -19513,7 +20032,8 @@
   },
   "n": "Separable (ein-).",
   "sep": true,
-  "lvl": "B2"
+  "lvl": "B2",
+  "fr": 3.9
  },
  {
   "w": "ermöglichen",
@@ -19550,7 +20070,8 @@
    "sie": "haben ermöglicht"
   },
   "n": "Inseparable (er-).",
-  "lvl": "B2"
+  "lvl": "B2",
+  "fr": 4.8
  },
  {
   "w": "erleben",
@@ -19588,7 +20109,8 @@
   },
   "n": "Inseparable (er-). Noun: das Erlebnis = experience (event).",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 5.0
  },
  {
   "w": "fürchten",
@@ -19625,7 +20147,8 @@
    "sie": "haben gefürchtet"
   },
   "n": "Also reflexive: 'sich vor etwas (Dat.) fürchten' = to be afraid of something.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.6
  },
  {
   "w": "investieren",
@@ -19662,7 +20185,8 @@
    "sie": "haben investiert"
   },
   "n": "-ieren verb, so no ge- in the Partizip. 'in etwas (Akk.) investieren'.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.6
  },
  {
   "w": "kämpfen",
@@ -19699,7 +20223,8 @@
    "sie": "haben gekämpft"
   },
   "n": "'für / gegen etwas kämpfen'.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 5.1
  },
  {
   "w": "profitieren",
@@ -19736,7 +20261,8 @@
    "sie": "haben profitiert"
   },
   "n": "'von etwas (Dat.) profitieren'.",
-  "lvl": "B2"
+  "lvl": "B2",
+  "fr": 4.5
  },
  {
   "w": "schätzen",
@@ -19773,7 +20299,8 @@
    "sie": "haben geschätzt"
   },
   "n": "du schätzt (not schätzest).",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.8
  },
  {
   "w": "schützen",
@@ -19812,7 +20339,8 @@
   "n": "'vor etwas (Dat.) schützen'. Noun: der Schutz.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "steigern",
@@ -19850,7 +20378,8 @@
   },
   "n": "-ern verb: ich steigere, wir steigern.",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.5
  },
  {
   "w": "tauschen",
@@ -19888,7 +20417,8 @@
   },
   "n": "Also 'umtauschen' for exchanging goods in a shop.",
   "lvl": "A1",
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 4.4
  },
  {
   "w": "überprüfen",
@@ -19925,7 +20455,8 @@
    "sie": "haben überprüft"
   },
   "n": "Inseparable (über- unstressed here), so no ge-.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.6
  },
  {
   "w": "verbrauchen",
@@ -19964,7 +20495,8 @@
   "n": "Noun: der Verbrauch = consumption; der Verbraucher = consumer.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "verlängern",
@@ -20003,7 +20535,8 @@
   "n": "-ern verb. Also used for residence permits: 'die Aufenthaltserlaubnis verlängern'.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "verschwenden",
@@ -20040,7 +20573,8 @@
    "sie": "haben verschwendet"
   },
   "n": "Stem ends in -d, so du verschwendest, er verschwendet.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.1
  },
  {
   "w": "zögern",
@@ -20078,7 +20612,8 @@
   },
   "n": "-ern verb: ich zögere, wir zögern.",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.0
  },
  {
   "w": "sich erkundigen",
@@ -20118,7 +20653,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.6
  },
  {
   "w": "sich verabschieden",
@@ -20158,7 +20694,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "sich verspäten",
@@ -20196,7 +20733,8 @@
   },
   "n": "Reflexive. Noun: die Verspätung = delay.",
   "lvl": "A2",
-  "refl": true
+  "refl": true,
+  "fr": 3.6
  },
  {
   "w": "sich verabreden",
@@ -20235,7 +20773,8 @@
   "n": "Reflexive: 'sich mit jemandem verabreden'. Noun: die Verabredung.",
   "lvl": "A1",
   "refl": true,
-  "dnl": "A1"
+  "dnl": "A1",
+  "fr": 3.7
  },
  {
   "w": "sich erkälten",
@@ -20273,7 +20812,8 @@
   },
   "n": "Reflexive. Noun: die Erkältung = cold.",
   "lvl": "B1",
-  "refl": true
+  "refl": true,
+  "fr": 3.2
  },
  {
   "w": "sich aufregen",
@@ -20314,7 +20854,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "sich bemühen",
@@ -20352,7 +20893,8 @@
   },
   "n": "Reflexive. 'sich um etwas (Akk.) bemühen' = to try to obtain something.",
   "lvl": "B1",
-  "refl": true
+  "refl": true,
+  "fr": 4.4
  },
  {
   "w": "sich beteiligen",
@@ -20392,7 +20934,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "sich eignen",
@@ -20432,7 +20975,8 @@
   "lvl": "B1",
   "refl": true,
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "vermitteln",
@@ -20470,7 +21014,8 @@
   },
   "n": "-eln verb: ich vermittle, wir vermitteln.",
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.6
  },
  {
   "w": "zustimmen",
@@ -20509,7 +21054,8 @@
   "n": "Separable, takes the dative: 'jemandem / einer Sache zustimmen'.",
   "sep": true,
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.3
  },
  {
   "w": "ausleihen",
@@ -20548,7 +21094,8 @@
   "n": "Separable. 'sich etwas ausleihen' = to borrow; 'jemandem etwas ausleihen' = to lend.",
   "sep": true,
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 3.9
  },
  {
   "w": "aufwachsen",
@@ -20587,7 +21134,8 @@
   "n": "Separable, Perfekt with sein. a → ä in du/er.",
   "sep": true,
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.2
  },
  {
   "w": "leiden",
@@ -20624,7 +21172,8 @@
    "sie": "haben gelitten"
   },
   "n": "'unter etwas (Dat.) leiden'. 'Ich kann ihn nicht leiden' = I can't stand him.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.9
  },
  {
   "w": "verzeihen",
@@ -20661,7 +21210,8 @@
    "sie": "haben verziehen"
   },
   "n": "Takes the dative of the person: 'jemandem etwas verzeihen'.",
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.1
  },
  {
   "w": "zunehmen",
@@ -20701,7 +21251,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.0
  },
  {
   "w": "widersprechen",
@@ -20740,7 +21291,8 @@
   "n": "Inseparable (wider- unstressed), takes the dative.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "wahrnehmen",
@@ -20779,7 +21331,8 @@
   "n": "Separable. 'einen Termin wahrnehmen' = to attend an appointment (formal).",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 4.4
  },
  {
   "w": "beitragen",
@@ -20818,7 +21371,8 @@
   "n": "Separable. 'zu etwas (Dat.) beitragen'. Noun: der Beitrag.",
   "sep": true,
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.4
  },
  {
   "w": "empfinden",
@@ -20855,7 +21409,8 @@
    "sie": "haben empfunden"
   },
   "n": "'etwas als … empfinden' = to perceive something as …",
-  "lvl": "B2"
+  "lvl": "B2",
+  "fr": 4.6
  },
  {
   "w": "entsprechen",
@@ -20892,7 +21447,8 @@
    "sie": "haben entsprochen"
   },
   "n": "Takes the dative. Adjective: entsprechend = corresponding / accordingly.",
-  "lvl": "B2"
+  "lvl": "B2",
+  "fr": 4.9
  },
  {
   "w": "herausfinden",
@@ -20932,7 +21488,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.2
  },
  {
   "w": "umgehen",
@@ -20970,7 +21527,8 @@
   },
   "n": "Separable, Perfekt with sein: 'mit etwas / jemandem umgehen'. Noun: der Umgang.",
   "sep": true,
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.4
  },
  {
   "w": "zurechtkommen",
@@ -21009,7 +21567,8 @@
   "n": "Separable, Perfekt with sein: 'mit etwas / jemandem zurechtkommen'.",
   "sep": true,
   "lvl": "A2",
-  "dnl": "A2"
+  "dnl": "A2",
+  "fr": 3.1
  },
  {
   "w": "verraten",
@@ -21047,7 +21606,8 @@
   },
   "n": "Partizip II = infinitive: verraten.",
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.6
  },
  {
   "w": "beschließen",
@@ -21086,7 +21646,8 @@
   "n": "More formal than 'entscheiden'; used for committees and parliaments.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "einhalten",
@@ -21125,7 +21686,8 @@
   "n": "Separable. 'eine Frist / Regel / ein Versprechen einhalten'.",
   "sep": true,
   "lvl": "B1",
-  "dnl": "B1"
+  "dnl": "B1",
+  "fr": 4.2
  },
  {
   "w": "abheben",
@@ -21165,7 +21727,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.9
  },
  {
   "w": "abhängen",
@@ -21205,7 +21768,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.8
  },
  {
   "w": "abwaschen",
@@ -21245,7 +21809,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 3.3
  },
  {
   "w": "anerkennen",
@@ -21285,7 +21850,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "ankreuzen",
@@ -21325,7 +21891,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 3.2
  },
  {
   "w": "sich anschaffen",
@@ -21365,7 +21932,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.7
  },
  {
   "w": "sich anschnallen",
@@ -21406,7 +21974,8 @@
   "refl": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.2
  },
  {
   "w": "sich anstrengen",
@@ -21447,7 +22016,8 @@
   "refl": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.7
  },
  {
   "w": "aufführen",
@@ -21485,7 +22055,8 @@
   },
   "n": "Separable. die Aufführung = the performance.",
   "sep": true,
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 4.3
  },
  {
   "w": "auftreten",
@@ -21525,7 +22096,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "befreien",
@@ -21564,7 +22136,8 @@
   "n": "be- verb: no ge-. 'befreit von + Dativ' = exempt from.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "behindern",
@@ -21603,7 +22176,8 @@
   "n": "be- verb: no ge-.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "beleidigen",
@@ -21642,7 +22216,8 @@
   "n": "be- verb: no ge-. 'beleidigt sein' = to be offended.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "beschädigen",
@@ -21681,7 +22256,8 @@
   "n": "be- verb: no ge-. For things; people are 'verletzt'.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "besorgen",
@@ -21720,7 +22296,8 @@
   "n": "be- verb: no ge-. 'besorgt' as an adjective = worried.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "bestrafen",
@@ -21759,7 +22336,8 @@
   "n": "be- verb: no ge-. die Strafe = the punishment / fine.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "sich betrinken",
@@ -21799,7 +22377,8 @@
   "refl": true,
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "bluten",
@@ -21838,7 +22417,8 @@
   "n": "Stem ends in -t, so +e: du blutest, er blutet.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.8
  },
  {
   "w": "brennen",
@@ -21877,7 +22457,8 @@
   "n": "Mixed verb: brennt – brannte – gebrannt.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "demonstrieren",
@@ -21916,7 +22497,8 @@
   "n": "-ieren verb: no ge-.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "drehen",
@@ -21955,7 +22537,8 @@
   "n": "'einen Film drehen' = to shoot a film.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "einbrechen",
@@ -21995,7 +22578,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.8
  },
  {
   "w": "empfangen",
@@ -22034,7 +22618,8 @@
   "n": "emp- verb: no ge-. a→ä. der Empfang = reception.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "entlassen",
@@ -22073,7 +22658,8 @@
   "n": "ent- verb: no ge-. a→ä.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "entsorgen",
@@ -22112,7 +22698,8 @@
   "n": "ent- verb: no ge-.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.0
  },
  {
   "w": "erfordern",
@@ -22151,7 +22738,8 @@
   "n": "er- verb: no ge-. 'erforderlich' = required.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "erleichtern",
@@ -22190,7 +22778,8 @@
   "n": "er- verb: no ge-. 'erleichtert sein' = to be relieved.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "existieren",
@@ -22229,7 +22818,8 @@
   "n": "-ieren verb: no ge-.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "festhalten",
@@ -22269,7 +22859,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "festlegen",
@@ -22309,7 +22900,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "festnehmen",
@@ -22349,7 +22941,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "fliehen",
@@ -22388,7 +22981,8 @@
   "n": "Irregular; 'sein' in the Perfekt. 'fliehen vor + Dativ'.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "fressen",
@@ -22427,7 +23021,8 @@
   "n": "Irregular: e→i. For animals; rude when said of people.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.6
  },
  {
   "w": "frieren",
@@ -22466,7 +23061,8 @@
   "n": "Irregular. 'Es friert' = it is below zero.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.8
  },
  {
   "w": "füttern",
@@ -22505,7 +23101,8 @@
   "n": "For animals and babies.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.1
  },
  {
   "w": "gebrauchen",
@@ -22544,7 +23141,8 @@
   "n": "ge- belongs to the verb. 'gebraucht' as an adjective = second-hand.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.8
  },
  {
   "w": "heizen",
@@ -22583,7 +23181,8 @@
   "n": "du heizt (no extra s after z). die Heizung = heating.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.8
  },
  {
   "w": "hinterlassen",
@@ -22622,7 +23221,8 @@
   "n": "Inseparable: no ge-. a→ä.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "hupen",
@@ -22661,7 +23261,8 @@
   "n": "die Hupe = the horn.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.6
  },
  {
   "w": "impfen",
@@ -22700,7 +23301,8 @@
   "n": "'impfen gegen + Akkusativ'. die Impfung = the vaccination.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.8
  },
  {
   "w": "krankschreiben",
@@ -22740,7 +23342,8 @@
   "sep": true,
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 3.0
  },
  {
   "w": "leisten",
@@ -22779,7 +23382,8 @@
   "n": "'sich (Dat.) etwas leisten' = to afford something.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 5.0
  },
  {
   "w": "mitfahren",
@@ -22819,7 +23423,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.5
  },
  {
   "w": "operieren",
@@ -22858,7 +23463,8 @@
   "n": "-ieren verb: no ge-.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.0
  },
  {
   "w": "produzieren",
@@ -22897,7 +23503,8 @@
   "n": "-ieren verb: no ge-.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.7
  },
  {
   "w": "schießen",
@@ -22936,7 +23543,8 @@
   "n": "Irregular: ie→o. 'ein Tor schießen' = to score a goal.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "schwitzen",
@@ -22975,7 +23583,8 @@
   "n": "du schwitzt (no extra s after z).",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.0
  },
  {
   "w": "stinken",
@@ -23014,7 +23623,8 @@
   "n": "Irregular: i–a–u. 'stinken nach + Dativ'.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.0
  },
  {
   "w": "trocknen",
@@ -23053,7 +23663,8 @@
   "n": "Stem ends in -kn, so +e: du trocknest, er trocknet.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.0
  },
  {
   "w": "übernehmen",
@@ -23092,7 +23703,8 @@
   "n": "Inseparable: no ge-. e→i.",
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 5.2
  },
  {
   "w": "überreden",
@@ -23131,7 +23743,8 @@
   "n": "Inseparable: no ge-. Stem ends in -d, so +e: du überredest.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.9
  },
  {
   "w": "umtauschen",
@@ -23169,7 +23782,8 @@
   },
   "n": "Separable. der Umtausch = the exchange.",
   "sep": true,
-  "lvl": "B1"
+  "lvl": "B1",
+  "fr": 3.2
  },
  {
   "w": "sich verändern",
@@ -23209,7 +23823,8 @@
   "refl": true,
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 4.9
  },
  {
   "w": "verbrennen",
@@ -23248,7 +23863,8 @@
   "n": "Mixed verb, ver-: no ge-.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.5
  },
  {
   "w": "verdächtigen",
@@ -23287,7 +23903,8 @@
   "n": "ver- verb: no ge-. der Verdacht = the suspicion.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.3
  },
  {
   "w": "verhaften",
@@ -23326,7 +23943,8 @@
   "n": "ver- verb: no ge-. Stem ends in -t, so +e.",
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 4.4
  },
  {
   "w": "wegbringen",
@@ -23366,7 +23984,8 @@
   "sep": true,
   "lvl": "A2",
   "dnl": "A2",
-  "core": 1
+  "core": 1,
+  "fr": 2.9
  },
  {
   "w": "wegfahren",
@@ -23406,7 +24025,8 @@
   "sep": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.2
  },
  {
   "w": "sich weiterbilden",
@@ -23447,7 +24067,8 @@
   "refl": true,
   "lvl": "B1",
   "dnl": "B1",
-  "core": 1
+  "core": 1,
+  "fr": 3.1
  },
  {
   "w": "zählen",
@@ -23486,6 +24107,7 @@
   "n": "Compare 'zahlen' = to pay, 'erzählen' = to tell.",
   "lvl": "A1",
   "dnl": "A1",
-  "core": 1
+  "core": 1,
+  "fr": 5.1
  }
 ]
